@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28 14:38 IST",
-  "generated_utc": "2026-11-28T09:08:53+00:00",
+  "generated_at": "2026-11-29 14:33 IST",
+  "generated_utc": "2026-11-29T09:03:30+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,7 +40,7 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-11-28 14:38 IST",
+      "asof": "2026-11-29 14:33 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
@@ -1076,37 +1076,37 @@
       }
     },
     "funds": {
-      "asof": "2026-11-28 14:38 IST",
+      "asof": "2026-11-29 14:33 IST",
       "status": "ok",
       "data": [
         {
           "code": "119551",
           "label": "Flexicap (sample)",
           "scheme": "Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment",
-          "nav": 107.3799,
-          "date": "26-11-2026",
-          "ret1y_pct": -2.36,
+          "nav": 107.3339,
+          "date": "27-11-2026",
+          "ret1y_pct": -2.4,
           "series": [
-            105.2693,
-            106.5585,
-            108.0092,
-            107.9243,
-            108.4412,
-            108.245,
-            109.2597,
-            109.9947,
-            110.0609,
-            110.2974,
-            110.6309,
-            110.9316,
-            104.8473,
-            104.3467,
-            106.041,
-            106.5851,
-            106.8821,
-            107.1386,
-            106.5592,
-            107.3799
+            105.407,
+            106.3466,
+            107.886,
+            107.9198,
+            108.2153,
+            108.3519,
+            109.2852,
+            109.9907,
+            110.0652,
+            110.1878,
+            110.7584,
+            110.9985,
+            104.7652,
+            104.5215,
+            106.1268,
+            106.5961,
+            106.9164,
+            106.967,
+            106.546,
+            107.3339
           ]
         },
         {
@@ -1212,7 +1212,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-11-28 14:39 IST",
+      "asof": "2026-11-29 14:52 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1225,7 +1225,7 @@
       }
     },
     "flows": {
-      "asof": "2026-11-28 14:39 IST",
+      "asof": "2026-11-29 14:52 IST",
       "status": "ok",
       "data": {
         "dii": {
@@ -1243,50 +1243,57 @@
       }
     },
     "news": {
-      "asof": "2026-11-28 14:39 IST",
+      "asof": "2026-11-29 14:52 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Indian markets rebound in November after months of underperformance: HSBC",
-          "url": "https://www.business-standard.com/markets/news/indian-markets-rebound-in-november-after-months-of-underperformance-hsbc-126112800271_1.html",
-          "published": "Sat, 28 Nov 2026 12:54:49 +0530"
+          "title": "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
+          "url": "https://www.business-standard.com/markets/ipo/markets-ipo-mega-ipos-smaller-equity-floats-jio-nse-sbi-funds-public-shareholding-126112900250_1.html",
+          "published": "Sun, 29 Nov 2026 12:59:53 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Binance gets preliminary approval to establish Asia hub in Bhutan",
-          "url": "https://www.business-standard.com/markets/cryptocurrency/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan-126112800208_1.html",
-          "published": "Sat, 28 Nov 2026 11:10:16 +0530"
+          "title": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
+          "url": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
+          "published": "Sun, 29 Nov 2026 10:54:28 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "WazirX on Bitcoin's Recovery and its Liquidity Test",
-          "url": "https://www.business-standard.com/content/press-releases-ani/wazirx-on-bitcoin-s-recovery-and-its-liquidity-test-126112701068_1.html",
-          "published": "Fri, 27 Nov 2026 18:40:02 +0530"
+          "title": "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
+          "url": "https://www.business-standard.com/markets/cryptocurrency/binance-to-offer-trading-in-over-1-000-hong-kong-stocks-etfs-from-dec-1-126112900153_1.html",
+          "published": "Sun, 29 Nov 2026 10:41:20 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "IT, bank heavyweights drag markets down 1% amid rising crude oil prices",
-          "url": "https://www.business-standard.com/markets/news/it-bank-heavyweights-drag-markets-down-1-amid-rising-crude-oil-prices-126112701207_1.html",
-          "published": "Sat, 28 Nov 2026 00:00:19 +0530"
+          "title": "Mrugesh Trading shares surge 285% in 6 months, market cap nears ₹9,670 cr",
+          "url": "https://www.business-standard.com/markets/news/mrugesh-trading-shares-surge-285-in-6-months-market-cap-nears-9-670-cr-126112701256_1.html",
+          "published": "Sun, 29 Nov 2026 09:35:25 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Zee Entertainment buyback to open on Dec 1, set to close on Dec 7",
-          "url": "https://www.business-standard.com/companies/news/zee-entertainment-buyback-to-open-on-dec-1-set-to-close-on-dec-7-126112701272_1.html",
-          "published": "Fri, 27 Nov 2026 20:29:33 +0530"
+          "title": "Options traders turn cautious as Indian stocks lead global gains in Nov",
+          "url": "https://www.business-standard.com/markets/news/options-traders-turn-cautious-as-indian-stocks-lead-global-gains-in-nov-126112900108_1.html",
+          "published": "Sun, 29 Nov 2026 09:25:46 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Sebi grants Tata Steel extension till Dec 8 for APL Apollo Tubes open offer",
-          "url": "https://www.business-standard.com/markets/news/sebi-grants-tata-steel-extension-till-dec-8-for-apl-apollo-tubes-open-offer-126112701221_1.html",
-          "published": "Fri, 27 Nov 2026 20:03:13 +0530"
+          "title": "Trump family-backed World Liberty crypto token plunges 50% overnight",
+          "url": "https://www.business-standard.com/world-news/trump-family-backed-world-liberty-crypto-token-plunges-50-overnight-126112800964_1.html",
+          "published": "Sat, 28 Nov 2026 22:42:35 +0530"
+        },
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "The Bisleri crackdown, fake hallmarked gold, and more...",
+          "url": "https://finshots.in/archive/the-bisleri-crackdown-fake-hallmarked-gold-and-more/",
+          "published": "Sun, 29 Nov 2026 01:30:30 GMT"
         },
         {
           "source": "Finshots Daily",
@@ -1324,95 +1331,88 @@
           "published": "Tue, 24 Nov 2026 01:30:58 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "Why did 7-Eleven fail in a country obsessed with convenience?",
-          "url": "https://finshots.in/archive/why-did-7-eleven-fail-in-a-country-obsessed-with-convenience/",
-          "published": "Mon, 23 Nov 2026 01:30:41 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
+          "published": "Sun, 29 Nov 2026 13:30:39 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/jaiprakash-power-ventures-cartrade-tech-among-11-smallcap-stocks-that-plunged-the-most-in-a-year-but-mutual-funds-raised-stakes/slideshow/136242594.cms",
-          "published": "Sat, 28 Nov 2026 14:01:12 +0530"
+          "title": "Options show scepticism in world’s best stock market this month",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms",
+          "published": "Sun, 29 Nov 2026 13:24:38 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Concurrent Gainers: 9 stocks that gain for 5 days in a row",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/136241215.cms",
-          "published": "Sat, 28 Nov 2026 12:36:28 +0530"
+          "title": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms",
+          "published": "Sun, 29 Nov 2026 12:36:37 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "LIC portfolio stocks! 10 stocks where LIC had the highest stake in Q2. How many do you own?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/lic-portfolio-stocks-10-stocks-where-lic-had-the-highest-stake-in-q2-how-many-do-you-own/slideshow/136241053.cms",
-          "published": "Sat, 28 Nov 2026 12:23:47 +0530"
+          "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
+          "published": "Sun, 29 Nov 2026 12:11:27 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Bond market to stay cautious ahead of RBI policy: Equirus",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/bond-market-to-stay-cautious-ahead-of-rbi-policy-equirus/articleshow/136240295.cms",
-          "published": "Sat, 28 Nov 2026 11:43:58 +0530"
+          "title": "Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136261459.cms",
+          "published": "Sun, 29 Nov 2026 12:10:08 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "From war premium to demand concerns: What is driving the sharp fall in crude oil prices?",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/from-war-premium-to-demand-concerns-what-is-driving-the-sharp-fall-in-crude-oil-prices/articleshow/136238953.cms",
-          "published": "Sat, 28 Nov 2026 10:35:56 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/microcap-winners-greaves-cotton-thomas-cook-among-10-stocks-with-gains-of-up-to-50/slideshow/136238905.cms",
-          "published": "Sat, 28 Nov 2026 10:21:49 +0530"
+          "title": "India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms",
+          "published": "Sun, 29 Nov 2026 11:52:18 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "TBZ, PC Jewellers, Kalyan, Titan: Gold price down 30% from peak but these jewellery stocks soar up to 244% in 2026 YTD",
-          "url": "https://www.livemint.com/market/stock-market-news/tbz-pc-jewellers-kalyan-titan-gold-price-down-30-from-peak-but-these-jewellery-stocks-soar-up-to-244-in-2026-ytd-11795852433989.html",
-          "published": "Sat, 28 Nov 2026 14:35:49 +0530"
+          "title": "Gold, silver rates crash: Silver prices dip more than gold | What should investors do amid rebound from 15-month low?",
+          "url": "https://www.livemint.com/market/commodities/gold-silver-rates-crash-silver-prices-dip-more-than-gold-what-should-investors-do-amid-rebound-from-15-month-low-11795941232517.html",
+          "published": "Sun, 29 Nov 2026 14:46:14 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Top stocks to buy on Monday, 30 Nov: Choice Broking's Kkunal V recommends three shares for next week | Target, stop loss",
-          "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-on-monday-30-nov-choice-brokings-kkunal-v-recommends-three-shares-for-next-week-target-stop-loss-11795851548679.html",
-          "published": "Sat, 28 Nov 2026 14:04:32 +0530"
+          "title": "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
+          "url": "https://www.livemint.com/market/stock-market-news/best-3-jewellery-stocks-to-buy-experts-pick-titan-blustone-kalyan-jewellers-as-gold-rate-jumps-ahead-of-us-fed-meet-11795938026727.html",
+          "published": "Sun, 29 Nov 2026 14:30:26 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Mint Money Festival | Trust is the wealth that keeps Indian markets moving: NSE CEO Ashish Chauhan",
-          "url": "https://www.livemint.com/market/stock-market-news/mint-money-festival-trust-is-the-wealth-that-keeps-indian-markets-moving-nse-ceo-ashish-chauhan-11795850063118.html",
-          "published": "Sat, 28 Nov 2026 13:54:48 +0530"
+          "title": "Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What investors’ strategy should be",
+          "url": "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
+          "published": "Sun, 29 Nov 2026 13:51:40 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Gold, silver prices stage stunning comeback after 15-month low: Can the rally sustain? Key levels, trading strategy",
-          "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-stage-stunning-comeback-after-15-month-low-can-the-rally-sustain-key-levels-trading-strategy-11795851316845.html",
-          "published": "Sat, 28 Nov 2026 13:20:03 +0530"
+          "title": "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views",
+          "url": "https://www.livemint.com/market/commodities/gold-price-prediction-another-crash-ahead-what-investors-should-expect-ahead-of-us-fed-meeting-experts-views-11795934849924.html",
+          "published": "Sun, 29 Nov 2026 13:01:19 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Gold price prediction 2027: Should investors buy yellow metal after the recent correction? Experts' views",
-          "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-should-investors-buy-yellow-metal-after-the-recent-correction-experts-views-11795848428672.html",
-          "published": "Sat, 28 Nov 2026 13:00:47 +0530"
+          "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+          "url": "https://www.livemint.com/market/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin-11795936560252.html",
+          "published": "Sun, 29 Nov 2026 12:45:59 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Multibagger circuit-to-circuit stock jumps 2350% in 2026, hits 5% upper circuit for 14 days in a row | Do you own?",
-          "url": "https://www.livemint.com/market/stock-market-news/multibagger-circuit-to-circuit-stock-jumps-2350-in-2026-hits-5-upper-circuit-for-14-days-in-a-row-do-you-own-11795845287136.html",
-          "published": "Sat, 28 Nov 2026 12:12:58 +0530"
+          "title": "Stocks to buy in December:ICICI Bank, Eternal, Shadowfax, TVS Motors, among 11 others, JM Financial's top long-term bets",
+          "url": "https://www.livemint.com/market/stocks-to-buy-in-december-icici-bank-eternal-shadowfax-tvs-motors-among-11-others-jm-financials-top-long-term-bets-11795931927406.html",
+          "published": "Sun, 29 Nov 2026 12:29:50 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1458,18 +1458,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-11-28 14:39 IST",
+      "checked_at": "2026-11-29 14:52 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-11-28 14:39 IST",
+      "generated_at": "2026-11-29 14:52 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Foreign flows",
         "conclusion": "Foreign flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs128,594 Cr · 95% of days positive.",
+        "reading": "20-day cumulative: +Rs130,228 Cr · 100% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1518,7 +1518,7 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs128,594 Cr · 95% of days positive.",
+          "reading": "20-day cumulative: +Rs130,228 Cr · 100% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1532,7 +1532,7 @@
           "asset": "Domestic flows",
           "label": "Domestic flows",
           "conclusion": "Domestic flows: sustained selling pressure",
-          "reading": "20-day cumulative: Rs-55,417 Cr · 15% of days positive.",
+          "reading": "20-day cumulative: Rs-55,273 Cr · 15% of days positive.",
           "direction": "bearish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1588,7 +1588,7 @@
           "label": "Foreign flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs128,594 Cr · 95% of days positive.",
+          "reading": "20-day cumulative: +Rs130,228 Cr · 100% of days positive.",
           "conclusion": "Foreign flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1601,7 +1601,7 @@
           "label": "Domestic flows",
           "direction": "bearish",
           "strength": 92,
-          "reading": "20-day cumulative: Rs-55,417 Cr · 15% of days positive.",
+          "reading": "20-day cumulative: Rs-55,273 Cr · 15% of days positive.",
           "conclusion": "Domestic flows: sustained selling pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1614,7 +1614,7 @@
     }
   },
   "key_figures": {
-    "date": "2026-11-28 14:39 IST",
+    "date": "2026-11-29 14:52 IST",
     "usdinr": {
       "last": 93.0,
       "date": "2026-11-27"
@@ -1628,37 +1628,22 @@
       "date": "27-Nov-2026"
     },
     "headlines": [
-      "Indian markets rebound in November after months of underperformance: HSBC",
-      "Binance gets preliminary approval to establish Asia hub in Bhutan",
-      "WazirX on Bitcoin's Recovery and its Liquidity Test",
-      "IT, bank heavyweights drag markets down 1% amid rising crude oil prices",
-      "Zee Entertainment buyback to open on Dec 1, set to close on Dec 7",
-      "Sebi grants Tata Steel extension till Dec 8 for APL Apollo Tubes open offer",
+      "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
+      "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
+      "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
+      "Mrugesh Trading shares surge 285% in 6 months, market cap nears ₹9,670 cr",
+      "Options traders turn cautious as Indian stocks lead global gains in Nov",
+      "Trump family-backed World Liberty crypto token plunges 50% overnight",
+      "The Bisleri crackdown, fake hallmarked gold, and more...",
       "How is SpiceJet surviving, why 7-Eleven failed, and more...",
       "How is SpiceJet still surviving?",
       "Why would a country ask to stay least developed?",
       "Why is India distributing free rations if poverty is falling?",
-      "Why is the Indian Railways abandoning Tatkal?",
-      "Why did 7-Eleven fail in a country obsessed with convenience?"
+      "Why is the Indian Railways abandoning Tatkal?"
     ]
   },
   "changes": {
     "material": [
-      {
-        "kind": "fx",
-        "label": "USD/INR",
-        "detail": "₹93.00 (+0.59%)"
-      },
-      {
-        "kind": "flow",
-        "label": "DII flows",
-        "detail": "₹-556 Cr — direction flipped"
-      },
-      {
-        "kind": "flow",
-        "label": "FII flows",
-        "detail": "₹1,634 Cr"
-      },
       {
         "kind": "news",
         "label": "New headlines",
@@ -1669,12 +1654,12 @@
       {
         "kind": "fx",
         "label": "USD/INR",
-        "detail": "₹93.00 (+0.59%)"
+        "detail": "₹93.00 (+0.00%)"
       },
       {
         "kind": "flow",
         "label": "DII flows",
-        "detail": "₹-556 Cr — direction flipped"
+        "detail": "₹-556 Cr"
       },
       {
         "kind": "flow",
@@ -1687,15 +1672,15 @@
         "detail": "7 new"
       }
     ],
-    "since": "2026-11-27 15:25 IST",
+    "since": "2026-11-28 14:39 IST",
     "new_headlines": [
-      "Indian markets rebound in November after months of underperformance: HSBC",
-      "Binance gets preliminary approval to establish Asia hub in Bhutan",
-      "WazirX on Bitcoin's Recovery and its Liquidity Test",
-      "IT, bank heavyweights drag markets down 1% amid rising crude oil prices",
-      "Zee Entertainment buyback to open on Dec 1, set to close on Dec 7",
-      "Sebi grants Tata Steel extension till Dec 8 for APL Apollo Tubes open offer",
-      "How is SpiceJet surviving, why 7-Eleven failed, and more..."
+      "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
+      "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
+      "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
+      "Mrugesh Trading shares surge 285% in 6 months, market cap nears ₹9,670 cr",
+      "Options traders turn cautious as Indian stocks lead global gains in Nov",
+      "Trump family-backed World Liberty crypto token plunges 50% overnight",
+      "The Bisleri crackdown, fake hallmarked gold, and more..."
     ]
   },
   "summary": {

@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-10-30 13:00 IST",
-  "usdinr": {
-   "last": 95.27,
-   "date": "2026-10-29"
-  },
-  "dii_net": {
-   "net": 1924.41,
-   "date": "29-Oct-2026"
-  },
-  "fii_net": {
-   "net": -943.6,
-   "date": "29-Oct-2026"
-  },
-  "headlines": [
-   "Eternal rallies 6% in two days, stock nears record high; here's why",
-   "Vedanta Oil and Gas shares zoom 18% as Q2 profit rises manifold to ₹746 cr",
-   "Suzlon Energy shares sink 8% after Q2 results miss margin expectations",
-   "Retail investors tap $234 mn in margin funding to trade Jio on debut day",
-   "Silver may slide to $48 as momentum selling deepens: Mirae Asset Sharekhan",
-   "IndiGo jumps 4% as Q2 loss narrows; analysts say earnings outlook weak",
-   "Will cutting LTCG tax on equities bring foreign investors back?",
-   "Is Instamart eating Swiggy alive?",
-   "Anthropic's IPO explained",
-   "Why does CSR money go to richer states?",
-   "The Tesla-SpaceX merger explained",
-   "Pokémon card heist, who made rectangles, and more..."
-  ]
- },
- {
   "date": "2026-10-31 12:48 IST",
   "usdinr": {
    "last": 94.95,
@@ -867,6 +838,35 @@
    "Why is India distributing free rations if poverty is falling?",
    "Why is the Indian Railways abandoning Tatkal?",
    "Why did 7-Eleven fail in a country obsessed with convenience?"
+  ]
+ },
+ {
+  "date": "2026-11-29 14:52 IST",
+  "usdinr": {
+   "last": 93.0,
+   "date": "2026-11-27"
+  },
+  "dii_net": {
+   "net": -556.42,
+   "date": "27-Nov-2026"
+  },
+  "fii_net": {
+   "net": 1634.33,
+   "date": "27-Nov-2026"
+  },
+  "headlines": [
+   "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
+   "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
+   "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
+   "Mrugesh Trading shares surge 285% in 6 months, market cap nears ₹9,670 cr",
+   "Options traders turn cautious as Indian stocks lead global gains in Nov",
+   "Trump family-backed World Liberty crypto token plunges 50% overnight",
+   "The Bisleri crackdown, fake hallmarked gold, and more...",
+   "How is SpiceJet surviving, why 7-Eleven failed, and more...",
+   "How is SpiceJet still surviving?",
+   "Why would a country ask to stay least developed?",
+   "Why is India distributing free rations if poverty is falling?",
+   "Why is the Indian Railways abandoning Tatkal?"
   ]
  }
 ]
