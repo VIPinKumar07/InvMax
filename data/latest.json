@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 14:33 IST",
-  "generated_utc": "2026-11-29T09:03:30+00:00",
+  "generated_at": "2026-11-30 15:43 IST",
+  "generated_utc": "2026-11-30T10:13:46+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,7 +40,7 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-11-29 14:33 IST",
+      "asof": "2026-11-30 15:43 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
@@ -1076,7 +1076,7 @@
       }
     },
     "funds": {
-      "asof": "2026-11-29 14:33 IST",
+      "asof": "2026-11-30 15:43 IST",
       "status": "ok",
       "data": [
         {
@@ -1212,7 +1212,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-11-29 14:52 IST",
+      "asof": "2026-11-30 15:47 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1225,7 +1225,7 @@
       }
     },
     "flows": {
-      "asof": "2026-11-29 14:52 IST",
+      "asof": "2026-11-30 15:47 IST",
       "status": "ok",
       "data": {
         "dii": {
@@ -1243,50 +1243,57 @@
       }
     },
     "news": {
-      "asof": "2026-11-29 14:52 IST",
+      "asof": "2026-11-30 15:48 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
-          "url": "https://www.business-standard.com/markets/ipo/markets-ipo-mega-ipos-smaller-equity-floats-jio-nse-sbi-funds-public-shareholding-126112900250_1.html",
-          "published": "Sun, 29 Nov 2026 12:59:53 +0530"
+          "title": "New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks",
+          "url": "https://www.business-standard.com/markets/news/new-highs-cupid-meesho-radico-mcx-angel-one-among-16-nifty-500-stocks-126113000607_1.html",
+          "published": "Mon, 30 Nov 2026 15:17:44 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
-          "url": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
-          "published": "Sun, 29 Nov 2026 10:54:28 +0530"
+          "title": "Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff",
+          "url": "https://www.business-standard.com/markets/news/retail-traders-chase-leveraged-bets-on-apl-apollo-tata-steel-amid-selloff-126113000623_1.html",
+          "published": "Mon, 30 Nov 2026 15:09:47 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
-          "url": "https://www.business-standard.com/markets/cryptocurrency/binance-to-offer-trading-in-over-1-000-hong-kong-stocks-etfs-from-dec-1-126112900153_1.html",
-          "published": "Sun, 29 Nov 2026 10:41:20 +0530"
+          "title": "Zydus Lifesciences gains 2% on inking deal to acquire Swiss-based Sintetica",
+          "url": "https://www.business-standard.com/markets/news/zydus-lifesciences-gains-2-on-inking-deal-to-acquire-swiss-based-sintetica-126113000583_1.html",
+          "published": "Mon, 30 Nov 2026 14:48:33 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Mrugesh Trading shares surge 285% in 6 months, market cap nears ₹9,670 cr",
-          "url": "https://www.business-standard.com/markets/news/mrugesh-trading-shares-surge-285-in-6-months-market-cap-nears-9-670-cr-126112701256_1.html",
-          "published": "Sun, 29 Nov 2026 09:35:25 +0530"
+          "title": "APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal",
+          "url": "https://www.business-standard.com/markets/news/apl-apollo-tubes-shares-gain-5-as-board-to-deliberate-on-tata-steel-deal-126113000555_1.html",
+          "published": "Mon, 30 Nov 2026 14:27:05 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Options traders turn cautious as Indian stocks lead global gains in Nov",
-          "url": "https://www.business-standard.com/markets/news/options-traders-turn-cautious-as-indian-stocks-lead-global-gains-in-nov-126112900108_1.html",
-          "published": "Sun, 29 Nov 2026 09:25:46 +0530"
+          "title": "Balaji Amines surges 12% after getting licence for pharma-grade products",
+          "url": "https://www.business-standard.com/markets/news/balaji-amines-surges-12-after-getting-licence-for-pharma-grade-products-126113000470_1.html",
+          "published": "Mon, 30 Nov 2026 14:00:57 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Trump family-backed World Liberty crypto token plunges 50% overnight",
-          "url": "https://www.business-standard.com/world-news/trump-family-backed-world-liberty-crypto-token-plunges-50-overnight-126112800964_1.html",
-          "published": "Sat, 28 Nov 2026 22:42:35 +0530"
+          "title": "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat",
+          "url": "https://www.business-standard.com/markets/news/siemens-energy-surges-8-up-5th-straight-day-brokerages-remain-upbeat-126113000437_1.html",
+          "published": "Mon, 30 Nov 2026 13:30:08 +0530"
+        },
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "How is Apple winning in a shrinking smartphone market?",
+          "url": "https://finshots.in/archive/how-is-apple-winning-in-a-shrinking-smartphone-market/",
+          "published": "Mon, 30 Nov 2026 01:30:57 GMT"
         },
         {
           "source": "Finshots Daily",
@@ -1324,95 +1331,88 @@
           "published": "Wed, 25 Nov 2026 01:30:10 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "Why is the Indian Railways abandoning Tatkal?",
-          "url": "https://finshots.in/archive/indian-railways-abandoning-tatkal/",
-          "published": "Tue, 24 Nov 2026 01:30:58 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
+          "published": "Mon, 30 Nov 2026 15:11:26 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
-          "published": "Sun, 29 Nov 2026 13:30:39 +0530"
+          "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
+          "published": "Mon, 30 Nov 2026 14:16:04 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Options show scepticism in world’s best stock market this month",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms",
-          "published": "Sun, 29 Nov 2026 13:24:38 +0530"
+          "title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
+          "published": "Mon, 30 Nov 2026 14:04:50 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms",
-          "published": "Sun, 29 Nov 2026 12:36:37 +0530"
+          "title": "European shares gain on tech boost, Spain election optimism",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-on-tech-boost-spain-election-optimism/articleshow/136288182.cms",
+          "published": "Mon, 30 Nov 2026 14:03:59 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
-          "published": "Sun, 29 Nov 2026 12:11:27 +0530"
+          "title": "Wall Street moves to 23-hour trading from December 6. All you need to know",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
+          "published": "Mon, 30 Nov 2026 13:51:18 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136261459.cms",
-          "published": "Sun, 29 Nov 2026 12:10:08 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms",
-          "published": "Sun, 29 Nov 2026 11:52:18 +0530"
+          "title": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
+          "published": "Mon, 30 Nov 2026 13:38:49 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Gold, silver rates crash: Silver prices dip more than gold | What should investors do amid rebound from 15-month low?",
-          "url": "https://www.livemint.com/market/commodities/gold-silver-rates-crash-silver-prices-dip-more-than-gold-what-should-investors-do-amid-rebound-from-15-month-low-11795941232517.html",
-          "published": "Sun, 29 Nov 2026 14:46:14 +0530"
+          "title": "Small-cap IT stock under 100 jumps 17% after receipt of multi-million-dollar deal from Fortune 500 company; do you own?",
+          "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-under-100-jumps-17-after-receipt-of-multi-million-dollar-deal-from-fortune-500-company-do-you-own-11796028179142.html",
+          "published": "Mon, 30 Nov 2026 14:59:22 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
-          "url": "https://www.livemint.com/market/stock-market-news/best-3-jewellery-stocks-to-buy-experts-pick-titan-blustone-kalyan-jewellers-as-gold-rate-jumps-ahead-of-us-fed-meet-11795938026727.html",
-          "published": "Sun, 29 Nov 2026 14:30:26 +0530"
+          "title": "Gold and silver ETFs decline amid precious metals selloff: Key things and levels investors should watch",
+          "url": "https://www.livemint.com/market/commodities/gold-and-silver-etfs-decline-amid-precious-metals-selloff-key-things-and-levels-investors-should-watch-11796027818453.html",
+          "published": "Mon, 30 Nov 2026 14:51:47 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What investors’ strategy should be",
-          "url": "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
-          "published": "Sun, 29 Nov 2026 13:51:40 +0530"
+          "title": "Bull trend on Dalal Street! Sensex rises 1700 points, Nifty at 26K — why is market rising today? 3 reasons to explain",
+          "url": "https://www.livemint.com/market/stock-market-news/bull-trend-on-dalal-street-sensex-rises-1200-points-nifty-near-26k-why-is-market-rising-today-3-reasons-to-explain-11796028241277.html",
+          "published": "Mon, 30 Nov 2026 14:47:13 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views",
-          "url": "https://www.livemint.com/market/commodities/gold-price-prediction-another-crash-ahead-what-investors-should-expect-ahead-of-us-fed-meeting-experts-views-11795934849924.html",
-          "published": "Sun, 29 Nov 2026 13:01:19 +0530"
+          "title": "Zydus Lifesciences’ US ambition faces a clearance test for saroglitazar",
+          "url": "https://www.livemint.com/market/mark-to-market/zydus-lifesciences-saroglitazar-usfda-approval-delay-11796023860701.html",
+          "published": "Mon, 30 Nov 2026 13:58:10 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
-          "url": "https://www.livemint.com/market/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin-11795936560252.html",
-          "published": "Sun, 29 Nov 2026 12:45:59 +0530"
+          "title": "Cupid share price soars nearly 300% in 2026: What's driving the rally, and can it continue? Check triggers, key levels",
+          "url": "https://www.livemint.com/market/stock-market-news/cupid-share-price-soars-nearly-300-in-2026-whats-driving-the-rally-and-can-it-continue-check-triggers-key-levels-11796024666261.html",
+          "published": "Mon, 30 Nov 2026 13:58:02 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Stocks to buy in December:ICICI Bank, Eternal, Shadowfax, TVS Motors, among 11 others, JM Financial's top long-term bets",
-          "url": "https://www.livemint.com/market/stocks-to-buy-in-december-icici-bank-eternal-shadowfax-tvs-motors-among-11-others-jm-financials-top-long-term-bets-11795931927406.html",
-          "published": "Sun, 29 Nov 2026 12:29:50 +0530"
+          "title": "HDFC Bank shares: Buy or sell? Up 26% in one month; Bank Nifty major jumps 1.5% ahead of RBI MPC meeting",
+          "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-buy-or-sell-up-26-in-one-month-bank-nifty-major-jumps-1-5-ahead-of-rbi-mpc-meeting-11796024252894.html",
+          "published": "Mon, 30 Nov 2026 13:57:36 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1458,18 +1458,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-11-29 14:52 IST",
+      "checked_at": "2026-11-30 15:48 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-11-29 14:52 IST",
+      "generated_at": "2026-11-30 15:48 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Foreign flows",
         "conclusion": "Foreign flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs130,228 Cr · 100% of days positive.",
+        "reading": "20-day cumulative: +Rs124,650 Cr · 100% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1518,7 +1518,7 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs130,228 Cr · 100% of days positive.",
+          "reading": "20-day cumulative: +Rs124,650 Cr · 100% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1532,7 +1532,7 @@
           "asset": "Domestic flows",
           "label": "Domestic flows",
           "conclusion": "Domestic flows: sustained selling pressure",
-          "reading": "20-day cumulative: Rs-55,273 Cr · 15% of days positive.",
+          "reading": "20-day cumulative: Rs-48,657 Cr · 15% of days positive.",
           "direction": "bearish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1588,7 +1588,7 @@
           "label": "Foreign flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs130,228 Cr · 100% of days positive.",
+          "reading": "20-day cumulative: +Rs124,650 Cr · 100% of days positive.",
           "conclusion": "Foreign flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1601,7 +1601,7 @@
           "label": "Domestic flows",
           "direction": "bearish",
           "strength": 92,
-          "reading": "20-day cumulative: Rs-55,273 Cr · 15% of days positive.",
+          "reading": "20-day cumulative: Rs-48,657 Cr · 15% of days positive.",
           "conclusion": "Domestic flows: sustained selling pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1614,7 +1614,7 @@
     }
   },
   "key_figures": {
-    "date": "2026-11-29 14:52 IST",
+    "date": "2026-11-30 15:48 IST",
     "usdinr": {
       "last": 93.0,
       "date": "2026-11-27"
@@ -1628,18 +1628,18 @@
       "date": "27-Nov-2026"
     },
     "headlines": [
-      "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
-      "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
-      "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
-      "Mrugesh Trading shares surge 285% in 6 months, market cap nears ₹9,670 cr",
-      "Options traders turn cautious as Indian stocks lead global gains in Nov",
-      "Trump family-backed World Liberty crypto token plunges 50% overnight",
+      "New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks",
+      "Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff",
+      "Zydus Lifesciences gains 2% on inking deal to acquire Swiss-based Sintetica",
+      "APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal",
+      "Balaji Amines surges 12% after getting licence for pharma-grade products",
+      "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat",
+      "How is Apple winning in a shrinking smartphone market?",
       "The Bisleri crackdown, fake hallmarked gold, and more...",
       "How is SpiceJet surviving, why 7-Eleven failed, and more...",
       "How is SpiceJet still surviving?",
       "Why would a country ask to stay least developed?",
-      "Why is India distributing free rations if poverty is falling?",
-      "Why is the Indian Railways abandoning Tatkal?"
+      "Why is India distributing free rations if poverty is falling?"
     ]
   },
   "changes": {
@@ -1672,15 +1672,15 @@
         "detail": "7 new"
       }
     ],
-    "since": "2026-11-28 14:39 IST",
+    "since": "2026-11-29 14:52 IST",
     "new_headlines": [
-      "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
-      "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
-      "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
-      "Mrugesh Trading shares surge 285% in 6 months, market cap nears ₹9,670 cr",
-      "Options traders turn cautious as Indian stocks lead global gains in Nov",
-      "Trump family-backed World Liberty crypto token plunges 50% overnight",
-      "The Bisleri crackdown, fake hallmarked gold, and more..."
+      "New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks",
+      "Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff",
+      "Zydus Lifesciences gains 2% on inking deal to acquire Swiss-based Sintetica",
+      "APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal",
+      "Balaji Amines surges 12% after getting licence for pharma-grade products",
+      "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat",
+      "How is Apple winning in a shrinking smartphone market?"
     ]
   },
   "summary": {

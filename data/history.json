@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-10-31 12:48 IST",
-  "usdinr": {
-   "last": 94.95,
-   "date": "2026-10-30"
-  },
-  "dii_net": {
-   "net": -817.51,
-   "date": "30-Oct-2026"
-  },
-  "fii_net": {
-   "net": 3598.54,
-   "date": "30-Oct-2026"
-  },
-  "headlines": [
-   "Binance's $6.3 bn hack signals the start of a risky era for crypto security",
-   "Binance crypto exchange's $6.3 bn heist rattles crypto, draws scrutiny",
-   "Binance hack exposes unsolvable crypto risk: Billions can vanish overnight",
-   "Binance hit by record $6.3 bn crypto theft; North Korea suspected",
-   "Global tech giants' spending spooks investors and drives bonds rally",
-   "Sebi imposes ₹1 crore fine on CDSL for multiple compliance lapses",
-   "LTCG tax cut on equities on the cards?, Anthropic's IPO, & more...",
-   "Will cutting LTCG tax on equities bring foreign investors back?",
-   "Is Instamart eating Swiggy alive?",
-   "Anthropic's IPO explained",
-   "Why does CSR money go to richer states?",
-   "The Tesla-SpaceX merger explained"
-  ]
- },
- {
   "date": "2026-11-01 13:20 IST",
   "usdinr": {
    "last": 94.95,
@@ -867,6 +838,35 @@
    "Why would a country ask to stay least developed?",
    "Why is India distributing free rations if poverty is falling?",
    "Why is the Indian Railways abandoning Tatkal?"
+  ]
+ },
+ {
+  "date": "2026-11-30 15:48 IST",
+  "usdinr": {
+   "last": 93.0,
+   "date": "2026-11-27"
+  },
+  "dii_net": {
+   "net": -556.42,
+   "date": "27-Nov-2026"
+  },
+  "fii_net": {
+   "net": 1634.33,
+   "date": "27-Nov-2026"
+  },
+  "headlines": [
+   "New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks",
+   "Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff",
+   "Zydus Lifesciences gains 2% on inking deal to acquire Swiss-based Sintetica",
+   "APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal",
+   "Balaji Amines surges 12% after getting licence for pharma-grade products",
+   "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat",
+   "How is Apple winning in a shrinking smartphone market?",
+   "The Bisleri crackdown, fake hallmarked gold, and more...",
+   "How is SpiceJet surviving, why 7-Eleven failed, and more...",
+   "How is SpiceJet still surviving?",
+   "Why would a country ask to stay least developed?",
+   "Why is India distributing free rations if poverty is falling?"
   ]
  }
 ]
