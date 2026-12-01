@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-01 13:20 IST",
-  "usdinr": {
-   "last": 94.95,
-   "date": "2026-10-30"
-  },
-  "dii_net": {
-   "net": -817.51,
-   "date": "30-Oct-2026"
-  },
-  "fii_net": {
-   "net": 3598.54,
-   "date": "30-Oct-2026"
-  },
-  "headlines": [
-   "US probing possible North Korean link to $6.3 bn Binance hack: Trump",
-   "Sebi bars EKI Energy, MD Dabkara, others from market; imposes penalty",
-   "Binance says 90% of assets stolen in record hack have been replenished",
-   "Sebi aims to make capital markets more accessible, resilient: Chairman",
-   "Binance's $6.3 bn hack signals the start of a risky era for crypto security",
-   "Binance crypto exchange's $6.3 bn heist rattles crypto, draws scrutiny",
-   "The iPhone Duo Crackgate, who came up with the weekend, and more...",
-   "LTCG tax cut on equities on the cards?, Anthropic's IPO, & more...",
-   "Will cutting LTCG tax on equities bring foreign investors back?",
-   "Is Instamart eating Swiggy alive?",
-   "Anthropic's IPO explained",
-   "Why does CSR money go to richer states?"
-  ]
- },
- {
   "date": "2026-11-02 13:26 IST",
   "usdinr": {
    "last": 94.95,
@@ -867,6 +838,35 @@
    "How is SpiceJet still surviving?",
    "Why would a country ask to stay least developed?",
    "Why is India distributing free rations if poverty is falling?"
+  ]
+ },
+ {
+  "date": "2026-12-01 23:21 IST",
+  "usdinr": {
+   "last": 92.5,
+   "date": "2026-12-01"
+  },
+  "dii_net": {
+   "net": -119.36,
+   "date": "01-Dec-2026"
+  },
+  "fii_net": {
+   "net": 604.06,
+   "date": "01-Dec-2026"
+  },
+  "headlines": [
+   "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high",
+   "BlackRock sees India growth easing to 7% in 2027 as policy buffers fade",
+   "FPIs remain net buyers on every trading day in November, invest ₹1.62 trn",
+   "GIFT City retail fund investments, investor base nearly doubled in Q2",
+   "Sebi chief flags risks of financial firms relying on common tech providers",
+   "M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint",
+   "Why did COP31 fail?",
+   "How is Apple winning in a shrinking smartphone market?",
+   "The Bisleri crackdown, fake hallmarked gold, and more...",
+   "How is SpiceJet surviving, why 7-Eleven failed, and more...",
+   "How is SpiceJet still surviving?",
+   "Why would a country ask to stay least developed?"
   ]
  }
 ]
