@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-02 13:26 IST",
-  "usdinr": {
-   "last": 94.95,
-   "date": "2026-10-30"
-  },
-  "dii_net": {
-   "net": -817.51,
-   "date": "30-Oct-2026"
-  },
-  "fii_net": {
-   "net": 3598.54,
-   "date": "30-Oct-2026"
-  },
-  "headlines": [
-   "Devyani International sinks 8% from day's high despite Q2 turnaround",
-   "Bank of Baroda gains 5% on record profit in Q2; here's what brokerages say",
-   "Indraprastha Gas tanks 10%, hits 52-week low on disappointing Q2 results",
-   "Sebi backs removal of long-term capital gains tax for foreign investors",
-   "PB Fintech slumps 7% as ad spends bite in Q2; analysts say worst priced in",
-   "IndiGo up 5% in 2 sessions on Q2, softer oil, new aviation rules in focus",
-   "Has China's AI bubble already burst?",
-   "The iPhone Duo Crackgate, who came up with the weekend, and more...",
-   "LTCG tax cut on equities on the cards?, Anthropic's IPO, & more...",
-   "Will cutting LTCG tax on equities bring foreign investors back?",
-   "Is Instamart eating Swiggy alive?",
-   "Anthropic's IPO explained"
-  ]
- },
- {
   "date": "2026-11-03 13:46 IST",
   "usdinr": {
    "last": 94.91,
@@ -867,6 +838,35 @@
    "How is SpiceJet surviving, why 7-Eleven failed, and more...",
    "How is SpiceJet still surviving?",
    "Why would a country ask to stay least developed?"
+  ]
+ },
+ {
+  "date": "2026-12-03 04:32 IST",
+  "usdinr": {
+   "last": 92.99,
+   "date": "2026-12-02"
+  },
+  "dii_net": {
+   "net": 2268.03,
+   "date": "02-Dec-2026"
+  },
+  "fii_net": {
+   "net": 1288.4,
+   "date": "02-Dec-2026"
+  },
+  "headlines": [
+   "Buffett amassed billions with a simple strategy: Do your homework",
+   "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts",
+   "BSE gets Sebi's approval to launch derivatives on MSCI India index",
+   "Sebi flags risks of unregulated foreign securities after account breaches",
+   "Divi's Labs gains 2%, hits record high; Laurus Labs, Sai Life also shine",
+   "Multibagger stock: Why are Aether Industries shares up 5% in trade?",
+   "As we prepare for 6G, has 5G even paid off?",
+   "Why did COP31 fail?",
+   "How is Apple winning in a shrinking smartphone market?",
+   "The Bisleri crackdown, fake hallmarked gold, and more...",
+   "How is SpiceJet surviving, why 7-Eleven failed, and more...",
+   "How is SpiceJet still surviving?"
   ]
  }
 ]
