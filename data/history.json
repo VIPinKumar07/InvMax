@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-03 13:46 IST",
-  "usdinr": {
-   "last": 94.91,
-   "date": "2026-11-02"
-  },
-  "dii_net": {
-   "net": -392.2,
-   "date": "02-Nov-2026"
-  },
-  "fii_net": {
-   "net": 3114.68,
-   "date": "02-Nov-2026"
-  },
-  "headlines": [
-   "M K Sons Fine Jewels IPO: Shares may list at marginal premium of 6%",
-   "GRSE jumps 9% on ₹53,866-crore deal; logs best one-day gain in 6 months",
-   "Gold, silver prices fall on expectations of tighter monetary policy",
-   "India's gold demand likely to fall to six-year low in 2026 on price rise",
-   "Bosch jumps 5%, hits new high on bonus, stock split plan; up 76% since Apr",
-   "Sensex soars 3,300-points in 4 days: Is it time to sell the rally?",
-   "The problem with cryptocurrency",
-   "Has China's AI bubble already burst?",
-   "The iPhone Duo Crackgate, who came up with the weekend, and more...",
-   "LTCG tax cut on equities on the cards?, Anthropic's IPO, & more...",
-   "Will cutting LTCG tax on equities bring foreign investors back?",
-   "Is Instamart eating Swiggy alive?"
-  ]
- },
- {
   "date": "2026-11-04 13:17 IST",
   "usdinr": {
    "last": 94.75,
@@ -867,6 +838,35 @@
    "The Bisleri crackdown, fake hallmarked gold, and more...",
    "How is SpiceJet surviving, why 7-Eleven failed, and more...",
    "How is SpiceJet still surviving?"
+  ]
+ },
+ {
+  "date": "2026-12-04 07:49 IST",
+  "usdinr": {
+   "last": 92.97,
+   "date": "2026-12-03"
+  },
+  "dii_net": {
+   "net": 2268.03,
+   "date": "02-Dec-2026"
+  },
+  "fii_net": {
+   "net": 1288.4,
+   "date": "02-Dec-2026"
+  },
+  "headlines": [
+   "Unhappy relatives at the Tata Steel-APL Apollo wedding",
+   "What's going on with the TVS group?",
+   "As we prepare for 6G, has 5G even paid off?",
+   "Why did COP31 fail?",
+   "How is Apple winning in a shrinking smartphone market?",
+   "The Bisleri crackdown, fake hallmarked gold, and more...",
+   "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
+   "Mapping the Market: Goldman shares ready to rebound",
+   "American Eagle falls as concerns around women's denim business linger",
+   "IEX incorporates wholly-owned subsidiary for mineral trading",
+   "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
+   "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs"
   ]
  }
 ]
