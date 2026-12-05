@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-04 13:17 IST",
-  "usdinr": {
-   "last": 94.75,
-   "date": "2026-11-03"
-  },
-  "dii_net": {
-   "net": -3678.85,
-   "date": "03-Nov-2026"
-  },
-  "fii_net": {
-   "net": 6836.81,
-   "date": "03-Nov-2026"
-  },
-  "headlines": [
-   "'India's crypto market to broaden, smaller cities to aid growth'",
-   "Bombay Coated & Special Steels may list at 10% premium, signals grey market",
-   "Adani Ports, Bosch, Divi's Labs, Marico, Welspun Living hit record highs",
-   "RBI forms financial markets consultative panel headed by Dy Guv Rohit Jain",
-   "RBI forms markets panel with Citi, Morgan Stanley, SBI as members",
-   "Parag Milk Foods shares surge 13% as firm posts highest-ever revenue in Q2",
-   "How astrology became a big bucks business in India",
-   "The problem with cryptocurrency",
-   "Has China's AI bubble already burst?",
-   "The iPhone Duo Crackgate, who came up with the weekend, and more...",
-   "LTCG tax cut on equities on the cards?, Anthropic's IPO, & more...",
-   "Will cutting LTCG tax on equities bring foreign investors back?"
-  ]
- },
- {
   "date": "2026-11-05 13:42 IST",
   "usdinr": {
    "last": 94.64,
@@ -867,6 +838,35 @@
    "IEX incorporates wholly-owned subsidiary for mineral trading",
    "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
    "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs"
+  ]
+ },
+ {
+  "date": "2026-12-05 15:00 IST",
+  "usdinr": {
+   "last": 92.98,
+   "date": "2026-12-04"
+  },
+  "dii_net": {
+   "net": 743.19,
+   "date": "04-Dec-2026"
+  },
+  "fii_net": {
+   "net": -456.31,
+   "date": "04-Dec-2026"
+  },
+  "headlines": [
+   "TVS Group drama, the Tata Steel-APL Apollo deal, & more…",
+   "Unhappy relatives at the Tata Steel-APL Apollo wedding",
+   "What's going on with the TVS group?",
+   "As we prepare for 6G, has 5G even paid off?",
+   "Why did COP31 fail?",
+   "How is Apple winning in a shrinking smartphone market?",
+   "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+   "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+   "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
+   "Natural gas remains range-bound despite seasonal demand surge",
+   "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
+   "In the wreckage of crypto, a warning for Wall Street’s tech boom"
   ]
  }
 ]

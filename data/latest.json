@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 07:48 IST",
-  "generated_utc": "2026-12-04T02:18:35+00:00",
+  "generated_at": "2026-12-05 14:59 IST",
+  "generated_utc": "2026-12-05T09:29:54+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,22 +40,18 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-04 07:48 IST",
+      "asof": "2026-12-05 14:59 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
-        "asof": "2026-12-03",
+        "asof": "2026-12-04",
         "rates": {
-          "EUR": 0.92362,
-          "GBP": 0.7703,
-          "INR": 92.97,
-          "JPY": 160.35
+          "EUR": 0.92584,
+          "GBP": 0.77227,
+          "INR": 92.98,
+          "JPY": 161.05
         },
         "usdinr_history": [
-          {
-            "date": "2025-12-04",
-            "v": 89.87
-          },
           {
             "date": "2025-12-05",
             "v": 89.94
@@ -1071,12 +1067,16 @@
           {
             "date": "2026-12-03",
             "v": 92.97
+          },
+          {
+            "date": "2026-12-04",
+            "v": 92.98
           }
         ]
       }
     },
     "funds": {
-      "asof": "2026-12-04 07:48 IST",
+      "asof": "2026-12-05 14:59 IST",
       "status": "ok",
       "data": [
         {
@@ -1113,60 +1113,60 @@
           "code": "120503",
           "label": "Large Cap (sample)",
           "scheme": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
-          "nav": 118.2764,
-          "date": "02-12-2026",
-          "ret1y_pct": 5.95,
+          "nav": 118.5862,
+          "date": "03-12-2026",
+          "ret1y_pct": 6.58,
           "series": [
-            104.8552,
-            107.1679,
-            110.2355,
-            108.763,
-            108.7132,
-            109.7608,
-            112.4068,
-            111.8357,
-            109.8211,
-            107.1759,
-            110.2945,
-            96.2768,
-            105.2845,
-            103.0948,
-            108.6895,
-            110.6762,
-            112.6299,
-            105.836,
-            106.8197,
-            118.2764
+            104.6451,
+            106.9783,
+            110.74,
+            107.8724,
+            107.4756,
+            108.9191,
+            111.8699,
+            111.8311,
+            109.5506,
+            107.1918,
+            108.9345,
+            96.2753,
+            105.7449,
+            103.5959,
+            109.4883,
+            111.5685,
+            112.9309,
+            105.55,
+            107.9758,
+            118.5862
           ]
         },
         {
           "code": "118989",
           "label": "Mid Cap (sample)",
           "scheme": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-          "nav": 231.43,
-          "date": "02-12-2026",
-          "ret1y_pct": 2.28,
+          "nav": 231.181,
+          "date": "03-12-2026",
+          "ret1y_pct": 2.26,
           "series": [
-            194.352,
-            205.363,
-            207.644,
-            217.979,
-            213.959,
-            218.333,
-            220.415,
-            223.442,
-            224.885,
-            217.297,
-            224.603,
-            204.038,
-            219.606,
-            218.882,
-            227.179,
-            232.749,
-            237.066,
-            221.354,
-            215.986,
-            231.43
+            195.51,
+            205.023,
+            209.226,
+            218.204,
+            214.837,
+            218.769,
+            219.563,
+            224.146,
+            223.507,
+            217.845,
+            225.855,
+            199.417,
+            217.72,
+            219.673,
+            229.575,
+            233.488,
+            237.519,
+            220.579,
+            218.226,
+            231.181
           ]
         },
         {
@@ -1212,7 +1212,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-04 07:49 IST",
+      "asof": "2026-12-05 15:00 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1225,27 +1225,34 @@
       }
     },
     "flows": {
-      "asof": "2026-12-03 04:32 IST",
-      "status": "stale",
+      "asof": "2026-12-05 15:00 IST",
+      "status": "ok",
       "data": {
         "dii": {
-          "date": "02-Dec-2026",
-          "buy": 17077.29,
-          "sell": 14809.26,
-          "net": 2268.03
+          "date": "04-Dec-2026",
+          "buy": 16147.01,
+          "sell": 15403.82,
+          "net": 743.19
         },
         "fii": {
-          "date": "02-Dec-2026",
-          "buy": 18495.01,
-          "sell": 17206.61,
-          "net": 1288.4
+          "date": "04-Dec-2026",
+          "buy": 12452.48,
+          "sell": 12908.79,
+          "net": -456.31
         }
       }
     },
     "news": {
-      "asof": "2026-12-04 07:49 IST",
+      "asof": "2026-12-05 15:00 IST",
       "status": "ok",
       "data": [
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "TVS Group drama, the Tata Steel-APL Apollo deal, & more…",
+          "url": "https://finshots.in/archive/tvs-group-drama-the-tata-steel-apl-apollo-deal-more/",
+          "published": "Sat, 05 Dec 2026 01:30:47 GMT"
+        },
         {
           "source": "Finshots Daily",
           "weight": "high",
@@ -1282,95 +1289,88 @@
           "published": "Mon, 30 Nov 2026 01:30:57 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "The Bisleri crackdown, fake hallmarked gold, and more...",
-          "url": "https://finshots.in/archive/the-bisleri-crackdown-fake-hallmarked-gold-and-more/",
-          "published": "Sun, 29 Nov 2026 01:30:30 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
+          "published": "Sat, 05 Dec 2026 13:04:33 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
-          "published": "Fri, 04 Dec 2026 06:33:49 +0530"
+          "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+          "published": "Sat, 05 Dec 2026 12:57:14 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Mapping the Market: Goldman shares ready to rebound",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms",
-          "published": "Thu, 03 Dec 2026 20:45:07 +0530"
+          "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
+          "published": "Sat, 05 Dec 2026 11:37:39 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "American Eagle falls as concerns around women's denim business linger",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms",
-          "published": "Thu, 03 Dec 2026 20:42:59 +0530"
+          "title": "Natural gas remains range-bound despite seasonal demand surge",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms",
+          "published": "Sat, 05 Dec 2026 11:32:27 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "IEX incorporates wholly-owned subsidiary for mineral trading",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms",
-          "published": "Thu, 03 Dec 2026 19:23:20 +0530"
+          "title": "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/lg-electronics-dr-lal-pathlabs-among-7-mid-and-small-cap-stocks-axis-securities-is-bullish-on-with-up-to-31-upside-do-you-own-any/slideshow/136472185.cms",
+          "published": "Sat, 05 Dec 2026 10:59:46 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms",
-          "published": "Thu, 03 Dec 2026 19:21:42 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms",
-          "published": "Thu, 03 Dec 2026 19:19:43 +0530"
+          "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
+          "published": "Sat, 05 Dec 2026 10:37:39 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-          "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
-          "published": "Fri, 04 Dec 2026 07:37:42 +0530"
+          "title": "Gold price forecast: FXEmpire sees potential rally towards ₹1.45 lakh/10 grams as bullion reclaims key average",
+          "url": "https://www.livemint.com/market/commodities/gold-price-forecast-fxempire-sees-potential-rally-towards-rs-1-45-lakh-10-grams-as-bullion-reclaims-key-average-11796460865014.html",
+          "published": "Sat, 05 Dec 2026 14:55:57 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Crypto crisis depends as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues",
-          "url": "https://www.livemint.com/market/cryptocurrency/crypto-crisis-depends-as-bitcoin-fails-to-offer-refuge-demand-for-ai-stocks-as-risk-asset-continues-11796345373191.html",
-          "published": "Fri, 04 Dec 2026 07:03:07 +0530"
+          "title": "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under ₹200 | Target, SL",
+          "url": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html",
+          "published": "Sat, 05 Dec 2026 14:40:52 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "RBI MPC Meeting LIVE: Hike decision today at 10 AM; Watch Governor's speech - amid expectations, all eyes on impact",
-          "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html",
-          "published": "Fri, 04 Dec 2026 06:45:37 +0530"
+          "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+          "url": "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
+          "published": "Sat, 05 Dec 2026 14:33:32 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "The Indian stock market is suddenly hot again. Money could keep pouring in.",
-          "url": "https://www.livemint.com/market/the-indian-stock-market-is-suddenly-hot-again-money-could-keep-pouring-in-11796346284148.html",
-          "published": "Fri, 04 Dec 2026 06:35:36 +0530"
+          "title": "Nasdaq, NYSE Arca, and more: 5 US stock exchanges to trade 23 hours a day from Dec 6: How 23/5 trading will work?",
+          "url": "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html",
+          "published": "Sat, 05 Dec 2026 13:24:08 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Raja Venkatraman recommends three stocks for 4 December",
-          "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-4-december-11796344975311.html",
-          "published": "Fri, 04 Dec 2026 06:30:40 +0530"
+          "title": "SEBI shares details of revised market framework: CAS, F&O trading hours, expiry-day settlement; check start date",
+          "url": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html",
+          "published": "Sat, 05 Dec 2026 11:56:11 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "FPIs turn cautious ahead of RBI MPC policy decision",
-          "url": "https://www.livemint.com/market/fpis-turn-cautious-ahead-of-rbi-mpc-policy-decision-11796312250192.html",
-          "published": "Fri, 04 Dec 2026 06:00:39 +0530"
+          "title": "IREDA board approves up to ₹2,994 crore fundraising through QIP. What does it mean for PSU shares?",
+          "url": "https://www.livemint.com/market/stock-market-news/ireda-board-approves-up-to-rs-2-994-crore-fundraising-through-qip-what-does-it-mean-for-psu-shares-11796447353580.html",
+          "published": "Sat, 05 Dec 2026 11:14:42 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1416,18 +1416,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-04 07:49 IST",
+      "checked_at": "2026-12-05 15:00 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-04 07:49 IST",
+      "generated_at": "2026-12-05 15:00 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Foreign flows",
         "conclusion": "Foreign flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs100,225 Cr · 100% of days positive.",
+        "reading": "20-day cumulative: +Rs94,032 Cr · 95% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1476,7 +1476,7 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs100,225 Cr · 100% of days positive.",
+          "reading": "20-day cumulative: +Rs94,032 Cr · 95% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1490,9 +1490,9 @@
           "asset": "Domestic flows",
           "label": "Domestic flows",
           "conclusion": "Domestic flows: sustained selling pressure",
-          "reading": "20-day cumulative: Rs-22,302 Cr · 25% of days positive.",
+          "reading": "20-day cumulative: Rs-19,305 Cr · 30% of days positive.",
           "direction": "bearish",
-          "strength": 92,
+          "strength": 89,
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1504,9 +1504,9 @@
           "asset": "Rupee",
           "label": "Rupee",
           "conclusion": "Rupee strengthening — supportive backdrop",
-          "reading": "USD/INR moved -1.8% over the last month (now 92.97).",
+          "reading": "USD/INR moved -1.6% over the last month (now 92.98).",
           "direction": "bullish",
-          "strength": 76,
+          "strength": 74,
           "rule": "1-month change in USD/INR",
           "source": {
             "name": "ECB / Frankfurter",
@@ -1519,8 +1519,8 @@
           "id": "rupee",
           "label": "Rupee",
           "direction": "bullish",
-          "strength": 76,
-          "reading": "USD/INR moved -1.8% over the last month (now 92.97).",
+          "strength": 74,
+          "reading": "USD/INR moved -1.6% over the last month (now 92.98).",
           "conclusion": "Rupee strengthening — supportive backdrop",
           "rule": "1-month change in USD/INR",
           "source": {
@@ -1546,7 +1546,7 @@
           "label": "Foreign flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs100,225 Cr · 100% of days positive.",
+          "reading": "20-day cumulative: +Rs94,032 Cr · 95% of days positive.",
           "conclusion": "Foreign flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1558,8 +1558,8 @@
           "id": "flow_dii_net",
           "label": "Domestic flows",
           "direction": "bearish",
-          "strength": 92,
-          "reading": "20-day cumulative: Rs-22,302 Cr · 25% of days positive.",
+          "strength": 89,
+          "reading": "20-day cumulative: Rs-19,305 Cr · 30% of days positive.",
           "conclusion": "Domestic flows: sustained selling pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1572,74 +1572,78 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-04 07:49 IST",
+    "date": "2026-12-05 15:00 IST",
     "usdinr": {
-      "last": 92.97,
-      "date": "2026-12-03"
+      "last": 92.98,
+      "date": "2026-12-04"
     },
     "dii_net": {
-      "net": 2268.03,
-      "date": "02-Dec-2026"
+      "net": 743.19,
+      "date": "04-Dec-2026"
     },
     "fii_net": {
-      "net": 1288.4,
-      "date": "02-Dec-2026"
+      "net": -456.31,
+      "date": "04-Dec-2026"
     },
     "headlines": [
+      "TVS Group drama, the Tata Steel-APL Apollo deal, & more…",
       "Unhappy relatives at the Tata Steel-APL Apollo wedding",
       "What's going on with the TVS group?",
       "As we prepare for 6G, has 5G even paid off?",
       "Why did COP31 fail?",
       "How is Apple winning in a shrinking smartphone market?",
-      "The Bisleri crackdown, fake hallmarked gold, and more...",
-      "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
-      "Mapping the Market: Goldman shares ready to rebound",
-      "American Eagle falls as concerns around women's denim business linger",
-      "IEX incorporates wholly-owned subsidiary for mineral trading",
-      "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
-      "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs"
+      "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+      "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
+      "Natural gas remains range-bound despite seasonal demand surge",
+      "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
+      "In the wreckage of crypto, a warning for Wall Street’s tech boom"
     ]
   },
   "changes": {
     "material": [
       {
+        "kind": "flow",
+        "label": "FII flows",
+        "detail": "₹-456 Cr — direction flipped"
+      },
+      {
         "kind": "news",
         "label": "New headlines",
-        "detail": "8 new"
+        "detail": "7 new"
       }
     ],
     "all": [
       {
         "kind": "fx",
         "label": "USD/INR",
-        "detail": "₹92.97 (-0.02%)"
+        "detail": "₹92.98 (+0.01%)"
       },
       {
         "kind": "flow",
         "label": "DII flows",
-        "detail": "₹2,268 Cr"
+        "detail": "₹743 Cr"
       },
       {
         "kind": "flow",
         "label": "FII flows",
-        "detail": "₹1,288 Cr"
+        "detail": "₹-456 Cr — direction flipped"
       },
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "8 new"
+        "detail": "7 new"
       }
     ],
-    "since": "2026-12-03 04:32 IST",
+    "since": "2026-12-04 07:49 IST",
     "new_headlines": [
-      "Unhappy relatives at the Tata Steel-APL Apollo wedding",
-      "What's going on with the TVS group?",
-      "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
-      "Mapping the Market: Goldman shares ready to rebound",
-      "American Eagle falls as concerns around women's denim business linger",
-      "IEX incorporates wholly-owned subsidiary for mineral trading",
-      "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
-      "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs"
+      "TVS Group drama, the Tata Steel-APL Apollo deal, & more…",
+      "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+      "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
+      "Natural gas remains range-bound despite seasonal demand surge",
+      "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
+      "In the wreckage of crypto, a warning for Wall Street’s tech boom"
     ]
   },
   "summary": {
@@ -1647,14 +1651,14 @@
       "fx",
       "funds",
       "rates",
+      "flows",
       "news"
     ],
     "failed": [
       "macro",
-      "indices",
-      "flows"
+      "indices"
     ],
-    "healthy": 4,
+    "healthy": 5,
     "total": 7
   }
 }
