@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06 14:40 IST",
-  "generated_utc": "2026-12-06T09:10:41+00:00",
+  "generated_at": "2026-12-07 15:42 IST",
+  "generated_utc": "2026-12-07T10:12:59+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,7 +40,7 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-06 14:40 IST",
+      "asof": "2026-12-07 15:43 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
@@ -1076,7 +1076,7 @@
       }
     },
     "funds": {
-      "asof": "2026-12-06 14:40 IST",
+      "asof": "2026-12-07 15:43 IST",
       "status": "ok",
       "data": [
         {
@@ -1173,30 +1173,30 @@
           "code": "119063",
           "label": "Debt / Short Duration (sample)",
           "scheme": "HDFC Nifty 50 Index Fund - Direct Plan - Growth Option",
-          "nav": 251.3026,
-          "date": "02-12-2026",
-          "ret1y_pct": -1.32,
+          "nav": 251.5818,
+          "date": "04-12-2026",
+          "ret1y_pct": -1.2,
           "series": [
-            232.462,
-            239.2261,
-            239.5586,
-            241.8836,
-            242.4988,
-            246.8267,
-            251.3765,
-            252.2881,
-            254.3515,
-            243.4927,
-            247.221,
-            221.8611,
-            235.0556,
-            227.6401,
-            234.371,
-            237.7481,
-            236.6091,
-            222.3328,
-            225.6639,
-            251.3026
+            234.4184,
+            239.6057,
+            241.3228,
+            242.7709,
+            243.5204,
+            244.6735,
+            252.2708,
+            254.666,
+            253.037,
+            246.3425,
+            247.9165,
+            217.1184,
+            234.4802,
+            227.8602,
+            237.0303,
+            242.4339,
+            235.4289,
+            219.4499,
+            233.0721,
+            251.5818
           ]
         }
       ]
@@ -1212,7 +1212,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-06 14:41 IST",
+      "asof": "2026-12-07 15:43 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1225,7 +1225,7 @@
       }
     },
     "flows": {
-      "asof": "2026-12-06 14:41 IST",
+      "asof": "2026-12-07 15:43 IST",
       "status": "ok",
       "data": {
         "dii": {
@@ -1243,9 +1243,16 @@
       }
     },
     "news": {
-      "asof": "2026-12-06 14:41 IST",
+      "asof": "2026-12-07 15:43 IST",
       "status": "ok",
       "data": [
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "Did Indian companies betray the government?",
+          "url": "https://finshots.in/archive/did-indian-companies-betray-the-government/",
+          "published": "Mon, 07 Dec 2026 01:30:31 GMT"
+        },
         {
           "source": "Finshots Daily",
           "weight": "high",
@@ -1282,95 +1289,88 @@
           "published": "Wed, 02 Dec 2026 01:30:20 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "Why did COP31 fail?",
-          "url": "https://finshots.in/archive/why-did-cop31-fail/",
-          "published": "Tue, 01 Dec 2026 01:30:11 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms",
+          "published": "Mon, 07 Dec 2026 14:00:26 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "SpiceJet's Q4 loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
-          "published": "Sun, 06 Dec 2026 13:21:41 +0530"
+          "title": "India bonds steady as traders await Fed decision",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
+          "published": "Mon, 07 Dec 2026 12:58:49 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "2026 in crypto: What changed, what held up, and the road ahead for India",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-for-india/articleshow/136495657.cms",
-          "published": "Sun, 06 Dec 2026 13:13:04 +0530"
+          "title": "23-hour US stock trading begins: Opportunities and risks for global investors",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms",
+          "published": "Mon, 07 Dec 2026 12:33:24 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms",
-          "published": "Sun, 06 Dec 2026 10:10:14 +0530"
+          "title": "India bonds seen rising as Treasury yields dip on weak US data",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms",
+          "published": "Mon, 07 Dec 2026 12:29:15 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms",
-          "published": "Sun, 06 Dec 2026 10:00:00 +0530"
+          "title": "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms",
+          "published": "Mon, 07 Dec 2026 11:53:47 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Empower India among 4 penny stocks that crashed up to 71% in six months",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
-          "published": "Sun, 06 Dec 2026 09:57:33 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms",
-          "published": "Sat, 05 Dec 2026 17:05:02 +0530"
+          "title": "Global Markets: 5 key triggers investors will track this week",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-5-key-triggers-investors-will-track-this-week/slideshow/136516838.cms",
+          "published": "Mon, 07 Dec 2026 11:27:14 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss",
-          "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html",
-          "published": "Sun, 06 Dec 2026 14:24:59 +0530"
+          "title": "Small-cap stock under ₹50 Sudarshan Pharma hits 20% upper circuit; what's driving the rally?",
+          "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-sudarshan-pharma-hits-20-upper-circuit-whats-driving-the-rally-11796634913520.html",
+          "published": "Mon, 07 Dec 2026 15:33:04 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Raymond vs Azad Engineering vs PTC Industries: Which is a better defence stock to buy? Experts' views, target, stoploss",
-          "url": "https://www.livemint.com/market/stock-market-news/raymond-vs-azad-engineering-vs-ptc-industries-which-is-a-better-defence-stock-to-buy-experts-views-target-stoploss-11796544376332.html",
-          "published": "Sun, 06 Dec 2026 13:58:36 +0530"
+          "title": "Multibagger defence stock Apollo Micro Systems retraces 8% from record high; opportunity to buy? Experts' views, target",
+          "url": "https://www.livemint.com/market/stock-market-news/multibagger-defence-stock-apollo-micro-systems-retraces-8-from-record-high-opportunity-to-buy-experts-views-target-11796635454527.html",
+          "published": "Mon, 07 Dec 2026 15:31:49 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Anthropic vs NVIDIA: Which stock to buy amid AI warnings? Experts' views, target price, stop-loss",
-          "url": "https://www.livemint.com/market/stock-market-news/anthropic-vs-nvidia-which-stock-to-buy-amid-ai-warnings-experts-views-target-price-stoploss-11796544252978.html",
-          "published": "Sun, 06 Dec 2026 13:57:18 +0530"
+          "title": "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
+          "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-up-72-in-6-months-stock-jumps-5-gold-prices-rebound-q2-profit-surge-in-focus-buy-or-sell-11796632846015.html",
+          "published": "Mon, 07 Dec 2026 14:40:35 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Bitcoin prices plunge below $42,000 for first time in 3 yrs on AI-driven threats; Standard Chartered cuts forecast",
-          "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-standard-chartered-cuts-forecast-for-2027-11796538439922.html",
-          "published": "Sun, 06 Dec 2026 12:54:21 +0530"
+          "title": "Up 4335% in one year! Multibagger NBFC stock hits 5% upper circuit for 19th straight session; do you own this share?",
+          "url": "https://www.livemint.com/market/stock-market-news/up-4335-in-one-year-multibagger-nbfc-stock-hits-5-upper-circuit-for-19th-straight-session-do-you-own-this-share-11796630646659.html",
+          "published": "Mon, 07 Dec 2026 14:39:50 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list",
-          "url": "https://www.livemint.com/market/stock-market-news/top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal-india-among-10-shares-paying-highest-dividend-full-list-11796534952896.html",
-          "published": "Sun, 06 Dec 2026 11:37:44 +0530"
+          "title": "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price",
+          "url": "https://www.livemint.com/market/stock-market-news/cybersecurity-stock-saksoft-jumps-13-extends-rally-for-third-straight-session-heres-why-check-returns-target-price-11796631173567.html",
+          "published": "Mon, 07 Dec 2026 14:26:26 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week",
-          "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html",
-          "published": "Sun, 06 Dec 2026 10:42:56 +0530"
+          "title": "Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch",
+          "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-cupid-touches-52-week-high-soars-331-in-2026-gives-21-000-returns-in-5-years-key-levels-to-watch-11796626845918.html",
+          "published": "Mon, 07 Dec 2026 13:40:11 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1416,18 +1416,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-06 14:41 IST",
+      "checked_at": "2026-12-07 15:43 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-06 14:41 IST",
+      "generated_at": "2026-12-07 15:43 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Foreign flows",
         "conclusion": "Foreign flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs87,839 Cr · 90% of days positive.",
+        "reading": "20-day cumulative: +Rs81,646 Cr · 85% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1460,7 +1460,7 @@
           },
           {
             "label": "Domestic flows",
-            "conclusion": "Domestic flows: sustained selling pressure",
+            "conclusion": "Domestic flows: mildly negative on balance",
             "direction": "bearish",
             "source": {
               "name": "NSE FII/DII (accumulated)",
@@ -1476,7 +1476,7 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs87,839 Cr · 90% of days positive.",
+          "reading": "20-day cumulative: +Rs81,646 Cr · 85% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1489,10 +1489,10 @@
           "scope": "regime",
           "asset": "Domestic flows",
           "label": "Domestic flows",
-          "conclusion": "Domestic flows: sustained selling pressure",
-          "reading": "20-day cumulative: Rs-16,308 Cr · 35% of days positive.",
+          "conclusion": "Domestic flows: mildly negative on balance",
+          "reading": "20-day cumulative: Rs-13,311 Cr · 40% of days positive.",
           "direction": "bearish",
-          "strength": 83,
+          "strength": 77,
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1546,7 +1546,7 @@
           "label": "Foreign flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs87,839 Cr · 90% of days positive.",
+          "reading": "20-day cumulative: +Rs81,646 Cr · 85% of days positive.",
           "conclusion": "Foreign flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1558,9 +1558,9 @@
           "id": "flow_dii_net",
           "label": "Domestic flows",
           "direction": "bearish",
-          "strength": 83,
-          "reading": "20-day cumulative: Rs-16,308 Cr · 35% of days positive.",
-          "conclusion": "Domestic flows: sustained selling pressure",
+          "strength": 77,
+          "reading": "20-day cumulative: Rs-13,311 Cr · 40% of days positive.",
+          "conclusion": "Domestic flows: mildly negative on balance",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1572,7 +1572,7 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-06 14:41 IST",
+    "date": "2026-12-07 15:43 IST",
     "usdinr": {
       "last": 92.98,
       "date": "2026-12-04"
@@ -1586,18 +1586,18 @@
       "date": "04-Dec-2026"
     },
     "headlines": [
+      "Did Indian companies betray the government?",
       "Life lessons from Buffett, personalised podcasts, and more...",
       "TVS Group drama, the Tata Steel-APL Apollo deal, & more…",
       "Unhappy relatives at the Tata Steel-APL Apollo wedding",
       "What's going on with the TVS group?",
       "As we prepare for 6G, has 5G even paid off?",
-      "Why did COP31 fail?",
-      "SpiceJet's Q4 loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
-      "2026 in crypto: What changed, what held up, and the road ahead for India",
-      "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
-      "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
-      "Empower India among 4 penny stocks that crashed up to 71% in six months",
-      "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions"
+      "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
+      "India bonds steady as traders await Fed decision",
+      "23-hour US stock trading begins: Opportunities and risks for global investors",
+      "India bonds seen rising as Treasury yields dip on weak US data",
+      "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
+      "Global Markets: 5 key triggers investors will track this week"
     ]
   },
   "changes": {
@@ -1630,15 +1630,15 @@
         "detail": "7 new"
       }
     ],
-    "since": "2026-12-05 15:00 IST",
+    "since": "2026-12-06 14:41 IST",
     "new_headlines": [
-      "Life lessons from Buffett, personalised podcasts, and more...",
-      "SpiceJet's Q4 loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
-      "2026 in crypto: What changed, what held up, and the road ahead for India",
-      "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
-      "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
-      "Empower India among 4 penny stocks that crashed up to 71% in six months",
-      "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions"
+      "Did Indian companies betray the government?",
+      "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
+      "India bonds steady as traders await Fed decision",
+      "23-hour US stock trading begins: Opportunities and risks for global investors",
+      "India bonds seen rising as Treasury yields dip on weak US data",
+      "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
+      "Global Markets: 5 key triggers investors will track this week"
     ]
   },
   "summary": {
