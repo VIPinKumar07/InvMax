@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-07 13:01 IST",
-  "usdinr": {
-   "last": 93.92,
-   "date": "2026-11-06"
-  },
-  "dii_net": {
-   "net": -5968.7,
-   "date": "06-Nov-2026"
-  },
-  "fii_net": {
-   "net": 13749.82,
-   "date": "06-Nov-2026"
-  },
-  "headlines": [
-   "India should scrap capital gains tax on foreign investors: Edelweiss chief",
-   "Wall Street rebounds as chip stocks rally after heavy AI-related selloff",
-   "WazirX Celebrates Diwali with 50% off Futures Trading Fees in The Big Futures Fest",
-   "China-linked tools used in AI-driven cyberattacks on Indian financial firms",
-   "Samvat 2082: Commodities witness sharp volatility as crude surges",
-   "Best-ever Samvat for IPOs: Record ₹2.23 trillion raised, up 19.6%",
-   "Carlsberg's impressive margins, Binance's $6 billion heist, & more...",
-   "Carlsberg's profit margins look great. But...",
-   "Why can't India simply build bigger strategic oil reserves?",
-   "How astrology became a big bucks business in India",
-   "The problem with cryptocurrency",
-   "Has China's AI bubble already burst?"
-  ]
- },
- {
   "date": "2026-11-08 13:13 IST",
   "usdinr": {
    "last": 93.92,
@@ -867,6 +838,35 @@
    "India bonds seen rising as Treasury yields dip on weak US data",
    "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
    "Global Markets: 5 key triggers investors will track this week"
+  ]
+ },
+ {
+  "date": "2026-12-08 17:36 IST",
+  "usdinr": {
+   "last": 92.73,
+   "date": "2026-12-07"
+  },
+  "dii_net": {
+   "net": 3344.6,
+   "date": "07-Dec-2026"
+  },
+  "fii_net": {
+   "net": 683.64,
+   "date": "07-Dec-2026"
+  },
+  "headlines": [
+   "How Decathlon beat Nike and Adidas at their own game",
+   "Did Indian companies betray the government?",
+   "Life lessons from Buffett, personalised podcasts, and more...",
+   "TVS Group drama, the Tata Steel-APL Apollo deal, & more…",
+   "Unhappy relatives at the Tata Steel-APL Apollo wedding",
+   "What's going on with the TVS group?",
+   "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
+   "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead",
+   "Rupee closes at one-week high on foreign inflows, exporter hedging",
+   "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
+   "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
+   "Indian bonds rally alongside Treasuries as oil slips"
   ]
  }
 ]
