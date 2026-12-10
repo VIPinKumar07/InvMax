@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-09 13:53 IST",
-  "usdinr": {
-   "last": 93.92,
-   "date": "2026-11-06"
-  },
-  "dii_net": {
-   "net": -700.31,
-   "date": "08-Nov-2026"
-  },
-  "fii_net": {
-   "net": -0.25,
-   "date": "08-Nov-2026"
-  },
-  "headlines": [
-   "ZEEL extends gains, rises 11% in 2 days as board to mull buyback, dividend",
-   "PVR Inox rises 3% to 52-wk high as Ramayana's box-office biz tops ₹500 cr",
-   "Pharma shares shine: Sai, Gland, Divi's, Laurus, Glenmark surge up to 9%",
-   "Gold, silver extend gains as softer oil prices ease inflation concerns",
-   "Multibagger stock: Sai Life Sciences surges 9% to record high after Q2 nos",
-   "Jubilant FoodWorks dips 5% post Q2, but brokerages remain firm; here's why",
-   "Why is China paying its people to shop?",
-   "Carlsberg's impressive margins, Binance's $6 billion heist, & more...",
-   "Carlsberg's profit margins look great. But...",
-   "Why can't India simply build bigger strategic oil reserves?",
-   "How astrology became a big bucks business in India",
-   "The problem with cryptocurrency"
-  ]
- },
- {
   "date": "2026-11-10 14:10 IST",
   "usdinr": {
    "last": 93.93,
@@ -867,6 +838,35 @@
    "Oyo’s five-year IPO journey: From Rs 8,430 crore issue in 2021 to Rs 3,350 crore",
    "What's driving Microsoft's latest stock market rally?",
    "Can Synopsys sustain its rally after strong FY27 guidance?"
+  ]
+ },
+ {
+  "date": "2026-12-10 21:13 IST",
+  "usdinr": {
+   "last": 92.78,
+   "date": "2026-12-10"
+  },
+  "dii_net": {
+   "net": 3944.39,
+   "date": "10-Dec-2026"
+  },
+  "fii_net": {
+   "net": 4985.56,
+   "date": "10-Dec-2026"
+  },
+  "headlines": [
+   "IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike",
+   "Sebi proposes easing ESG rating norms, allowing entry of global players",
+   "Equity MF inflows fall 79% to 42-month low as redemptions hit record high",
+   "IndusInd Bank probe: SAT rejects Khurana's plea for wider document access",
+   "Global industry bodies back Sebi's plan to scrap FPI disclosure framework",
+   "Reliance slips 3%, trades lower for third day; down 8% thus far in December",
+   "Why soaring food prices aren't making farmers richer",
+   "The economics of delimitation",
+   "How Decathlon beat Nike and Adidas at their own game",
+   "Did Indian companies betray the government?",
+   "Life lessons from Buffett, personalised podcasts, and more...",
+   "TVS Group drama, the Tata Steel-APL Apollo deal, & more…"
   ]
  }
 ]
