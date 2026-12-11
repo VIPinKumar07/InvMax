@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-10 14:10 IST",
-  "usdinr": {
-   "last": 93.93,
-   "date": "2026-11-09"
-  },
-  "dii_net": {
-   "net": -7172.53,
-   "date": "09-Nov-2026"
-  },
-  "fii_net": {
-   "net": 7212.22,
-   "date": "09-Nov-2026"
-  },
-  "headlines": [
-   "Asian stocks rise amid falling oil prices on hopes of US-Iran talks",
-   "Stock market holiday: NSE, BSE to remain closed for Diwali-Balipratipada",
-   "HSBC upgrades Indian equities to 'overweight', cuts China to 'neutral'",
-   "How to choose a foreign broker? Check the plumbing, not just the app",
-   "NSE deploys liquid cooling for AI infra, plans over 80 GPUs this quarter",
-   "IFSCA may let researchers in GIFT City to launch model portfolios",
-   "How startups are rewriting the defence industry",
-   "Why is China paying its people to shop?",
-   "Carlsberg's impressive margins, Binance's $6 billion heist, & more...",
-   "Carlsberg's profit margins look great. But...",
-   "Why can't India simply build bigger strategic oil reserves?",
-   "How astrology became a big bucks business in India"
-  ]
- },
- {
   "date": "2026-11-11 13:31 IST",
   "usdinr": {
    "last": 93.93,
@@ -867,6 +838,35 @@
    "Did Indian companies betray the government?",
    "Life lessons from Buffett, personalised podcasts, and more...",
    "TVS Group drama, the Tata Steel-APL Apollo deal, & more…"
+  ]
+ },
+ {
+  "date": "2026-12-11 22:22 IST",
+  "usdinr": {
+   "last": 92.42,
+   "date": "2026-12-11"
+  },
+  "dii_net": {
+   "net": 1272.32,
+   "date": "11-Dec-2026"
+  },
+  "fii_net": {
+   "net": -444.45,
+   "date": "11-Dec-2026"
+  },
+  "headlines": [
+   "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
+   "Svatantra Microfin sets ₹104-110 price band for IPO opening December 16",
+   "Navi IPO: ED cases against Sachin Bansal, past RBI action among key risks",
+   "Shalimar Paints extends rally, zooms 65% in 1 month; hits 52-week high",
+   "Crompton Greaves Consumer gains 6% on foray into Industrial Motor segment",
+   "Sachin Bansal-led Navi files draft papers with Sebi for ₹ 3,000 cr IPO",
+   "The Atomberg Technologies IPO explained",
+   "Why soaring food prices aren't making farmers richer",
+   "The economics of delimitation",
+   "How Decathlon beat Nike and Adidas at their own game",
+   "Did Indian companies betray the government?",
+   "Life lessons from Buffett, personalised podcasts, and more..."
   ]
  }
 ]
