@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-11 13:31 IST",
-  "usdinr": {
-   "last": 93.93,
-   "date": "2026-11-10"
-  },
-  "dii_net": {
-   "net": -7172.53,
-   "date": "09-Nov-2026"
-  },
-  "fii_net": {
-   "net": 7212.22,
-   "date": "09-Nov-2026"
-  },
-  "headlines": [
-   "Gold faces inflation headwinds on hawkish Fed tilt; $4,150 stays key hurdle",
-   "Whirlpool gains 3% even as Q2 PAT sinks 40%; ICICI Sec maintains 'Reduce'",
-   "Nifty Bank index rallies 4% in two days, nears record high; here's why",
-   "Avanti Feeds shares stumble 6% as Q2 profit more than halves to ₹69 crore",
-   "MRF shares gain after Q2 results; Centrum bullish, sees margin recovery",
-   "Bank Nifty tops 61,000, nears all-time high; what do charts say?",
-   "Should India worry about money flowing overseas?",
-   "How startups are rewriting the defence industry",
-   "Why is China paying its people to shop?",
-   "Carlsberg's impressive margins, Binance's $6 billion heist, & more...",
-   "Carlsberg's profit margins look great. But...",
-   "Why can't India simply build bigger strategic oil reserves?"
-  ]
- },
- {
   "date": "2026-11-12 14:09 IST",
   "usdinr": {
    "last": 93.69,
@@ -867,6 +838,35 @@
    "How Decathlon beat Nike and Adidas at their own game",
    "Did Indian companies betray the government?",
    "Life lessons from Buffett, personalised podcasts, and more..."
+  ]
+ },
+ {
+  "date": "2026-12-12 21:22 IST",
+  "usdinr": {
+   "last": 92.42,
+   "date": "2026-12-11"
+  },
+  "dii_net": {
+   "net": 1272.32,
+   "date": "11-Dec-2026"
+  },
+  "fii_net": {
+   "net": -444.45,
+   "date": "11-Dec-2026"
+  },
+  "headlines": [
+   "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
+   "Bitcoin in 2027: Experts predict price range, key triggers and risks",
+   "Markets log weekly gains amid inflation concerns as oil prices decline",
+   "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
+   "Svatantra Microfin sets ₹104-110 price band for IPO opening December 16",
+   "Shalimar Paints extends rally, zooms 65% in 1 month; hits 52-week high",
+   "The economics of delimitation, Atomberg IPO, and more…",
+   "The Atomberg Technologies IPO explained",
+   "Why soaring food prices aren't making farmers richer",
+   "The economics of delimitation",
+   "How Decathlon beat Nike and Adidas at their own game",
+   "Did Indian companies betray the government?"
   ]
  }
 ]
