@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12 21:21 IST",
-  "generated_utc": "2026-12-12T15:51:41+00:00",
+  "generated_at": "2026-12-13 20:15 IST",
+  "generated_utc": "2026-12-13T14:45:13+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,7 +40,7 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-12 21:21 IST",
+      "asof": "2026-12-13 20:15 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
@@ -1076,7 +1076,7 @@
       }
     },
     "funds": {
-      "asof": "2026-12-12 21:21 IST",
+      "asof": "2026-12-13 20:15 IST",
       "status": "ok",
       "data": [
         {
@@ -1212,7 +1212,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-12 21:22 IST",
+      "asof": "2026-12-13 20:16 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1225,7 +1225,7 @@
       }
     },
     "flows": {
-      "asof": "2026-12-12 21:22 IST",
+      "asof": "2026-12-13 20:16 IST",
       "status": "ok",
       "data": {
         "dii": {
@@ -1243,50 +1243,57 @@
       }
     },
     "news": {
-      "asof": "2026-12-12 21:22 IST",
+      "asof": "2026-12-13 20:16 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
-          "url": "https://www.business-standard.com/content/press-releases-ani/wazirx-on-crypto-sliding-after-fed-hike-despite-etf-inflows-126121101083_1.html",
-          "published": "Fri, 11 Dec 2026 19:05:16 +0530"
+          "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+          "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
+          "published": "Sun, 13 Dec 2026 19:44:10 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Bitcoin in 2027: Experts predict price range, key triggers and risks",
-          "url": "https://www.business-standard.com/finance/personal-finance/bitcoin-in-2027-experts-predict-price-range-key-triggers-and-risks-126121100317_1.html",
-          "published": "Fri, 11 Dec 2026 11:17:58 +0530"
+          "title": "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
+          "url": "https://www.business-standard.com/markets/ipo/eight-ipos-including-carlsberg-svatantra-microfin-to-open-next-week-126121300415_1.html",
+          "published": "Sun, 13 Dec 2026 15:21:16 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Markets log weekly gains amid inflation concerns as oil prices decline",
-          "url": "https://www.business-standard.com/markets/news/markets-log-weekly-gains-amid-inflation-concerns-as-oil-prices-decline-126121101327_1.html",
-          "published": "Fri, 11 Dec 2026 22:52:28 +0530"
+          "title": "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week",
+          "url": "https://www.business-standard.com/markets/news/cpi-wpi-inflation-crude-oil-prices-fii-flows-to-guide-markets-this-week-126121300399_1.html",
+          "published": "Sun, 13 Dec 2026 14:48:40 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
-          "url": "https://www.business-standard.com/markets/news/indian-investors-feel-the-heat-of-wall-street-s-ai-reversal-amid-selloff-126121101115_1.html",
-          "published": "Fri, 11 Dec 2026 20:49:09 +0530"
+          "title": "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
+          "url": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-to-focus-on-organic-growth-debt-cut-over-buyouts-post-ipo-ritesh-agarwal-126121300223_1.html",
+          "published": "Sun, 13 Dec 2026 12:19:03 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Svatantra Microfin sets ₹104-110 price band for IPO opening December 16",
-          "url": "https://www.business-standard.com/markets/ipo/svatantra-microfin-sets-104-110-price-band-for-ipo-opening-december-16-126121101120_1.html",
-          "published": "Fri, 11 Dec 2026 19:30:58 +0530"
+          "title": "MSEDCL's IPO could pave way for more state power utility listings: Experts",
+          "url": "https://www.business-standard.com/markets/ipo/msedcl-s-ipo-could-pave-way-for-more-state-power-utility-listings-experts-126121300233_1.html",
+          "published": "Sun, 13 Dec 2026 11:51:11 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Shalimar Paints extends rally, zooms 65% in 1 month; hits 52-week high",
-          "url": "https://www.business-standard.com/markets/news/shalimar-paints-extends-rally-zooms-65-in-1-month-hits-52-week-high-126121100632_1.html",
-          "published": "Fri, 11 Dec 2026 15:19:46 +0530"
+          "title": "India's $814 billion stock market comeback faces fresh tests in 2027",
+          "url": "https://www.business-standard.com/markets/news/india-s-814-billion-stock-market-comeback-faces-fresh-tests-in-2027-126121300194_1.html",
+          "published": "Sun, 13 Dec 2026 10:29:44 +0530"
+        },
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more...",
+          "url": "https://finshots.in/archive/grandmas-and-the-business-of-warmth-what-can-a-tortoise-teach-us-about-human-ageing-and-more/",
+          "published": "Sun, 13 Dec 2026 01:30:45 GMT"
         },
         {
           "source": "Finshots Daily",
@@ -1324,95 +1331,88 @@
           "published": "Tue, 08 Dec 2026 01:30:29 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "Did Indian companies betray the government?",
-          "url": "https://finshots.in/archive/did-indian-companies-betray-the-government/",
-          "published": "Mon, 07 Dec 2026 01:30:31 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms",
+          "published": "Sun, 13 Dec 2026 15:08:31 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Titan Company to raise Rs 2,500 crore through NCDs",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
-          "published": "Sat, 12 Dec 2026 17:43:14 +0530"
+          "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
+          "published": "Sun, 13 Dec 2026 14:01:16 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
-          "published": "Sat, 12 Dec 2026 17:08:44 +0530"
+          "title": "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
+          "published": "Sun, 13 Dec 2026 13:11:18 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
-          "published": "Sat, 12 Dec 2026 15:20:34 +0530"
+          "title": "Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
+          "published": "Sun, 13 Dec 2026 11:52:35 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "10 stocks that delivered the most consistent returns over 5 years, with up to 58% CAGR",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/10-stocks-that-delivered-the-most-consistent-returns-over-5-years-with-up-to-58-cagr/slideshow/136677579.cms",
-          "published": "Sat, 12 Dec 2026 15:09:55 +0530"
+          "title": "MSEDCL IPO may usher in new phase for state-owned power utilities in capital markets: Experts",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms",
+          "published": "Sun, 13 Dec 2026 11:34:56 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Stock Watch: 5 unique stocks held by a single mutual fund in November gain up to 119% in FY27",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/stock-watch-5-unique-stocks-held-by-a-single-mutual-fund-in-november-gain-up-to-119-in-fy27/slideshow/136677398.cms",
-          "published": "Sat, 12 Dec 2026 15:03:56 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "​Beyond the IPO buzz: How Eternal, Swiggy and 5 other new-age stocks fared since listing",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-ipo-buzz-how-eternal-swiggy-and-5-other-new-age-stocks-fared-since-listing/slideshow/136677261.cms",
-          "published": "Sat, 12 Dec 2026 14:52:41 +0530"
+          "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+          "published": "Sun, 13 Dec 2026 11:31:25 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Motilal Oswal sees 56% upside on this technical textile stock- up 13% from its IPO price - Do you own? Check target",
-          "url": "https://www.livemint.com/market/stock-market-news/motilal-oswal-sees-56-upside-on-this-technical-textile-stock-up-13-from-its-ipo-price-do-you-own-check-target-11797086403311.html",
-          "published": "Sat, 12 Dec 2026 20:13:25 +0530"
+          "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+          "url": "https://www.livemint.com/market/emergingmarket-rally-has-room-to-run-wall-street-banks-say-11797169323634.html",
+          "published": "Sun, 13 Dec 2026 19:12:03 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
-          "url": "https://www.livemint.com/market/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out-11797086258646.html",
-          "published": "Sat, 12 Dec 2026 20:07:38 +0530"
+          "title": "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels",
+          "url": "https://www.livemint.com/market/stock-market-news/nifty-50-hovers-at-26-000-can-the-benchmark-reclaim-its-record-high-next-week-key-resistance-and-support-levels-11797168538312.html",
+          "published": "Sun, 13 Dec 2026 19:06:08 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "CMR Green Technologies share price down 20% in six months - Choice sees 39% upside potential - Check target, rationale",
-          "url": "https://www.livemint.com/market/stock-market-news/cmr-green-technologies-share-price-down-20-in-six-months-choice-sees-39-upside-potential-check-target-rationale-11797074204088.html",
-          "published": "Sat, 12 Dec 2026 19:21:50 +0530"
+          "title": "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
+          "url": "https://www.livemint.com/market/stock-market-news/indian-stocks-eye-12th-consecutive-annual-gain-in-2027-as-814-billion-rally-revives-market-optimism-11797164144594.html",
+          "published": "Sun, 13 Dec 2026 18:38:06 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "OYO IPO: Siddharth Malhotra to Ashish Kacholia - Check star-studded investor club backing Ritesh Agarwal-led PRISM",
-          "url": "https://www.livemint.com/market/ipo/oyo-ipo-siddharth-malhotra-to-ashish-kacholia-check-star-studded-investor-club-backing-ritesh-agarwal-led-prism-11797077645637.html",
-          "published": "Sat, 12 Dec 2026 17:50:49 +0530"
+          "title": "India-Canada massive US $50 bn trade deal: Jewellery, pharma among 6 sectors to benefit most | List, top stocks to watch",
+          "url": "https://www.livemint.com/market/stock-market-news/indiacanada-massive-us-50-bn-trade-deal-jewellery-pharma-among-6-sectors-to-benefit-most-list-top-stocks-to-watch-11797165236028.html",
+          "published": "Sun, 13 Dec 2026 18:14:21 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels",
-          "url": "https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-what-lies-ahead-for-these-three-metals-in-2027-expert-decodes-outlook-key-levels-11797069849517.html",
-          "published": "Sat, 12 Dec 2026 16:15:34 +0530"
+          "title": "PSU stock to buy: ICICI Securities sees 27 upside potential in this energy stock - Do you own it? Check target price",
+          "url": "https://www.livemint.com/market/stock-market-news/psu-stock-to-buy-icici-securities-sees-27-upside-potential-in-this-energy-stock-do-you-own-it-check-target-price-11797164951639.html",
+          "published": "Sun, 13 Dec 2026 18:02:26 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "After 58% wealth erosion in 2026 YTD: BofA Securities downgrades PI Industries | Check share price target, rationale",
-          "url": "https://www.livemint.com/market/stock-market-news/after-58-wealth-erosion-in-2026-ytd-bofa-securities-downgrades-pi-industries-check-share-price-target-rationale-11797065692369.html",
-          "published": "Sat, 12 Dec 2026 15:40:04 +0530"
+          "title": "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak and deliver sustained gains?",
+          "url": "https://www.livemint.com/market/stock-market-news/nifty-50-vs-nikkei-225-can-indian-stock-market-replicate-japans-12-year-winning-streak-and-deliver-sustained-gains-11797160482989.html",
+          "published": "Sun, 13 Dec 2026 17:32:35 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1458,18 +1458,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-12 21:22 IST",
+      "checked_at": "2026-12-13 20:16 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-12 21:22 IST",
+      "generated_at": "2026-12-13 20:16 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Foreign flows",
         "conclusion": "Foreign flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs57,192 Cr · 75% of days positive.",
+        "reading": "20-day cumulative: +Rs46,439 Cr · 70% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1518,9 +1518,23 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs57,192 Cr · 75% of days positive.",
+          "reading": "20-day cumulative: +Rs46,439 Cr · 70% of days positive.",
           "direction": "bullish",
           "strength": 92,
+          "rule": "20-day cumulative net flow + share of positive days",
+          "source": {
+            "name": "NSE FII/DII (accumulated)",
+            "url": "https://www.nseindia.com/reports/fii-dii"
+          }
+        },
+        {
+          "scope": "regime",
+          "asset": "Domestic flows",
+          "label": "Domestic flows",
+          "conclusion": "Domestic flows: mildly positive on balance",
+          "reading": "20-day cumulative: +Rs14,697 Cr · 60% of days positive.",
+          "direction": "bullish",
+          "strength": 79,
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1539,20 +1553,6 @@
           "source": {
             "name": "ECB / Frankfurter",
             "url": "https://www.frankfurter.app/"
-          }
-        },
-        {
-          "scope": "regime",
-          "asset": "Domestic flows",
-          "label": "Domestic flows",
-          "conclusion": "Domestic flows: mildly positive on balance",
-          "reading": "20-day cumulative: +Rs8,565 Cr · 55% of days positive.",
-          "direction": "bullish",
-          "strength": 67,
-          "rule": "20-day cumulative net flow + share of positive days",
-          "source": {
-            "name": "NSE FII/DII (accumulated)",
-            "url": "https://www.nseindia.com/reports/fii-dii"
           }
         }
       ],
@@ -1588,7 +1588,7 @@
           "label": "Foreign flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs57,192 Cr · 75% of days positive.",
+          "reading": "20-day cumulative: +Rs46,439 Cr · 70% of days positive.",
           "conclusion": "Foreign flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1600,8 +1600,8 @@
           "id": "flow_dii_net",
           "label": "Domestic flows",
           "direction": "bullish",
-          "strength": 67,
-          "reading": "20-day cumulative: +Rs8,565 Cr · 55% of days positive.",
+          "strength": 79,
+          "reading": "20-day cumulative: +Rs14,697 Cr · 60% of days positive.",
           "conclusion": "Domestic flows: mildly positive on balance",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1614,7 +1614,7 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-12 21:22 IST",
+    "date": "2026-12-13 20:16 IST",
     "usdinr": {
       "last": 92.42,
       "date": "2026-12-11"
@@ -1628,18 +1628,18 @@
       "date": "11-Dec-2026"
     },
     "headlines": [
-      "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
-      "Bitcoin in 2027: Experts predict price range, key triggers and risks",
-      "Markets log weekly gains amid inflation concerns as oil prices decline",
-      "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
-      "Svatantra Microfin sets ₹104-110 price band for IPO opening December 16",
-      "Shalimar Paints extends rally, zooms 65% in 1 month; hits 52-week high",
+      "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+      "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
+      "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week",
+      "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
+      "MSEDCL's IPO could pave way for more state power utility listings: Experts",
+      "India's $814 billion stock market comeback faces fresh tests in 2027",
+      "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more...",
       "The economics of delimitation, Atomberg IPO, and more…",
       "The Atomberg Technologies IPO explained",
       "Why soaring food prices aren't making farmers richer",
       "The economics of delimitation",
-      "How Decathlon beat Nike and Adidas at their own game",
-      "Did Indian companies betray the government?"
+      "How Decathlon beat Nike and Adidas at their own game"
     ]
   },
   "changes": {
@@ -1647,7 +1647,7 @@
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "4 new"
+        "detail": "7 new"
       }
     ],
     "all": [
@@ -1669,15 +1669,18 @@
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "4 new"
+        "detail": "7 new"
       }
     ],
-    "since": "2026-12-11 22:22 IST",
+    "since": "2026-12-12 21:22 IST",
     "new_headlines": [
-      "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
-      "Bitcoin in 2027: Experts predict price range, key triggers and risks",
-      "Markets log weekly gains amid inflation concerns as oil prices decline",
-      "The economics of delimitation, Atomberg IPO, and more…"
+      "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+      "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
+      "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week",
+      "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
+      "MSEDCL's IPO could pave way for more state power utility listings: Experts",
+      "India's $814 billion stock market comeback faces fresh tests in 2027",
+      "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more..."
     ]
   },
   "summary": {
