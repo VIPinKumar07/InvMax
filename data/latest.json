@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13 20:15 IST",
-  "generated_utc": "2026-12-13T14:45:13+00:00",
+  "generated_at": "2026-12-14 21:31 IST",
+  "generated_utc": "2026-12-14T16:01:39+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,16 +40,16 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-13 20:15 IST",
+      "asof": "2026-12-14 21:31 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
-        "asof": "2026-12-11",
+        "asof": "2026-12-14",
         "rates": {
-          "EUR": 0.92421,
-          "GBP": 0.77177,
-          "INR": 92.42,
-          "JPY": 161.2
+          "EUR": 0.92989,
+          "GBP": 0.77681,
+          "INR": 92.19,
+          "JPY": 161.87
         },
         "usdinr_history": [
           {
@@ -1071,132 +1071,136 @@
           {
             "date": "2026-12-11",
             "v": 92.42
+          },
+          {
+            "date": "2026-12-14",
+            "v": 92.19
           }
         ]
       }
     },
     "funds": {
-      "asof": "2026-12-13 20:15 IST",
+      "asof": "2026-12-14 21:31 IST",
       "status": "ok",
       "data": [
         {
           "code": "119551",
           "label": "Flexicap (sample)",
           "scheme": "Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment",
-          "nav": 107.424,
-          "date": "10-12-2026",
-          "ret1y_pct": -2.57,
+          "nav": 107.4929,
+          "date": "11-12-2026",
+          "ret1y_pct": -2.47,
           "series": [
-            106.1959,
-            107.5193,
-            107.4384,
-            108.1729,
-            108.0899,
-            108.5131,
-            109.6125,
-            110.2658,
-            110.2247,
-            110.0855,
-            111.0261,
-            103.9142,
-            104.8762,
-            105.3084,
-            106.5587,
-            107.0834,
-            107.2101,
-            106.9663,
-            107.4135,
-            107.424
+            106.2867,
+            107.5534,
+            107.4577,
+            108.1979,
+            108.0985,
+            108.5708,
+            109.6404,
+            110.2743,
+            110.2799,
+            110.0922,
+            111.0653,
+            103.9918,
+            104.8696,
+            105.5793,
+            106.5776,
+            107.0971,
+            107.2176,
+            106.983,
+            107.3882,
+            107.4929
           ]
         },
         {
           "code": "120503",
           "label": "Large Cap (sample)",
           "scheme": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
-          "nav": 119.1465,
-          "date": "10-12-2026",
-          "ret1y_pct": 8.61,
+          "nav": 119.8303,
+          "date": "11-12-2026",
+          "ret1y_pct": 9.85,
           "series": [
-            103.5049,
-            107.5533,
-            110.133,
-            108.1149,
-            108.7666,
-            108.9326,
-            110.4431,
-            111.1487,
-            111.2492,
-            109.0137,
-            105.405,
-            103.2833,
-            105.6066,
-            103.5259,
-            108.7362,
-            112.7941,
-            111.2363,
-            104.0104,
-            114.9682,
-            119.1465
+            102.6314,
+            108.4007,
+            109.9783,
+            108.0923,
+            108.9265,
+            109.3201,
+            110.9776,
+            109.6141,
+            111.3106,
+            109.1756,
+            103.3882,
+            102.5494,
+            103.3384,
+            103.1873,
+            109.7969,
+            113.0722,
+            111.1566,
+            105.1415,
+            115.9794,
+            119.8303
           ]
         },
         {
           "code": "118989",
           "label": "Mid Cap (sample)",
           "scheme": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-          "nav": 232.817,
-          "date": "10-12-2026",
-          "ret1y_pct": 3.81,
+          "nav": 233.351,
+          "date": "11-12-2026",
+          "ret1y_pct": 3.86,
           "series": [
-            196.381,
-            207.48,
-            214.426,
-            213.152,
-            210.116,
-            210.143,
-            221.524,
-            225.889,
-            225.02,
-            224.323,
-            217.045,
-            205.14,
-            223.895,
-            220.409,
-            228.93,
-            236.719,
-            233.47,
-            217.078,
-            227.102,
-            232.817
+            195.45,
+            206.904,
+            216.474,
+            214.366,
+            209.335,
+            211.773,
+            223.347,
+            224.194,
+            226.581,
+            224.742,
+            215.237,
+            212.727,
+            221.255,
+            218.508,
+            231.97,
+            236.831,
+            233.745,
+            219.816,
+            229.552,
+            233.351
           ]
         },
         {
           "code": "119063",
           "label": "Debt / Short Duration (sample)",
           "scheme": "HDFC Nifty 50 Index Fund - Direct Plan - Growth Option",
-          "nav": 251.7721,
-          "date": "10-12-2026",
-          "ret1y_pct": -0.48,
+          "nav": 253.75,
+          "date": "11-12-2026",
+          "ret1y_pct": -0.28,
           "series": [
-            234.5196,
-            239.5762,
-            248.1152,
-            239.239,
-            237.86,
-            239.3506,
-            249.8968,
-            252.975,
-            254.0383,
-            250.0704,
-            240.8058,
-            224.7936,
-            235.0262,
-            226.3617,
-            234.0591,
-            240.4883,
-            232.7811,
-            217.5709,
-            245.1928,
-            251.7721
+            234.5014,
+            238.9689,
+            246.946,
+            240.5912,
+            237.1408,
+            238.9073,
+            250.2933,
+            252.5242,
+            255.8052,
+            250.5397,
+            237.7548,
+            233.2835,
+            231.5183,
+            226.0962,
+            236.4763,
+            240.6158,
+            231.369,
+            220.3938,
+            247.2475,
+            253.75
           ]
         }
       ]
@@ -1212,7 +1216,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-13 20:16 IST",
+      "asof": "2026-12-14 21:32 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1225,68 +1229,75 @@
       }
     },
     "flows": {
-      "asof": "2026-12-13 20:16 IST",
+      "asof": "2026-12-14 21:32 IST",
       "status": "ok",
       "data": {
         "dii": {
-          "date": "11-Dec-2026",
-          "buy": 15314.1,
-          "sell": 14041.78,
-          "net": 1272.32
+          "date": "14-Dec-2026",
+          "buy": 14303.37,
+          "sell": 13491.04,
+          "net": 812.33
         },
         "fii": {
-          "date": "11-Dec-2026",
-          "buy": 13120.61,
-          "sell": 13565.06,
-          "net": -444.45
+          "date": "14-Dec-2026",
+          "buy": 15806.22,
+          "sell": 14064.23,
+          "net": 1741.99
         }
       }
     },
     "news": {
-      "asof": "2026-12-13 20:16 IST",
+      "asof": "2026-12-14 21:33 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
-          "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
-          "published": "Sun, 13 Dec 2026 19:44:10 +0530"
+          "title": "Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO",
+          "url": "https://www.business-standard.com/markets/ipo/carlsberg-india-bets-on-youth-premiumisation-ahead-of-3-673-crore-ipo-126121401258_1.html",
+          "published": "Mon, 14 Dec 2026 20:09:20 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
-          "url": "https://www.business-standard.com/markets/ipo/eight-ipos-including-carlsberg-svatantra-microfin-to-open-next-week-126121300415_1.html",
-          "published": "Sun, 13 Dec 2026 15:21:16 +0530"
+          "title": "Sebi looks to ease friction in MF distribution, widen scope of products",
+          "url": "https://www.business-standard.com/markets/news/sebi-looks-to-ease-friction-in-mf-distribution-widen-scope-of-products-126121401206_1.html",
+          "published": "Mon, 14 Dec 2026 19:41:12 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week",
-          "url": "https://www.business-standard.com/markets/news/cpi-wpi-inflation-crude-oil-prices-fii-flows-to-guide-markets-this-week-126121300399_1.html",
-          "published": "Sun, 13 Dec 2026 14:48:40 +0530"
+          "title": "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
+          "url": "https://www.business-standard.com/markets/news/mcx-to-launch-natural-gas-lite-futures-on-dec-21-expand-energy-offerings-126121401060_1.html",
+          "published": "Mon, 14 Dec 2026 18:30:19 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
-          "url": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-to-focus-on-organic-growth-debt-cut-over-buyouts-post-ipo-ritesh-agarwal-126121300223_1.html",
-          "published": "Sun, 13 Dec 2026 12:19:03 +0530"
+          "title": "Sebi explores pre-IPO trading framework to safeguard public listings",
+          "url": "https://www.business-standard.com/markets/news/sebi-explores-pre-ipo-trading-framework-to-safeguard-public-listings-126121400742_1.html",
+          "published": "Mon, 14 Dec 2026 15:57:04 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "MSEDCL's IPO could pave way for more state power utility listings: Experts",
-          "url": "https://www.business-standard.com/markets/ipo/msedcl-s-ipo-could-pave-way-for-more-state-power-utility-listings-experts-126121300233_1.html",
-          "published": "Sun, 13 Dec 2026 11:51:11 +0530"
+          "title": "GMR Airports slips 4% on huge volume; down 6% in 3 days",
+          "url": "https://www.business-standard.com/markets/news/gmr-airports-slips-4-on-huge-volume-down-6-in-3-days-126121400721_1.html",
+          "published": "Mon, 14 Dec 2026 15:34:13 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "India's $814 billion stock market comeback faces fresh tests in 2027",
-          "url": "https://www.business-standard.com/markets/news/india-s-814-billion-stock-market-comeback-faces-fresh-tests-in-2027-126121300194_1.html",
-          "published": "Sun, 13 Dec 2026 10:29:44 +0530"
+          "title": "Hero MotoCorp, TVS Motor skid up to 7%; why are two-wheeler stocks down?",
+          "url": "https://www.business-standard.com/markets/news/hero-motocorp-tvs-motor-skid-up-to-7-why-are-two-wheeler-stocks-down-126121400573_1.html",
+          "published": "Mon, 14 Dec 2026 14:32:21 +0530"
+        },
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "What ails Flipkart?",
+          "url": "https://finshots.in/archive/what-ails-flipkart/",
+          "published": "Mon, 14 Dec 2026 01:30:57 GMT"
         },
         {
           "source": "Finshots Daily",
@@ -1324,95 +1335,88 @@
           "published": "Wed, 09 Dec 2026 01:30:36 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "How Decathlon beat Nike and Adidas at their own game",
-          "url": "https://finshots.in/archive/how-decathlon-beat-nike-and-adidas-at-their-own-game/",
-          "published": "Tue, 08 Dec 2026 01:30:29 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
+          "published": "Mon, 14 Dec 2026 21:07:55 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms",
-          "published": "Sun, 13 Dec 2026 15:08:31 +0530"
+          "title": "Why US stocks are up today: US stocks open muted as AI sector seesaws after losses",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
+          "published": "Mon, 14 Dec 2026 20:09:52 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
-          "published": "Sun, 13 Dec 2026 14:01:16 +0530"
+          "title": "US Stock Market Live: US stocks extend recovery from last week's sell-off; Oracle, Micron gain ahead of earnings",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms",
+          "published": "Mon, 14 Dec 2026 18:38:43 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
-          "published": "Sun, 13 Dec 2026 13:11:18 +0530"
+          "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
+          "published": "Mon, 14 Dec 2026 18:25:07 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
-          "published": "Sun, 13 Dec 2026 11:52:35 +0530"
+          "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
+          "published": "Mon, 14 Dec 2026 18:23:15 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "MSEDCL IPO may usher in new phase for state-owned power utilities in capital markets: Experts",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms",
-          "published": "Sun, 13 Dec 2026 11:34:56 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
-          "published": "Sun, 13 Dec 2026 11:31:25 +0530"
+          "title": "India bonds gain as inflation print undershoots forecasts",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
+          "published": "Mon, 14 Dec 2026 18:21:19 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
-          "url": "https://www.livemint.com/market/emergingmarket-rally-has-room-to-run-wall-street-banks-say-11797169323634.html",
-          "published": "Sun, 13 Dec 2026 19:12:03 +0530"
+          "title": "SEBI reportedly plans regulated pre-IPO trading: Will investors finally get an alternative to the grey market?",
+          "url": "https://www.livemint.com/market/stock-market-news/sebi-reportedly-plans-regulated-pre-ipo-trading-will-investors-finally-get-an-alternative-to-the-grey-market-11797259205491.html",
+          "published": "Mon, 14 Dec 2026 21:18:36 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels",
-          "url": "https://www.livemint.com/market/stock-market-news/nifty-50-hovers-at-26-000-can-the-benchmark-reclaim-its-record-high-next-week-key-resistance-and-support-levels-11797168538312.html",
-          "published": "Sun, 13 Dec 2026 19:06:08 +0530"
+          "title": "Oracle stock: How much do investors need to earn $500 a month in dividends ahead of Q2 earnings? stock down 50% in 2026",
+          "url": "https://www.livemint.com/market/stock-market-news/oracle-stock-how-much-do-investors-need-to-earn-500-a-month-in-dividends-ahead-of-q2-earnings-stock-down-50-in-2026-11797257129787.html",
+          "published": "Mon, 14 Dec 2026 19:56:19 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
-          "url": "https://www.livemint.com/market/stock-market-news/indian-stocks-eye-12th-consecutive-annual-gain-in-2027-as-814-billion-rally-revives-market-optimism-11797164144594.html",
-          "published": "Sun, 13 Dec 2026 18:38:06 +0530"
+          "title": "Nifty prediction for tomorrow, December 15: 26,000 a stiff resistance; can bulls trigger a breakout?",
+          "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-15-26-000-a-stiff-resistance-can-bulls-trigger-a-breakout-11797256241933.html",
+          "published": "Mon, 14 Dec 2026 19:27:32 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "India-Canada massive US $50 bn trade deal: Jewellery, pharma among 6 sectors to benefit most | List, top stocks to watch",
-          "url": "https://www.livemint.com/market/stock-market-news/indiacanada-massive-us-50-bn-trade-deal-jewellery-pharma-among-6-sectors-to-benefit-most-list-top-stocks-to-watch-11797165236028.html",
-          "published": "Sun, 13 Dec 2026 18:14:21 +0530"
+          "title": "Svatantra Microfin IPO: Ananya Birla’s microlender sets ₹104– ₹110 price band for ₹2,115 crore issue",
+          "url": "https://www.livemint.com/market/ipo/svatantra-microfin-ipo-ananya-birla-s-microlender-sets-104-110-price-band-for-2-115-crore-issue-11797255378059.html",
+          "published": "Mon, 14 Dec 2026 19:23:14 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "PSU stock to buy: ICICI Securities sees 27 upside potential in this energy stock - Do you own it? Check target price",
-          "url": "https://www.livemint.com/market/stock-market-news/psu-stock-to-buy-icici-securities-sees-27-upside-potential-in-this-energy-stock-do-you-own-it-check-target-price-11797164951639.html",
-          "published": "Sun, 13 Dec 2026 18:02:26 +0530"
+          "title": "Radhakishan Damani’s DMart, India Gate rice maker KRBL stocks in focus tomorrow as FSSAI flags irregularities - Details",
+          "url": "https://www.livemint.com/market/stock-market-news/radhakishan-damani-s-dmart-india-gate-rice-maker-krbl-stocks-in-focus-tomorrow-as-fssai-flags-irregularities-details-11797250974967.html",
+          "published": "Mon, 14 Dec 2026 18:45:37 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak and deliver sustained gains?",
-          "url": "https://www.livemint.com/market/stock-market-news/nifty-50-vs-nikkei-225-can-indian-stock-market-replicate-japans-12-year-winning-streak-and-deliver-sustained-gains-11797160482989.html",
-          "published": "Sun, 13 Dec 2026 17:32:35 +0530"
+          "title": "Jio Credit bond: Get 8.15% fixed income annually on ₹1.04 lakh investment; check maturity date, credit rating",
+          "url": "https://www.livemint.com/market/stock-market-news/jio-credit-bond-get-8-15-fixed-income-annually-on-rs-1-04-lakh-investment-check-maturity-date-credit-rating-11797252449731.html",
+          "published": "Mon, 14 Dec 2026 18:28:05 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1458,18 +1462,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-13 20:16 IST",
+      "checked_at": "2026-12-14 21:33 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-13 20:16 IST",
+      "generated_at": "2026-12-14 21:33 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Foreign flows",
         "conclusion": "Foreign flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs46,439 Cr · 70% of days positive.",
+        "reading": "20-day cumulative: +Rs37,873 Cr · 70% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1502,7 +1506,7 @@
           },
           {
             "label": "Domestic flows",
-            "conclusion": "Domestic flows: mildly positive on balance",
+            "conclusion": "Domestic flows: sustained buying pressure",
             "direction": "bullish",
             "source": {
               "name": "NSE FII/DII (accumulated)",
@@ -1518,7 +1522,7 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs46,439 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs37,873 Cr · 70% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1531,10 +1535,10 @@
           "scope": "regime",
           "asset": "Domestic flows",
           "label": "Domestic flows",
-          "conclusion": "Domestic flows: mildly positive on balance",
-          "reading": "20-day cumulative: +Rs14,697 Cr · 60% of days positive.",
+          "conclusion": "Domestic flows: sustained buying pressure",
+          "reading": "20-day cumulative: +Rs20,370 Cr · 65% of days positive.",
           "direction": "bullish",
-          "strength": 79,
+          "strength": 91,
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1546,9 +1550,9 @@
           "asset": "Rupee",
           "label": "Rupee",
           "conclusion": "Rupee strengthening — supportive backdrop",
-          "reading": "USD/INR moved -1.7% over the last month (now 92.42).",
+          "reading": "USD/INR moved -2.2% over the last month (now 92.19).",
           "direction": "bullish",
-          "strength": 76,
+          "strength": 83,
           "rule": "1-month change in USD/INR",
           "source": {
             "name": "ECB / Frankfurter",
@@ -1561,8 +1565,8 @@
           "id": "rupee",
           "label": "Rupee",
           "direction": "bullish",
-          "strength": 76,
-          "reading": "USD/INR moved -1.7% over the last month (now 92.42).",
+          "strength": 83,
+          "reading": "USD/INR moved -2.2% over the last month (now 92.19).",
           "conclusion": "Rupee strengthening — supportive backdrop",
           "rule": "1-month change in USD/INR",
           "source": {
@@ -1588,7 +1592,7 @@
           "label": "Foreign flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs46,439 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs37,873 Cr · 70% of days positive.",
           "conclusion": "Foreign flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1600,9 +1604,9 @@
           "id": "flow_dii_net",
           "label": "Domestic flows",
           "direction": "bullish",
-          "strength": 79,
-          "reading": "20-day cumulative: +Rs14,697 Cr · 60% of days positive.",
-          "conclusion": "Domestic flows: mildly positive on balance",
+          "strength": 91,
+          "reading": "20-day cumulative: +Rs20,370 Cr · 65% of days positive.",
+          "conclusion": "Domestic flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1614,36 +1618,41 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-13 20:16 IST",
+    "date": "2026-12-14 21:33 IST",
     "usdinr": {
-      "last": 92.42,
-      "date": "2026-12-11"
+      "last": 92.19,
+      "date": "2026-12-14"
     },
     "dii_net": {
-      "net": 1272.32,
-      "date": "11-Dec-2026"
+      "net": 812.33,
+      "date": "14-Dec-2026"
     },
     "fii_net": {
-      "net": -444.45,
-      "date": "11-Dec-2026"
+      "net": 1741.99,
+      "date": "14-Dec-2026"
     },
     "headlines": [
-      "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
-      "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
-      "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week",
-      "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
-      "MSEDCL's IPO could pave way for more state power utility listings: Experts",
-      "India's $814 billion stock market comeback faces fresh tests in 2027",
+      "Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO",
+      "Sebi looks to ease friction in MF distribution, widen scope of products",
+      "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
+      "Sebi explores pre-IPO trading framework to safeguard public listings",
+      "GMR Airports slips 4% on huge volume; down 6% in 3 days",
+      "Hero MotoCorp, TVS Motor skid up to 7%; why are two-wheeler stocks down?",
+      "What ails Flipkart?",
       "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more...",
       "The economics of delimitation, Atomberg IPO, and more…",
       "The Atomberg Technologies IPO explained",
       "Why soaring food prices aren't making farmers richer",
-      "The economics of delimitation",
-      "How Decathlon beat Nike and Adidas at their own game"
+      "The economics of delimitation"
     ]
   },
   "changes": {
     "material": [
+      {
+        "kind": "flow",
+        "label": "FII flows",
+        "detail": "₹1,742 Cr — direction flipped"
+      },
       {
         "kind": "news",
         "label": "New headlines",
@@ -1654,17 +1663,17 @@
       {
         "kind": "fx",
         "label": "USD/INR",
-        "detail": "₹92.42 (+0.00%)"
+        "detail": "₹92.19 (-0.25%)"
       },
       {
         "kind": "flow",
         "label": "DII flows",
-        "detail": "₹1,272 Cr"
+        "detail": "₹812 Cr"
       },
       {
         "kind": "flow",
         "label": "FII flows",
-        "detail": "₹-444 Cr"
+        "detail": "₹1,742 Cr — direction flipped"
       },
       {
         "kind": "news",
@@ -1672,15 +1681,15 @@
         "detail": "7 new"
       }
     ],
-    "since": "2026-12-12 21:22 IST",
+    "since": "2026-12-13 20:16 IST",
     "new_headlines": [
-      "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
-      "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
-      "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week",
-      "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
-      "MSEDCL's IPO could pave way for more state power utility listings: Experts",
-      "India's $814 billion stock market comeback faces fresh tests in 2027",
-      "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more..."
+      "Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO",
+      "Sebi looks to ease friction in MF distribution, widen scope of products",
+      "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
+      "Sebi explores pre-IPO trading framework to safeguard public listings",
+      "GMR Airports slips 4% on huge volume; down 6% in 3 days",
+      "Hero MotoCorp, TVS Motor skid up to 7%; why are two-wheeler stocks down?",
+      "What ails Flipkart?"
     ]
   },
   "summary": {

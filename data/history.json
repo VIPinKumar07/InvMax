@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-13 13:58 IST",
-  "usdinr": {
-   "last": 94.04,
-   "date": "2026-11-12"
-  },
-  "dii_net": {
-   "net": -6331.17,
-   "date": "12-Nov-2026"
-  },
-  "fii_net": {
-   "net": 7830.6,
-   "date": "12-Nov-2026"
-  },
-  "headlines": [
-   "Stock under ₹100: Turtlemint hits 5% upper circuit as Q2 loss narrows 67%",
-   "MCX share price hits new high, up 100% in one year; market cap nears ₹1 trn",
-   "Gold oversold, but further fall to $3,750 likely: Mirae Asset Sharekhan",
-   "Bharat Dynamics shares fall 3% as Q2 margin pressure weighs on earnings",
-   "Park Medi World shares plummet 10% as Q2 profit tanks 31%, margins slide",
-   "Honasa, Nykaa rally up to 4% in subdued market; record 52-week highs",
-   "Can tyre makers keep rising costs from puncturing their profits?",
-   "What happens to the AI industry if Nvidia falters",
-   "Should India worry about money flowing overseas?",
-   "How startups are rewriting the defence industry",
-   "Why is China paying its people to shop?",
-   "Carlsberg's impressive margins, Binance's $6 billion heist, & more..."
-  ]
- },
- {
   "date": "2026-11-14 13:20 IST",
   "usdinr": {
    "last": 94.25,
@@ -867,6 +838,35 @@
    "Why soaring food prices aren't making farmers richer",
    "The economics of delimitation",
    "How Decathlon beat Nike and Adidas at their own game"
+  ]
+ },
+ {
+  "date": "2026-12-14 21:33 IST",
+  "usdinr": {
+   "last": 92.19,
+   "date": "2026-12-14"
+  },
+  "dii_net": {
+   "net": 812.33,
+   "date": "14-Dec-2026"
+  },
+  "fii_net": {
+   "net": 1741.99,
+   "date": "14-Dec-2026"
+  },
+  "headlines": [
+   "Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO",
+   "Sebi looks to ease friction in MF distribution, widen scope of products",
+   "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
+   "Sebi explores pre-IPO trading framework to safeguard public listings",
+   "GMR Airports slips 4% on huge volume; down 6% in 3 days",
+   "Hero MotoCorp, TVS Motor skid up to 7%; why are two-wheeler stocks down?",
+   "What ails Flipkart?",
+   "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more...",
+   "The economics of delimitation, Atomberg IPO, and more…",
+   "The Atomberg Technologies IPO explained",
+   "Why soaring food prices aren't making farmers richer",
+   "The economics of delimitation"
   ]
  }
 ]
