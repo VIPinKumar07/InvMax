@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-14 13:20 IST",
-  "usdinr": {
-   "last": 94.25,
-   "date": "2026-11-13"
-  },
-  "dii_net": {
-   "net": -2253.58,
-   "date": "13-Nov-2026"
-  },
-  "fii_net": {
-   "net": 5736.55,
-   "date": "13-Nov-2026"
-  },
-  "headlines": [
-   "Bitcoin's billion-dollar wipeouts becoming an increasingly familiar sight",
-   "Softbank further trims India exposure, sells Meesho shares worth ₹1,885 cr",
-   "NSE IX Global Access expands investment offerings into 7 European markets",
-   "GIFT City funds compared: What they cost and how they have performed",
-   "Indian markets extend gains for 3rd straight week despite Nvidia crisis",
-   "Govt notifies commodity contracts as financial products at GIFT IFSC",
-   "Nvidia's sensational crisis, the tyre sector's punctured profits, and more...",
-   "Can tyre makers keep rising costs from puncturing their profits?",
-   "What happens to the AI industry if Nvidia falters",
-   "Should India worry about money flowing overseas?",
-   "How startups are rewriting the defence industry",
-   "Why is China paying its people to shop?"
-  ]
- },
- {
   "date": "2026-11-15 13:39 IST",
   "usdinr": {
    "last": 94.25,
@@ -867,6 +838,35 @@
    "The Atomberg Technologies IPO explained",
    "Why soaring food prices aren't making farmers richer",
    "The economics of delimitation"
+  ]
+ },
+ {
+  "date": "2026-12-16 02:11 IST",
+  "usdinr": {
+   "last": 92.0,
+   "date": "2026-12-15"
+  },
+  "dii_net": {
+   "net": -2475.95,
+   "date": "15-Dec-2026"
+  },
+  "fii_net": {
+   "net": 1068.2,
+   "date": "15-Dec-2026"
+  },
+  "headlines": [
+   "Ananya Birla-led Svatantra Microfin raises ₹631 cr from anchor investors",
+   "Sebi proposes uniform dormancy rules for demat and trading accounts",
+   "Sebi seeks ₹10.3 crore from Avadhut Sathe, academy over advisory violations",
+   "Sebi eases executive pay disclosure norms for asset management companies",
+   "Nifty seen at 28,980 by December 2027, gold at $4,450 an ounce: Kotak Neo",
+   "Laurus Labs market cap tops ₹1.5 trn; stock zooms 200% in 9 months",
+   "What happened to the four-day work week?",
+   "What ails Flipkart?",
+   "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more...",
+   "The economics of delimitation, Atomberg IPO, and more…",
+   "The Atomberg Technologies IPO explained",
+   "Why soaring food prices aren't making farmers richer"
   ]
  }
 ]
