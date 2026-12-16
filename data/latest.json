@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16 02:10 IST",
-  "generated_utc": "2026-12-15T20:40:27+00:00",
+  "generated_at": "2026-12-16 18:12 IST",
+  "generated_utc": "2026-12-16T12:42:24+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,7 +40,7 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-16 02:10 IST",
+      "asof": "2026-12-16 18:12 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
@@ -52,10 +52,6 @@
           "JPY": 162.04
         },
         "usdinr_history": [
-          {
-            "date": "2025-12-15",
-            "v": 90.74
-          },
           {
             "date": "2025-12-16",
             "v": 90.92
@@ -1080,127 +1076,127 @@
       }
     },
     "funds": {
-      "asof": "2026-12-16 02:10 IST",
+      "asof": "2026-12-16 18:12 IST",
       "status": "ok",
       "data": [
         {
           "code": "119551",
           "label": "Flexicap (sample)",
           "scheme": "Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment",
-          "nav": 107.5716,
-          "date": "14-12-2026",
-          "ret1y_pct": -2.42,
+          "nav": 107.614,
+          "date": "15-12-2026",
+          "ret1y_pct": -2.38,
           "series": [
-            106.3557,
-            107.6218,
-            107.5733,
-            108.2277,
-            108.1096,
-            108.5859,
-            109.6934,
-            110.2615,
-            110.2176,
-            110.1903,
-            110.9499,
-            104.3919,
-            104.8053,
-            105.6569,
-            106.6946,
-            107.1958,
-            107.2309,
-            106.8458,
-            107.3672,
-            107.5716
+            106.3431,
+            107.6329,
+            107.511,
+            108.2573,
+            108.1037,
+            108.617,
+            109.6521,
+            110.211,
+            110.3212,
+            110.1537,
+            111.0534,
+            104.515,
+            104.7585,
+            105.5737,
+            106.7026,
+            107.1766,
+            107.2071,
+            106.9563,
+            107.2765,
+            107.614
           ]
         },
         {
           "code": "120503",
           "label": "Large Cap (sample)",
           "scheme": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
-          "nav": 119.9309,
-          "date": "14-12-2026",
-          "ret1y_pct": 9.25,
+          "nav": 119.9049,
+          "date": "15-12-2026",
+          "ret1y_pct": 8.49,
           "series": [
-            106.1881,
-            108.9621,
-            110.1649,
-            107.5084,
-            108.7583,
-            109.065,
-            111.1622,
-            109.7035,
-            110.0573,
-            110.3845,
-            104.7593,
-            104.1348,
-            103.396,
-            102.8808,
-            109.605,
-            112.9274,
-            110.4549,
-            105.0868,
-            116.5621,
-            119.9309
+            105.499,
+            108.8321,
+            110.2936,
+            107.8011,
+            108.9657,
+            109.5882,
+            111.5788,
+            109.0886,
+            108.8498,
+            110.6519,
+            102.9776,
+            103.2303,
+            104.5531,
+            105.2124,
+            109.0188,
+            112.8483,
+            110.5455,
+            106.1798,
+            116.1262,
+            119.9049
           ]
         },
         {
           "code": "118989",
           "label": "Mid Cap (sample)",
           "scheme": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-          "nav": 234.191,
-          "date": "14-12-2026",
-          "ret1y_pct": 5.74,
+          "nav": 234.709,
+          "date": "15-12-2026",
+          "ret1y_pct": 5.46,
           "series": [
-            194.99,
-            208.154,
-            216.604,
-            214.733,
-            211.766,
-            212.457,
-            223.506,
-            224.265,
-            226.659,
-            224.598,
-            210.943,
-            212.58,
-            216.616,
-            216.81,
-            231.567,
-            237.096,
-            232.269,
-            219.3,
-            230.663,
-            234.191
+            197.523,
+            207.526,
+            216.834,
+            213.543,
+            212.253,
+            213.642,
+            221.161,
+            224.68,
+            226.631,
+            223.961,
+            214.598,
+            215.548,
+            216.713,
+            220.156,
+            230.008,
+            236.891,
+            231.64,
+            221.294,
+            229.697,
+            234.709
           ]
         },
         {
           "code": "119063",
           "label": "Debt / Short Duration (sample)",
           "scheme": "HDFC Nifty 50 Index Fund - Direct Plan - Growth Option",
-          "nav": 253.8394,
-          "date": "14-12-2026",
-          "ret1y_pct": 0.62,
+          "nav": 253.5354,
+          "date": "15-12-2026",
+          "ret1y_pct": 0.97,
           "series": [
-            234.6191,
-            238.6309,
-            247.1832,
-            240.9178,
-            239.058,
-            241.0945,
-            248.6837,
-            252.9873,
-            255.0409,
-            249.2693,
-            233.6455,
-            231.122,
-            227.276,
-            225.5762,
-            236.5114,
-            239.5184,
-            229.3746,
-            218.8517,
-            247.7149,
-            253.8394
+            235.7181,
+            237.0367,
+            246.3287,
+            240.0786,
+            238.6157,
+            241.6546,
+            247.8268,
+            254.4687,
+            254.3436,
+            249.8009,
+            235.9112,
+            233.7978,
+            227.5962,
+            230.1422,
+            234.962,
+            239.1673,
+            229.826,
+            222.3578,
+            246.196,
+            253.5354
           ]
         }
       ]
@@ -1216,7 +1212,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-16 02:11 IST",
+      "asof": "2026-12-16 18:13 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1229,68 +1225,75 @@
       }
     },
     "flows": {
-      "asof": "2026-12-16 02:11 IST",
+      "asof": "2026-12-16 18:13 IST",
       "status": "ok",
       "data": {
         "dii": {
-          "date": "15-Dec-2026",
-          "buy": 11557.6,
-          "sell": 14033.55,
-          "net": -2475.95
+          "date": "16-Dec-2026",
+          "buy": 16890.94,
+          "sell": 17317.3,
+          "net": -426.36
         },
         "fii": {
-          "date": "15-Dec-2026",
-          "buy": 16772.64,
-          "sell": 15704.44,
-          "net": 1068.2
+          "date": "16-Dec-2026",
+          "buy": 15165.96,
+          "sell": 13181.55,
+          "net": 1984.41
         }
       }
     },
     "news": {
-      "asof": "2026-12-16 02:11 IST",
+      "asof": "2026-12-16 18:13 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Ananya Birla-led Svatantra Microfin raises ₹631 cr from anchor investors",
-          "url": "https://www.business-standard.com/markets/ipo/ananya-birla-led-svatantra-microfin-raises-631-cr-from-anchor-investors-126121501575_1.html",
-          "published": "Tue, 15 Dec 2026 22:53:00 +0530"
+          "title": "India should not legalise crypto yet, says parliamentary panel chief",
+          "url": "https://www.business-standard.com/markets/cryptocurrency/india-should-not-legalise-crypto-yet-says-parliamentary-panel-chief-126121600725_1.html",
+          "published": "Wed, 16 Dec 2026 15:36:34 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Sebi proposes uniform dormancy rules for demat and trading accounts",
-          "url": "https://www.business-standard.com/markets/news/sebi-proposes-uniform-dormancy-rules-for-demat-and-trading-accounts-126121501554_1.html",
-          "published": "Tue, 15 Dec 2026 22:11:04 +0530"
+          "title": "Jai Balaji Inds jumps 21% on ₹10K-cr MoU with Maha govt for steel plant",
+          "url": "https://www.business-standard.com/markets/news/jai-balaji-inds-jumps-21-on-10k-cr-mou-with-maha-govt-for-steel-plant-126121600688_1.html",
+          "published": "Wed, 16 Dec 2026 15:06:22 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Sebi seeks ₹10.3 crore from Avadhut Sathe, academy over advisory violations",
-          "url": "https://www.business-standard.com/markets/news/sebi-seeks-10-3-crore-from-avadhut-sathe-academy-over-advisory-violations-126121501362_1.html",
-          "published": "Tue, 15 Dec 2026 21:18:28 +0530"
+          "title": "ONGC, Jio Platforms, Kaynes, JSW Dulux: 25 BSE 500 stocks hit 52-week lows",
+          "url": "https://www.business-standard.com/markets/news/ongc-jio-platforms-kaynes-jsw-dulux-25-bse-500-stocks-hit-52-week-lows-on-wednesday-126121600631_1.html",
+          "published": "Wed, 16 Dec 2026 14:47:23 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Sebi eases executive pay disclosure norms for asset management companies",
-          "url": "https://www.business-standard.com/markets/news/sebi-eases-executive-pay-disclosure-norms-for-asset-management-companies-126121501021_1.html",
-          "published": "Tue, 15 Dec 2026 17:41:40 +0530"
+          "title": "Sebi likely to allow private stock lending deals to aid short selling",
+          "url": "https://www.business-standard.com/markets/news/sebi-likely-to-allow-private-stock-lending-deals-to-aid-short-selling-126121600567_1.html",
+          "published": "Wed, 16 Dec 2026 13:56:57 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Nifty seen at 28,980 by December 2027, gold at $4,450 an ounce: Kotak Neo",
-          "url": "https://www.business-standard.com/markets/news/nifty-seen-at-28-980-by-december-2027-gold-at-4-450-an-ounce-kotak-neo-126121500967_1.html",
-          "published": "Tue, 15 Dec 2026 17:19:28 +0530"
+          "title": "Brent may slide towards $80 as supply returns and Iran risk premium fades",
+          "url": "https://www.business-standard.com/markets/news/brent-may-slide-towards-80-as-supply-returns-and-iran-risk-premium-fades-126121600521_1.html",
+          "published": "Wed, 16 Dec 2026 13:18:10 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Laurus Labs market cap tops ₹1.5 trn; stock zooms 200% in 9 months",
-          "url": "https://www.business-standard.com/markets/news/laurus-labs-market-cap-tops-1-5-trn-stock-zooms-200-in-9-months-126121500675_1.html",
-          "published": "Tue, 15 Dec 2026 14:55:23 +0530"
+          "title": "Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall",
+          "url": "https://www.business-standard.com/markets/news/sensex-tanks-880-pts-intraday-nifty-below-25-700-top-factors-behind-fall-126121600518_1.html",
+          "published": "Wed, 16 Dec 2026 13:17:33 +0530"
+        },
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "Can Svatantra Microfin sustain its spectacular growth?",
+          "url": "https://finshots.in/archive/can-svatantra-microfin-sustain-its-spectacular-growth/",
+          "published": "Wed, 16 Dec 2026 01:30:08 GMT"
         },
         {
           "source": "Finshots Daily",
@@ -1328,95 +1331,116 @@
           "published": "Fri, 11 Dec 2026 01:30:40 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "Why soaring food prices aren't making farmers richer",
-          "url": "https://finshots.in/archive/why-soaring-food-prices-arent-making-farmers-richer/",
-          "published": "Thu, 10 Dec 2026 01:30:25 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms",
+          "published": "Wed, 16 Dec 2026 17:38:47 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "JP Morgan, Jefferies cut S&P 500 targets as AI risks and Fed uncertainty cloud outlook",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
-          "published": "Tue, 15 Dec 2026 23:07:25 +0530"
+          "title": "How Sebi is rewriting market rules to attract foreign investors",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-sebi-is-rewriting-market-rules-to-attract-foreign-investors/slideshow/136790084.cms",
+          "published": "Wed, 16 Dec 2026 17:25:35 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
-          "published": "Tue, 15 Dec 2026 20:21:50 +0530"
+          "title": "Rupee sheds 12 paise to settle at 92.11 against US dollar",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms",
+          "published": "Wed, 16 Dec 2026 16:39:39 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "US stocks waver as Oracle rally offsets losses in financial and healthcare shares",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms",
-          "published": "Tue, 15 Dec 2026 20:07:53 +0530"
+          "title": "Warren Buffett’s will explained: Who gets what from legendary investor’s fortune?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-will-explained-who-gets-what-from-legendary-investors-fortune/slideshow/136788152.cms",
+          "published": "Wed, 16 Dec 2026 16:22:01 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Sebi proposes uniform dormancy rules for demat, trading accounts",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
-          "published": "Tue, 15 Dec 2026 18:59:01 +0530"
+          "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
+          "published": "Wed, 16 Dec 2026 15:22:53 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "US Stock Market Live Updates: Dow plunges over 500 pts as Fed, AI concerns persist",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-oracle-nvidia-tesla-microsoft-alphabet-cloudflare-mic-ron-broadcom-ai-stocks-earnings-treasury-yields-federal-reserve-inflation-news-15th-december-2026/liveblog/136760477.cms",
-          "published": "Tue, 15 Dec 2026 18:40:39 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms",
-          "published": "Tue, 15 Dec 2026 18:25:07 +0530"
+          "title": "Carlsberg India IPO: Is this beer stock worth a toast?",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-is-this-beer-stock-worth-a-toast/videoshow/136785118.cms",
+          "published": "Wed, 16 Dec 2026 15:11:01 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Oil Extends Decline as Crude Flows Hold Strength in Trading Lull",
-          "url": "https://www.livemint.com/market/oil-extends-decline-as-crude-flows-hold-strength-in-trading-lull-11797366691531.html",
-          "published": "Wed, 16 Dec 2026 02:01:31 +0530"
+          "title": "Data Patterns, Godrej Prop shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti",
+          "url": "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html",
+          "published": "Wed, 16 Dec 2026 17:54:16 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
-          "url": "https://www.livemint.com/market/gold-rises-on-bargain-hunting-inflation-fears-keep-fed-hike-bets-alive-11797362406851.html",
-          "published": "Wed, 16 Dec 2026 00:50:06 +0530"
+          "title": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data",
+          "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-today-nasdaq-futures-rise-as-nvidia-anthropic-chip-stocks-rally-ahead-of-retail-sales-pmi-data-11797422744813.html",
+          "published": "Wed, 16 Dec 2026 17:49:23 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Upcoming IPO: All about Anjali Labtech public issue launch, important dates, price band and other key details",
-          "url": "https://www.livemint.com/market/ipo/upcoming-ipo-all-about-anjali-labtech-public-issue-launch-important-dates-price-band-and-other-key-details-11797356812624.html",
-          "published": "Tue, 15 Dec 2026 23:36:28 +0530"
+          "title": "IndusInd Bank: Can Motilal Oswal's Buy call and 30% upside target help the stock recover as bank eyes 1.5% RoA by FY30?",
+          "url": "https://www.livemint.com/market/stock-market-news/indusind-bank-can-motilal-oswals-buy-call-and-30-upside-target-help-the-stock-recover-as-bank-eyes-1-5-roa-by-fy30-11797419905770.html",
+          "published": "Wed, 16 Dec 2026 17:17:34 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Dhanlaxmi Bank shares in focus as CEO Ajith Kumar to step down in June 2027; stock rebounds over 110% from March lows",
-          "url": "https://www.livemint.com/market/stock-market-news/dhanlaxmi-bank-shares-in-focus-as-ceo-ajith-kumar-to-step-down-in-june-2027-stock-rebounds-over-110-from-march-lows-11797355297528.html",
-          "published": "Tue, 15 Dec 2026 23:15:37 +0530"
+          "title": "Vedanta Demerger: How Group stocks performed in 6 months; 4 of 5 stocks fall - Which Anil Agarwal stock should you buy?",
+          "url": "https://www.livemint.com/market/stock-market-news/vedanta-demerger-how-group-stocks-performed-in-6-months-4-of-5-stocks-fall-which-anil-agarwal-stock-should-you-buy-11797406195780.html",
+          "published": "Wed, 16 Dec 2026 17:03:23 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Oracle shares climb 11% after Q2 earnings beat estimates; cloud revenue jumps 80% to $14.3 billion",
-          "url": "https://www.livemint.com/market/stock-market-news/oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-billion-11797351567612.html",
-          "published": "Tue, 15 Dec 2026 22:07:51 +0530"
+          "title": "Nvidia shares down 45% since affair row! How Jensen Huang's new revelations, China chip halt will impact shares' future?",
+          "url": "https://www.livemint.com/market/stock-market-news/nvidia-shares-down-45-since-affair-row-how-jensen-huangs-new-revelations-china-chip-halt-will-impact-shares-future-11797415264241.html",
+          "published": "Wed, 16 Dec 2026 16:57:36 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Gold price outlook 2027: Kotak Neo sees yellow metal rising to $4,450 — what its 3 scenarios mean for investors",
-          "url": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-kotak-neo-sees-yellow-metal-rising-to-4-450-what-its-3-scenarios-mean-for-investors-11797346194616.html",
-          "published": "Tue, 15 Dec 2026 21:35:05 +0530"
+          "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+          "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+          "published": "Wed, 16 Dec 2026 16:29:46 +0530"
+        },
+        {
+          "source": "Moneycontrol",
+          "weight": "medium",
+          "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+          "url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+          "published": "Tue, 23 Apr 2024 15:46:31 +0530"
+        },
+        {
+          "source": "Moneycontrol",
+          "weight": "medium",
+          "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+          "url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+          "published": "Tue, 23 Apr 2024 14:51:26 +0530"
+        },
+        {
+          "source": "Moneycontrol",
+          "weight": "medium",
+          "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+          "url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+          "published": "Tue, 23 Apr 2024 12:23:21 +0530"
+        },
+        {
+          "source": "Moneycontrol",
+          "weight": "medium",
+          "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+          "url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+          "published": "Tue, 23 Apr 2024 09:45:50 +0530"
         }
       ]
     },
@@ -1434,18 +1458,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-16 02:11 IST",
+      "checked_at": "2026-12-16 18:13 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-16 02:11 IST",
+      "generated_at": "2026-12-16 18:13 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Foreign flows",
         "conclusion": "Foreign flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs33,268 Cr · 70% of days positive.",
+        "reading": "20-day cumulative: +Rs34,184 Cr · 70% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1494,7 +1518,7 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs33,268 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs34,184 Cr · 70% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1508,9 +1532,9 @@
           "asset": "Domestic flows",
           "label": "Domestic flows",
           "conclusion": "Domestic flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs20,654 Cr · 65% of days positive.",
+          "reading": "20-day cumulative: +Rs22,703 Cr · 65% of days positive.",
           "direction": "bullish",
-          "strength": 91,
+          "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1564,7 +1588,7 @@
           "label": "Foreign flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs33,268 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs34,184 Cr · 70% of days positive.",
           "conclusion": "Foreign flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1576,8 +1600,8 @@
           "id": "flow_dii_net",
           "label": "Domestic flows",
           "direction": "bullish",
-          "strength": 91,
-          "reading": "20-day cumulative: +Rs20,654 Cr · 65% of days positive.",
+          "strength": 92,
+          "reading": "20-day cumulative: +Rs22,703 Cr · 65% of days positive.",
           "conclusion": "Domestic flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1590,32 +1614,32 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-16 02:11 IST",
+    "date": "2026-12-16 18:13 IST",
     "usdinr": {
       "last": 92.0,
       "date": "2026-12-15"
     },
     "dii_net": {
-      "net": -2475.95,
-      "date": "15-Dec-2026"
+      "net": -426.36,
+      "date": "16-Dec-2026"
     },
     "fii_net": {
-      "net": 1068.2,
-      "date": "15-Dec-2026"
+      "net": 1984.41,
+      "date": "16-Dec-2026"
     },
     "headlines": [
-      "Ananya Birla-led Svatantra Microfin raises ₹631 cr from anchor investors",
-      "Sebi proposes uniform dormancy rules for demat and trading accounts",
-      "Sebi seeks ₹10.3 crore from Avadhut Sathe, academy over advisory violations",
-      "Sebi eases executive pay disclosure norms for asset management companies",
-      "Nifty seen at 28,980 by December 2027, gold at $4,450 an ounce: Kotak Neo",
-      "Laurus Labs market cap tops ₹1.5 trn; stock zooms 200% in 9 months",
+      "India should not legalise crypto yet, says parliamentary panel chief",
+      "Jai Balaji Inds jumps 21% on ₹10K-cr MoU with Maha govt for steel plant",
+      "ONGC, Jio Platforms, Kaynes, JSW Dulux: 25 BSE 500 stocks hit 52-week lows",
+      "Sebi likely to allow private stock lending deals to aid short selling",
+      "Brent may slide towards $80 as supply returns and Iran risk premium fades",
+      "Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall",
+      "Can Svatantra Microfin sustain its spectacular growth?",
       "What happened to the four-day work week?",
       "What ails Flipkart?",
       "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more...",
       "The economics of delimitation, Atomberg IPO, and more…",
-      "The Atomberg Technologies IPO explained",
-      "Why soaring food prices aren't making farmers richer"
+      "The Atomberg Technologies IPO explained"
     ]
   },
   "changes": {
@@ -1623,7 +1647,7 @@
       {
         "kind": "flow",
         "label": "DII flows",
-        "detail": "₹-2,476 Cr — direction flipped"
+        "detail": "₹-426 Cr"
       },
       {
         "kind": "news",
@@ -1635,17 +1659,17 @@
       {
         "kind": "fx",
         "label": "USD/INR",
-        "detail": "₹92.00 (-0.21%)"
+        "detail": "₹92.00 (+0.00%)"
       },
       {
         "kind": "flow",
         "label": "DII flows",
-        "detail": "₹-2,476 Cr — direction flipped"
+        "detail": "₹-426 Cr"
       },
       {
         "kind": "flow",
         "label": "FII flows",
-        "detail": "₹1,068 Cr"
+        "detail": "₹1,984 Cr"
       },
       {
         "kind": "news",
@@ -1653,15 +1677,15 @@
         "detail": "7 new"
       }
     ],
-    "since": "2026-12-14 21:33 IST",
+    "since": "2026-12-16 02:11 IST",
     "new_headlines": [
-      "Ananya Birla-led Svatantra Microfin raises ₹631 cr from anchor investors",
-      "Sebi proposes uniform dormancy rules for demat and trading accounts",
-      "Sebi seeks ₹10.3 crore from Avadhut Sathe, academy over advisory violations",
-      "Sebi eases executive pay disclosure norms for asset management companies",
-      "Nifty seen at 28,980 by December 2027, gold at $4,450 an ounce: Kotak Neo",
-      "Laurus Labs market cap tops ₹1.5 trn; stock zooms 200% in 9 months",
-      "What happened to the four-day work week?"
+      "India should not legalise crypto yet, says parliamentary panel chief",
+      "Jai Balaji Inds jumps 21% on ₹10K-cr MoU with Maha govt for steel plant",
+      "ONGC, Jio Platforms, Kaynes, JSW Dulux: 25 BSE 500 stocks hit 52-week lows",
+      "Sebi likely to allow private stock lending deals to aid short selling",
+      "Brent may slide towards $80 as supply returns and Iran risk premium fades",
+      "Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall",
+      "Can Svatantra Microfin sustain its spectacular growth?"
     ]
   },
   "summary": {
