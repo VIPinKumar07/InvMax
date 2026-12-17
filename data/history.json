@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-16 13:47 IST",
-  "usdinr": {
-   "last": 94.25,
-   "date": "2026-11-13"
-  },
-  "dii_net": {
-   "net": -2253.58,
-   "date": "13-Nov-2026"
-  },
-  "fii_net": {
-   "net": 5736.55,
-   "date": "13-Nov-2026"
-  },
-  "headlines": [
-   "Patanjali Foods dips 4% as Q2 profit slips but analysts upbeat; here's why",
-   "Hospital stocks in focus: Max Healthcare, Aster DM, Fortis surge up to 7%",
-   "Mahanadi IPO explained: Valuation, reserves, risks and Coal India strategy",
-   "Mahindra Logistics shares plunge 14% after MD and CEO Hemant Sikka resigns",
-   "23 companies to see IPO lock-in expiry by Nov-end; Jio Platforms in focus",
-   "NSE stock market-cap crosses ₹5 trillion; scrip up 16% from IPO price",
-   "Has the RBI really stabilised the rupee?",
-   "Why Dutch prisons are shutting down, GTA's Kannadiga connection, & more...",
-   "Nvidia's sensational crisis, the tyre sector's punctured profits, and more...",
-   "Can tyre makers keep rising costs from puncturing their profits?",
-   "What happens to the AI industry if Nvidia falters",
-   "Should India worry about money flowing overseas?"
-  ]
- },
- {
   "date": "2026-11-17 15:02 IST",
   "usdinr": {
    "last": 93.93,
@@ -867,6 +838,35 @@
    "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more...",
    "The economics of delimitation, Atomberg IPO, and more…",
    "The Atomberg Technologies IPO explained"
+  ]
+ },
+ {
+  "date": "2026-12-17 13:04 IST",
+  "usdinr": {
+   "last": 92.1,
+   "date": "2026-12-16"
+  },
+  "dii_net": {
+   "net": -426.36,
+   "date": "16-Dec-2026"
+  },
+  "fii_net": {
+   "net": 1984.41,
+   "date": "16-Dec-2026"
+  },
+  "headlines": [
+   "Loan against mutual funds: Costs, margin calls and repayment risks",
+   "INOX India soars 12%, stock hits new high on healthy business outlook",
+   "Why are Patanjali shares down 9% at 52-week low despite ₹965-cr buyback?",
+   "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
+   "Carlsberg India IPO vs listed alco-bev stocks: Which is a better play?",
+   "Unimech Aerospace shares jump 9% on ₹320-crore semiconductor facility",
+   "Why are foreign investors coming back to India?",
+   "Can Svatantra Microfin sustain its spectacular growth?",
+   "What happened to the four-day work week?",
+   "What ails Flipkart?",
+   "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more...",
+   "The economics of delimitation, Atomberg IPO, and more…"
   ]
  }
 ]
