@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17 13:03 IST",
-  "generated_utc": "2026-12-17T07:33:08+00:00",
+  "generated_at": "2026-12-18 12:26 IST",
+  "generated_utc": "2026-12-18T06:56:26+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,22 +40,18 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-17 13:03 IST",
+      "asof": "2026-12-18 12:26 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
-        "asof": "2026-12-16",
+        "asof": "2026-12-17",
         "rates": {
-          "EUR": 0.93423,
-          "GBP": 0.78368,
-          "INR": 92.1,
-          "JPY": 162.01
+          "EUR": 0.93362,
+          "GBP": 0.78282,
+          "INR": 92.3,
+          "JPY": 161.19
         },
         "usdinr_history": [
-          {
-            "date": "2025-12-17",
-            "v": 90.37
-          },
           {
             "date": "2025-12-18",
             "v": 90.26
@@ -1071,132 +1067,136 @@
           {
             "date": "2026-12-16",
             "v": 92.1
+          },
+          {
+            "date": "2026-12-17",
+            "v": 92.3
           }
         ]
       }
     },
     "funds": {
-      "asof": "2026-12-17 13:03 IST",
+      "asof": "2026-12-18 12:26 IST",
       "status": "ok",
       "data": [
         {
           "code": "119551",
           "label": "Flexicap (sample)",
           "scheme": "Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment",
-          "nav": 107.5669,
-          "date": "16-12-2026",
-          "ret1y_pct": -2.42,
+          "nav": 107.5515,
+          "date": "17-12-2026",
+          "ret1y_pct": -2.52,
           "series": [
-            106.2928,
-            107.6822,
-            107.5011,
-            108.1982,
-            107.9266,
-            108.6702,
-            109.6768,
-            110.2349,
-            110.3493,
-            110.296,
-            111.0395,
-            104.5956,
-            104.7371,
-            105.6864,
-            106.4609,
-            107.2026,
-            107.079,
-            106.8122,
-            107.2964,
-            107.5669
+            106.3422,
+            107.6883,
+            107.4878,
+            108.2193,
+            108.066,
+            108.7397,
+            109.7548,
+            110.2362,
+            110.3333,
+            110.4477,
+            110.9193,
+            104.6113,
+            104.7318,
+            105.8125,
+            106.5116,
+            107.2564,
+            106.9321,
+            106.7926,
+            107.3611,
+            107.5515
           ]
         },
         {
           "code": "120503",
           "label": "Large Cap (sample)",
           "scheme": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
-          "nav": 119.116,
-          "date": "16-12-2026",
-          "ret1y_pct": 7.94,
+          "nav": 119.8391,
+          "date": "17-12-2026",
+          "ret1y_pct": 9.2,
           "series": [
-            106.0607,
-            108.7816,
-            109.7323,
-            106.5285,
-            109.2062,
-            109.959,
-            111.4226,
-            109.7762,
-            108.8931,
-            110.8392,
-            101.9718,
-            104.9259,
-            104.2918,
-            106.5977,
-            109.6775,
-            112.6937,
-            110.261,
-            105.5511,
-            116.2244,
-            119.116
+            107.2349,
+            107.5691,
+            108.6737,
+            107.3883,
+            109.7209,
+            109.9552,
+            111.2034,
+            110.519,
+            108.8425,
+            110.5365,
+            99.7111,
+            105.117,
+            104.1556,
+            107.014,
+            109.2867,
+            112.4854,
+            108.2148,
+            106.4488,
+            116.5964,
+            119.8391
           ]
         },
         {
           "code": "118989",
           "label": "Mid Cap (sample)",
           "scheme": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-          "nav": 233.557,
-          "date": "16-12-2026",
-          "ret1y_pct": 5.62,
+          "nav": 234.303,
+          "date": "17-12-2026",
+          "ret1y_pct": 5.72,
           "series": [
-            194.533,
-            208.459,
-            216.556,
-            210.433,
-            213.155,
-            215.389,
-            221.567,
-            221.483,
-            226.959,
-            226.725,
-            212.648,
-            213.692,
-            218.889,
-            223.036,
-            230.532,
-            237.08,
-            230.603,
-            220.903,
-            230.304,
-            233.557
+            196.428,
+            209.242,
+            217.529,
+            212.022,
+            211.92,
+            215.969,
+            222.303,
+            222.55,
+            223.692,
+            226.936,
+            211.452,
+            217.52,
+            218.423,
+            223.292,
+            229.588,
+            236.372,
+            226.595,
+            221.574,
+            230.556,
+            234.303
           ]
         },
         {
           "code": "119063",
           "label": "Debt / Short Duration (sample)",
           "scheme": "HDFC Nifty 50 Index Fund - Direct Plan - Growth Option",
-          "nav": 251.2442,
-          "date": "16-12-2026",
-          "ret1y_pct": 0.38,
+          "nav": 251.1793,
+          "date": "17-12-2026",
+          "ret1y_pct": -0.19,
           "series": [
-            234.9315,
-            237.8766,
-            245.8633,
-            238.1735,
-            239.9275,
-            243.431,
-            247.7336,
-            252.2695,
-            253.9734,
-            251.5148,
-            232.0725,
-            231.7723,
-            230.287,
-            232.3818,
-            235.2438,
-            238.7886,
-            229.0446,
-            221.4115,
-            247.6275,
-            251.2442
+            235.2655,
+            239.1351,
+            246.4609,
+            239.6904,
+            240.1574,
+            243.7273,
+            248.5695,
+            251.0935,
+            251.409,
+            252.1728,
+            229.8571,
+            235.5455,
+            229.99,
+            233.6948,
+            235.1864,
+            238.4972,
+            226.3025,
+            225.0757,
+            248.5677,
+            251.1793
           ]
         }
       ]
@@ -1212,7 +1212,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-17 13:03 IST",
+      "asof": "2026-12-18 12:45 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1225,68 +1225,75 @@
       }
     },
     "flows": {
-      "asof": "2026-12-17 13:03 IST",
+      "asof": "2026-12-18 12:45 IST",
       "status": "ok",
       "data": {
         "dii": {
-          "date": "16-Dec-2026",
-          "buy": 16890.94,
-          "sell": 17317.3,
-          "net": -426.36
+          "date": "17-Dec-2026",
+          "buy": 15790.01,
+          "sell": 14439.52,
+          "net": 1350.49
         },
         "fii": {
-          "date": "16-Dec-2026",
-          "buy": 15165.96,
-          "sell": 13181.55,
-          "net": 1984.41
+          "date": "17-Dec-2026",
+          "buy": 14220.8,
+          "sell": 12748.14,
+          "net": 1472.66
         }
       }
     },
     "news": {
-      "asof": "2026-12-17 13:04 IST",
+      "asof": "2026-12-18 12:45 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Loan against mutual funds: Costs, margin calls and repayment risks",
-          "url": "https://www.business-standard.com/markets/news/loan-against-mutual-funds-costs-margin-calls-and-repayment-risks-126121700440_1.html",
-          "published": "Thu, 17 Dec 2026 12:43:14 +0530"
+          "title": "Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
+          "url": "https://www.business-standard.com/markets/news/bulls-in-charge-sun-pharma-honasa-urban-company-ather-energy-hit-record-highs-126121800295_1.html",
+          "published": "Fri, 18 Dec 2026 11:49:04 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "INOX India soars 12%, stock hits new high on healthy business outlook",
-          "url": "https://www.business-standard.com/markets/news/inox-india-soars-12-stock-hits-new-high-on-healthy-business-outlook-126121700342_1.html",
-          "published": "Thu, 17 Dec 2026 11:57:11 +0530"
+          "title": "Fee squeeze leaves bankers with little to cheer amid India's IPO boom",
+          "url": "https://www.business-standard.com/finance/news/fee-squeeze-leaves-bankers-with-little-to-cheer-amid-india-s-ipo-boom-126121800308_1.html",
+          "published": "Fri, 18 Dec 2026 11:44:17 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Why are Patanjali shares down 9% at 52-week low despite ₹965-cr buyback?",
-          "url": "https://www.business-standard.com/markets/news/patanjali-shares-tumble-9-to-52-week-low-despite-965-crore-buyback-plan-126121700341_1.html",
-          "published": "Thu, 17 Dec 2026 11:48:38 +0530"
+          "title": "National Fertilizers shares spike 13% on ₹10,382-cr capex plan for new unit",
+          "url": "https://www.business-standard.com/markets/news/national-fertilizers-shares-spike-13-on-10-382-cr-capex-plan-for-new-unit-126121800266_1.html",
+          "published": "Fri, 18 Dec 2026 11:10:33 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
-          "url": "https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html",
-          "published": "Thu, 17 Dec 2026 11:27:33 +0530"
+          "title": "Ashish Kacholia portfolio stock Shaily Engineering soars 6%; here's why",
+          "url": "https://www.business-standard.com/markets/news/ashish-kacholia-portfolio-stock-shaily-engineering-soars-6-here-s-why-126121800214_1.html",
+          "published": "Fri, 18 Dec 2026 11:04:23 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Carlsberg India IPO vs listed alco-bev stocks: Which is a better play?",
-          "url": "https://www.business-standard.com/markets/news/carlsberg-india-ipo-vs-listed-alco-bev-stocks-which-is-a-better-play-126121700284_1.html",
-          "published": "Thu, 17 Dec 2026 11:26:04 +0530"
+          "title": "Sensex at 100,000; Nifty at 30,000 in 2027? Possible, says ICICI Direct",
+          "url": "https://www.business-standard.com/markets/news/sensex-at-100-000-nifty-at-30-000-in-2027-possible-says-icici-direct-126121800241_1.html",
+          "published": "Fri, 18 Dec 2026 11:02:19 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Unimech Aerospace shares jump 9% on ₹320-crore semiconductor facility",
-          "url": "https://www.business-standard.com/markets/news/unimech-aerospace-shares-jump-9-on-320-crore-semiconductor-facility-126121700278_1.html",
-          "published": "Thu, 17 Dec 2026 11:16:54 +0530"
+          "title": "Crude Oil: Oversold signals trigger recovery; despite bearish fundamentals",
+          "url": "https://www.business-standard.com/markets/news/crude-oil-outlook-oversold-signals-trigger-recovery-despite-bearish-fundamentals-126121800227_1.html",
+          "published": "Fri, 18 Dec 2026 10:52:30 +0530"
+        },
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "The Ixigo-Yatra Deal Explained",
+          "url": "https://finshots.in/markets/ixigo-yatra-deal-explained/",
+          "published": "Fri, 18 Dec 2026 01:30:18 GMT"
         },
         {
           "source": "Finshots Daily",
@@ -1324,95 +1331,88 @@
           "published": "Sun, 13 Dec 2026 01:30:45 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "The economics of delimitation, Atomberg IPO, and more…",
-          "url": "https://finshots.in/archive/economics-of-delimitation-atomberg-ipo-and-more/",
-          "published": "Sat, 12 Dec 2026 01:30:37 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms",
+          "published": "Fri, 18 Dec 2026 12:27:02 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
-          "published": "Thu, 17 Dec 2026 12:07:09 +0530"
+          "title": "India bonds sink further on oil spike, supply glut",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
+          "published": "Fri, 18 Dec 2026 11:42:28 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-          "published": "Thu, 17 Dec 2026 11:17:44 +0530"
+          "title": "Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-ipos-11-stocks-deliver-up-to-200-gains-in-2026-do-you-own-any/slideshow/136841388.cms",
+          "published": "Fri, 18 Dec 2026 11:28:16 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
-          "published": "Thu, 17 Dec 2026 11:15:17 +0530"
+          "title": "Sumitomo Chemical India among 4 stocks showing RSI Trending Up",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sumitomo-chemical-india-among-4-stocks-showing-rsi-trending-up/slideshow/136841059.cms",
+          "published": "Fri, 18 Dec 2026 11:22:58 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Micron stock surges on expanded Apple deal ahead of earnings",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
-          "published": "Thu, 17 Dec 2026 10:24:55 +0530"
+          "title": "Why did BlackBerry stock fall in after-hours trading despite earnings beat?",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-did-blackberry-stock-fall-in-after-hours-trading-despite-earnings-beat/slideshow/136839963.cms",
+          "published": "Fri, 18 Dec 2026 10:18:17 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
-          "published": "Thu, 17 Dec 2026 10:09:31 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "How crypto markets evolved between 2025 and 2026",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
-          "published": "Thu, 17 Dec 2026 09:55:06 +0530"
+          "title": "Rupee rises 12 paise to 92.15 against US dollar in early trade",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms",
+          "published": "Fri, 18 Dec 2026 10:01:46 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "CUPID shares: Multibagger rally or valuation trap? 5 things investors should check before buying this mid-cap stock",
-          "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-multibagger-rally-or-valuation-trap-5-things-investors-should-check-before-buying-this-mid-cap-stock-11797484806550.html",
-          "published": "Thu, 17 Dec 2026 12:39:17 +0530"
+          "title": "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
+          "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-oyo-vs-atomberg-technologies-check-gains-discount-share-price-band-buy-sell-or-hold-11797574757305.html",
+          "published": "Fri, 18 Dec 2026 12:11:14 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "After 34% fall in 2026, small-cap textile stock skyrockets 14% today | What's driving the rally? Target, stop-loss",
-          "url": "https://www.livemint.com/market/stock-market-news/after-34-fall-in-2026-small-cap-textile-stock-himatsingka-seide-skyrockets-14-today-whats-driving-the-rally-11797487420243.html",
-          "published": "Thu, 17 Dec 2026 12:35:34 +0530"
+          "title": "Unichem Laboratories shares rally 30% in 2 sessions after USFDA update; technical analysts decode outlook and key levels",
+          "url": "https://www.livemint.com/market/stock-market-news/unichem-laboratories-shares-rally-30-in-2-sessions-after-usfda-update-technical-analysts-decode-outlook-and-key-levels-11797571909712.html",
+          "published": "Fri, 18 Dec 2026 12:07:56 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "'Biggest stock market crash in history': Rich Dad Poor Dad author Robert Kiyosaki says his warning is coming true",
-          "url": "https://www.livemint.com/market/stock-market-news/biggest-stock-market-crash-in-history-rich-dad-poor-dad-author-robert-kiyosaki-says-his-warning-is-coming-true-11797489335267.html",
-          "published": "Thu, 17 Dec 2026 12:29:19 +0530"
+          "title": "Buyback after demerger: Vedanta Group company set to announce 1st share repurchase after listing; do you own?",
+          "url": "https://www.livemint.com/market/stock-market-news/buyback-after-demerger-vedanta-group-company-set-to-announce-1st-share-repurchase-after-listing-do-you-own-11797574751688.html",
+          "published": "Fri, 18 Dec 2026 11:59:17 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Siemens share price extends rally for fourth session, gains 12%; what's driving the stock? Key levels to watch, targets",
-          "url": "https://www.livemint.com/market/stock-market-news/siemens-share-price-extends-rally-for-fourth-session-gains-12-whats-driving-the-stock-key-levels-to-watch-targets-11797487261690.html",
-          "published": "Thu, 17 Dec 2026 11:58:04 +0530"
+          "title": "Penny stock under ₹10: Chemical share Sadhana Nitro Chem with 'tiny' valuations retraces after rising 7%; do you own?",
+          "url": "https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-10-chemical-share-sadhana-nitro-chem-with-tiny-valuations-retraces-after-rising-7-do-you-own-11797571658785.html",
+          "published": "Fri, 18 Dec 2026 11:58:52 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Accenture Q1 results FY 2027 expectations: Why shares fell 3% ahead of earnings; revenue and things to watch",
-          "url": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-fy-2027-expectations-why-shares-fell-3-ahead-of-earnings-revenue-and-things-to-watch-11797487917176.html",
-          "published": "Thu, 17 Dec 2026 11:53:41 +0530"
+          "title": "AI Multibagger stock Netweb Technologies shares jump 45% in 2026, create over 400% wealth in 5 years: Still a buy?",
+          "url": "https://www.livemint.com/market/stock-market-news/ai-multibagger-stock-netweb-technologies-shares-jump-45-in-2026-create-over-400-wealth-in-5-years-still-a-buy-11797572809863.html",
+          "published": "Fri, 18 Dec 2026 11:26:41 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
-          "url": "https://www.livemint.com/market/stock-market-news/gold-rates-fluctuations-impact-iifl-finance-vs-muthoot-vs-manappuram-shares-jpmorgan-warns-of-worst-quarter-in-20-yrs-11797486913725.html",
-          "published": "Thu, 17 Dec 2026 11:36:22 +0530"
+          "title": "Micron Q1 results impact on US chip stocks: Nvidia, AMD, Intel fall up to 3%; what should investors watch ahead?",
+          "url": "https://www.livemint.com/market/stock-market-news/micron-q1-results-impact-on-us-chip-stocks-nvidia-amd-intel-fall-up-to-3-what-should-investors-watch-ahead-11797570844139.html",
+          "published": "Fri, 18 Dec 2026 11:24:23 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1458,18 +1458,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-17 13:04 IST",
+      "checked_at": "2026-12-18 12:45 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-17 13:04 IST",
+      "generated_at": "2026-12-18 12:45 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Foreign flows",
         "conclusion": "Foreign flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs30,496 Cr · 70% of days positive.",
+        "reading": "20-day cumulative: +Rs27,489 Cr · 70% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1518,7 +1518,7 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs30,496 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs27,489 Cr · 70% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1532,7 +1532,7 @@
           "asset": "Domestic flows",
           "label": "Domestic flows",
           "conclusion": "Domestic flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs25,037 Cr · 65% of days positive.",
+          "reading": "20-day cumulative: +Rs22,369 Cr · 65% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1546,9 +1546,9 @@
           "asset": "Rupee",
           "label": "Rupee",
           "conclusion": "Rupee strengthening — supportive backdrop",
-          "reading": "USD/INR moved -1.5% over the last month (now 92.10).",
+          "reading": "USD/INR moved -1.2% over the last month (now 92.30).",
           "direction": "bullish",
-          "strength": 72,
+          "strength": 68,
           "rule": "1-month change in USD/INR",
           "source": {
             "name": "ECB / Frankfurter",
@@ -1561,8 +1561,8 @@
           "id": "rupee",
           "label": "Rupee",
           "direction": "bullish",
-          "strength": 72,
-          "reading": "USD/INR moved -1.5% over the last month (now 92.10).",
+          "strength": 68,
+          "reading": "USD/INR moved -1.2% over the last month (now 92.30).",
           "conclusion": "Rupee strengthening — supportive backdrop",
           "rule": "1-month change in USD/INR",
           "source": {
@@ -1588,7 +1588,7 @@
           "label": "Foreign flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs30,496 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs27,489 Cr · 70% of days positive.",
           "conclusion": "Foreign flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1601,7 +1601,7 @@
           "label": "Domestic flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs25,037 Cr · 65% of days positive.",
+          "reading": "20-day cumulative: +Rs22,369 Cr · 65% of days positive.",
           "conclusion": "Domestic flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1614,36 +1614,41 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-17 13:04 IST",
+    "date": "2026-12-18 12:45 IST",
     "usdinr": {
-      "last": 92.1,
-      "date": "2026-12-16"
+      "last": 92.3,
+      "date": "2026-12-17"
     },
     "dii_net": {
-      "net": -426.36,
-      "date": "16-Dec-2026"
+      "net": 1350.49,
+      "date": "17-Dec-2026"
     },
     "fii_net": {
-      "net": 1984.41,
-      "date": "16-Dec-2026"
+      "net": 1472.66,
+      "date": "17-Dec-2026"
     },
     "headlines": [
-      "Loan against mutual funds: Costs, margin calls and repayment risks",
-      "INOX India soars 12%, stock hits new high on healthy business outlook",
-      "Why are Patanjali shares down 9% at 52-week low despite ₹965-cr buyback?",
-      "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
-      "Carlsberg India IPO vs listed alco-bev stocks: Which is a better play?",
-      "Unimech Aerospace shares jump 9% on ₹320-crore semiconductor facility",
+      "Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
+      "Fee squeeze leaves bankers with little to cheer amid India's IPO boom",
+      "National Fertilizers shares spike 13% on ₹10,382-cr capex plan for new unit",
+      "Ashish Kacholia portfolio stock Shaily Engineering soars 6%; here's why",
+      "Sensex at 100,000; Nifty at 30,000 in 2027? Possible, says ICICI Direct",
+      "Crude Oil: Oversold signals trigger recovery; despite bearish fundamentals",
+      "The Ixigo-Yatra Deal Explained",
       "Why are foreign investors coming back to India?",
       "Can Svatantra Microfin sustain its spectacular growth?",
       "What happened to the four-day work week?",
       "What ails Flipkart?",
-      "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more...",
-      "The economics of delimitation, Atomberg IPO, and more…"
+      "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more..."
     ]
   },
   "changes": {
     "material": [
+      {
+        "kind": "flow",
+        "label": "DII flows",
+        "detail": "₹1,350 Cr — direction flipped"
+      },
       {
         "kind": "news",
         "label": "New headlines",
@@ -1654,17 +1659,17 @@
       {
         "kind": "fx",
         "label": "USD/INR",
-        "detail": "₹92.10 (+0.11%)"
+        "detail": "₹92.30 (+0.22%)"
       },
       {
         "kind": "flow",
         "label": "DII flows",
-        "detail": "₹-426 Cr"
+        "detail": "₹1,350 Cr — direction flipped"
       },
       {
         "kind": "flow",
         "label": "FII flows",
-        "detail": "₹1,984 Cr"
+        "detail": "₹1,473 Cr"
       },
       {
         "kind": "news",
@@ -1672,15 +1677,15 @@
         "detail": "7 new"
       }
     ],
-    "since": "2026-12-16 18:13 IST",
+    "since": "2026-12-17 13:04 IST",
     "new_headlines": [
-      "Loan against mutual funds: Costs, margin calls and repayment risks",
-      "INOX India soars 12%, stock hits new high on healthy business outlook",
-      "Why are Patanjali shares down 9% at 52-week low despite ₹965-cr buyback?",
-      "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
-      "Carlsberg India IPO vs listed alco-bev stocks: Which is a better play?",
-      "Unimech Aerospace shares jump 9% on ₹320-crore semiconductor facility",
-      "Why are foreign investors coming back to India?"
+      "Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
+      "Fee squeeze leaves bankers with little to cheer amid India's IPO boom",
+      "National Fertilizers shares spike 13% on ₹10,382-cr capex plan for new unit",
+      "Ashish Kacholia portfolio stock Shaily Engineering soars 6%; here's why",
+      "Sensex at 100,000; Nifty at 30,000 in 2027? Possible, says ICICI Direct",
+      "Crude Oil: Oversold signals trigger recovery; despite bearish fundamentals",
+      "The Ixigo-Yatra Deal Explained"
     ]
   },
   "summary": {
