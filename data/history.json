@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-18 14:21 IST",
-  "usdinr": {
-   "last": 93.48,
-   "date": "2026-11-17"
-  },
-  "dii_net": {
-   "net": 196.93,
-   "date": "17-Nov-2026"
-  },
-  "fii_net": {
-   "net": 4195.38,
-   "date": "17-Nov-2026"
-  },
-  "headlines": [
-   "Nifty Consumer Durables index slides 3%; Titan, Kalyan Jewellers crack 5%",
-   "Multibagger ACME Solar jumps 3% on order win, trades 113% up from Jan lows",
-   "SBI trades firm in down market, stock up 16% in Nov; brokerages stay upbeat",
-   "Metal meltdown: SAIL, NALCO, Hindalco drag Nifty Metal 2% lower; here's why",
-   "SpiceJet hits 5% upper band as board to mull fundraise; up 30% in 6 days",
-   "Caplin Point slides 13% in 3 sessions after US FDA flags plant for action",
-   "What did demonetisation do for India in a decade?",
-   "The 86-year carbon debt in your cooking oil",
-   "Has the RBI really stabilised the rupee?",
-   "Why Dutch prisons are shutting down, GTA's Kannadiga connection, & more...",
-   "Nvidia's sensational crisis, the tyre sector's punctured profits, and more...",
-   "Can tyre makers keep rising costs from puncturing their profits?"
-  ]
- },
- {
   "date": "2026-11-19 14:36 IST",
   "usdinr": {
    "last": 93.44,
@@ -867,6 +838,35 @@
    "What happened to the four-day work week?",
    "What ails Flipkart?",
    "Grandmas and the business of warmth, what can a tortoise teach us about human ageing, and more..."
+  ]
+ },
+ {
+  "date": "2026-12-19 12:13 IST",
+  "usdinr": {
+   "last": 92.31,
+   "date": "2026-12-18"
+  },
+  "dii_net": {
+   "net": -150.79,
+   "date": "18-Dec-2026"
+  },
+  "fii_net": {
+   "net": 4126.17,
+   "date": "18-Dec-2026"
+  },
+  "headlines": [
+   "Foreign investors shift focus to 'new India' in search of growth beyond AI",
+   "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
+   "WazirX Year End Report shows 47% of New Users Traded Again Within 30 Days; Survey of 24000 users reveal trading intent for 2027",
+   "EU adopts 22nd sanctions package on Russia, extends curbs through 2029",
+   "Sebi mandates regulatory nods for financial ads with celebrities",
+   "Svatantra Microfin IPO subscribed 2.31 times as QIBs lead investor demand",
+   "The Ixigo-Yatra deal, what happened to the four day work week, & more...",
+   "The Ixigo-Yatra Deal Explained",
+   "Why are foreign investors coming back to India?",
+   "Can Svatantra Microfin sustain its spectacular growth?",
+   "What happened to the four-day work week?",
+   "What ails Flipkart?"
   ]
  }
 ]
