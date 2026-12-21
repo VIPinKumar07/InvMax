@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-20 14:22 IST",
-  "usdinr": {
-   "last": 93.3,
-   "date": "2026-11-19"
-  },
-  "dii_net": {
-   "net": -1356.57,
-   "date": "19-Nov-2026"
-  },
-  "fii_net": {
-   "net": 7411.41,
-   "date": "19-Nov-2026"
-  },
-  "headlines": [
-   "Sensex zooms 1790 pts in 2 days; ₹6.9 trn added to m-cap: 5 key reasons",
-   "Sebi studies domestic AI model to make regulatory tools cheaper, safer",
-   "HDFC Bank regains ₹13 trillion market-cap; stock hits 8-month high",
-   "Brent seen at $75-85 in 2027 as oil surplus builds: Mirae Asset Sharekhan",
-   "Gold, silver prices fall amid stronger dollar, hawkish Fed signals",
-   "Asset allocation, rebalancing key to wealth creation over 3-5 yrs: Dezerv",
-   "A bitter aftertaste for liquor companies",
-   "The Mahanadi Coalfields IPO Explained",
-   "What did demonetisation do for India in a decade?",
-   "The 86-year carbon debt in your cooking oil",
-   "Has the RBI really stabilised the rupee?",
-   "Why Dutch prisons are shutting down, GTA's Kannadiga connection, & more..."
-  ]
- },
- {
   "date": "2026-11-21 14:03 IST",
   "usdinr": {
    "last": 92.68,
@@ -867,6 +838,35 @@
    "Why are foreign investors coming back to India?",
    "Can Svatantra Microfin sustain its spectacular growth?",
    "What happened to the four-day work week?"
+  ]
+ },
+ {
+  "date": "2026-12-21 13:08 IST",
+  "usdinr": {
+   "last": 92.31,
+   "date": "2026-12-18"
+  },
+  "dii_net": {
+   "net": -150.79,
+   "date": "18-Dec-2026"
+  },
+  "fii_net": {
+   "net": 4126.17,
+   "date": "18-Dec-2026"
+  },
+  "headlines": [
+   "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition",
+   "Gold price weakness may drag financiers' AUM growth by 13-15%: Jefferies",
+   "Azad Engineering up 9% in weak market; Motilal Oswal initiates 'Buy' rating",
+   "Hospital stock Narayana Hrudayalaya plunges 13%; what's behind the fall?",
+   "Retail flow moderation can trigger market volatility: Sandip Bansal",
+   "Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low",
+   "What happened to India's Smart City dreams?",
+   "Blood test that can detect 100 cancers, origin of the word 'meme' & more...",
+   "The Ixigo-Yatra deal, what happened to the four day work week, & more...",
+   "The Ixigo-Yatra Deal Explained",
+   "Why are foreign investors coming back to India?",
+   "Can Svatantra Microfin sustain its spectacular growth?"
   ]
  }
 ]

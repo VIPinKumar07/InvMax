@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20 12:20 IST",
-  "generated_utc": "2026-12-20T06:50:47+00:00",
+  "generated_at": "2026-12-21 13:07 IST",
+  "generated_utc": "2026-12-21T07:37:29+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,7 +40,7 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-20 12:20 IST",
+      "asof": "2026-12-21 13:07 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
@@ -1076,7 +1076,7 @@
       }
     },
     "funds": {
-      "asof": "2026-12-20 12:20 IST",
+      "asof": "2026-12-21 13:07 IST",
       "status": "ok",
       "data": [
         {
@@ -1212,7 +1212,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-20 12:21 IST",
+      "asof": "2026-12-21 13:07 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1225,7 +1225,7 @@
       }
     },
     "flows": {
-      "asof": "2026-12-20 12:21 IST",
+      "asof": "2026-12-21 13:07 IST",
       "status": "ok",
       "data": {
         "dii": {
@@ -1243,50 +1243,57 @@
       }
     },
     "news": {
-      "asof": "2026-12-20 12:21 IST",
+      "asof": "2026-12-21 13:08 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
-          "url": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
-          "published": "Sun, 20 Dec 2026 12:00:40 +0530"
+          "title": "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition",
+          "url": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html",
+          "published": "Mon, 21 Dec 2026 11:40:08 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
-          "url": "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html",
-          "published": "Sun, 20 Dec 2026 08:16:41 +0530"
+          "title": "Gold price weakness may drag financiers' AUM growth by 13-15%: Jefferies",
+          "url": "https://www.business-standard.com/markets/news/gold-price-weakness-may-drag-financiers-aum-growth-by-13-15-jefferies-126122100227_1.html",
+          "published": "Mon, 21 Dec 2026 11:23:11 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Patanjali Foods to revisit ₹965 cr share buyback terms after stock decline",
-          "url": "https://www.business-standard.com/markets/news/patanjali-foods-to-revisit-965-cr-share-buyback-terms-after-stock-decline-126121801504_1.html",
-          "published": "Sat, 19 Dec 2026 13:09:08 +0530"
+          "title": "Azad Engineering up 9% in weak market; Motilal Oswal initiates 'Buy' rating",
+          "url": "https://www.business-standard.com/markets/news/azad-engineering-up-9-in-weak-market-motilal-oswal-initiates-buy-rating-126122100208_1.html",
+          "published": "Mon, 21 Dec 2026 11:04:15 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Foreign investors shift focus to 'new India' in search of growth beyond AI",
-          "url": "https://www.business-standard.com/markets/news/foreign-investors-shift-focus-to-new-india-in-search-of-growth-beyond-ai-126121900104_1.html",
-          "published": "Sat, 19 Dec 2026 09:06:54 +0530"
+          "title": "Hospital stock Narayana Hrudayalaya plunges 13%; what's behind the fall?",
+          "url": "https://www.business-standard.com/markets/news/hospital-stock-narayana-hrudayalaya-plunges-13-what-s-behind-the-fall-126122100171_1.html",
+          "published": "Mon, 21 Dec 2026 10:38:18 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
-          "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
-          "published": "Sat, 19 Dec 2026 08:49:17 +0530"
+          "title": "Retail flow moderation can trigger market volatility: Sandip Bansal",
+          "url": "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
+          "published": "Mon, 21 Dec 2026 10:12:21 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "WazirX Year End Report shows 47% of New Users Traded Again Within 30 Days; Survey of 24000 users reveal trading intent for 2027",
-          "url": "https://www.business-standard.com/content/press-releases-ani/wazirx-year-end-report-shows-47-of-new-users-traded-again-within-30-days-survey-of-24000-users-reveal-trading-intent-for-2027-126121801061_1.html",
-          "published": "Fri, 18 Dec 2026 18:55:24 +0530"
+          "title": "Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low",
+          "url": "https://www.business-standard.com/markets/news/adani-enterprises-sinks-9-on-heavy-volume-stock-hits-8-month-low-126122100142_1.html",
+          "published": "Mon, 21 Dec 2026 10:01:47 +0530"
+        },
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "What happened to India's Smart City dreams?",
+          "url": "https://finshots.in/archive/what-happened-to-indias-smart-city-dreams/",
+          "published": "Mon, 21 Dec 2026 01:30:08 GMT"
         },
         {
           "source": "Finshots Daily",
@@ -1324,95 +1331,88 @@
           "published": "Wed, 16 Dec 2026 01:30:08 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "What happened to the four-day work week?",
-          "url": "https://finshots.in/archive/what-happened-to-the-four-day-work-week/",
-          "published": "Tue, 15 Dec 2026 01:30:00 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "India bonds tread water; oil rally keeps traders wary",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+          "published": "Mon, 21 Dec 2026 12:33:23 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
-          "published": "Sun, 20 Dec 2026 11:28:53 +0530"
+          "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
+          "published": "Mon, 21 Dec 2026 11:58:59 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "5 penny stocks plunge up to 66% in the last 1 year",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/5-penny-stocks-plunge-up-to-66-in-the-last-1-year/slideshow/136889633.cms",
-          "published": "Sun, 20 Dec 2026 10:15:38 +0530"
+          "title": "Global markets brace for volatile 2027: 5 key themes investors should watch",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-brace-for-volatile-2027-5-key-themes-investors-should-watch/slideshow/136911827.cms",
+          "published": "Mon, 21 Dec 2026 10:55:18 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
-          "published": "Sat, 19 Dec 2026 15:17:47 +0530"
+          "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms",
+          "published": "Mon, 21 Dec 2026 10:17:39 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "India's future growth hinges on effective mobilisation of savings, investments: NSE CEO",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms",
-          "published": "Sat, 19 Dec 2026 15:12:07 +0530"
+          "title": "Raymond, KSH International among 5 smallcap stocks that turned every Rs 1 lakh into over Rs 2 lakh in 2026",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/raymond-ksh-international-among-5-smallcap-stocks-that-turned-every-rs-1-lakh-into-over-rs-2-lakh-in-2026/slideshow/136911119.cms",
+          "published": "Mon, 21 Dec 2026 10:12:55 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Bitcoin’s world of peril deepens as safe bonds offer nearly 5%",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms",
-          "published": "Sat, 19 Dec 2026 15:02:09 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/slideshow/136873033.cms",
-          "published": "Sat, 19 Dec 2026 14:37:54 +0530"
+          "title": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
+          "published": "Mon, 21 Dec 2026 09:54:42 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
-          "url": "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html",
-          "published": "Sun, 20 Dec 2026 11:22:28 +0530"
+          "title": "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns",
+          "url": "https://www.livemint.com/market/stock-market-news/nazara-technologies-shares-jump-9-defying-stock-market-trend-whats-driving-the-rally-check-stock-returns-11797834903277.html",
+          "published": "Mon, 21 Dec 2026 13:02:16 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini",
-          "url": "https://www.livemint.com/market/stock-market-news/alphabet-stock-to-rally-82-in-2027-how-googles-ai-chips-can-unlock-new-revenue-stream-beyond-search-cloud-and-gemini-11797738581543.html",
-          "published": "Sun, 20 Dec 2026 10:14:09 +0530"
+          "title": "PVR set for an action-packed H2 with strong content visibility",
+          "url": "https://www.livemint.com/market/mark-to-market/pvr-inox-share-price-box-office-collection-entertainment-industry-india-ott-11797834505766.html",
+          "published": "Mon, 21 Dec 2026 12:45:30 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Upcoming dividend this week, Dec 21-25: PSU GAIL, Bambino to reward investors - Check record date, amount, payment date",
-          "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-this-week-dec-21-25-psu-gail-bambino-to-reward-investors-check-record-date-amount-payment-date-11797738311755.html",
-          "published": "Sun, 20 Dec 2026 10:01:12 +0530"
+          "title": "Bank of Maharashtra shares fall 6% after cyber attack, ₹92.54 crore fraud; should you buy, sell or hold?",
+          "url": "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-fall-6-after-cyber-attack-92-54-crore-fraud-should-you-buy-sell-or-hold-11797835354470.html",
+          "published": "Mon, 21 Dec 2026 12:40:02 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global",
-          "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html",
-          "published": "Sun, 20 Dec 2026 09:49:03 +0530"
+          "title": "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap",
+          "url": "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html",
+          "published": "Mon, 21 Dec 2026 12:27:42 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
-          "url": "https://www.livemint.com/market/stock-market-news/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpaces-returns-what-lies-ahead-in-2027-11797734687224.html",
-          "published": "Sun, 20 Dec 2026 08:52:35 +0530"
+          "title": "Battery Smart IPO: EV battery-swapping network files DRHP with SEBI for ₹1,650 crore public offering",
+          "url": "https://www.livemint.com/market/battery-smart-ipo-ev-battery-swapping-network-files-drhp-with-sebi-for-1-650-crore-public-offering-11797835031390.html",
+          "published": "Mon, 21 Dec 2026 12:22:47 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside",
-          "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html",
-          "published": "Sun, 20 Dec 2026 08:03:15 +0530"
+          "title": "HAL vs BEL vs BDL vs Mazagon Dock Shipbuilders: Best defence stock to buy? Know experts' views, target price, stop-loss",
+          "url": "https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bdl-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-know-experts-views-target-price-stoploss-11797829902115.html",
+          "published": "Mon, 21 Dec 2026 12:01:01 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1458,18 +1458,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-20 12:21 IST",
+      "checked_at": "2026-12-21 13:08 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-20 12:21 IST",
+      "generated_at": "2026-12-21 13:08 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Foreign flows",
         "conclusion": "Foreign flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs28,264 Cr · 70% of days positive.",
+        "reading": "20-day cumulative: +Rs30,756 Cr · 70% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1518,7 +1518,7 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs28,264 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs30,756 Cr · 70% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1532,9 +1532,9 @@
           "asset": "Domestic flows",
           "label": "Domestic flows",
           "conclusion": "Domestic flows: mildly positive on balance",
-          "reading": "20-day cumulative: +Rs16,993 Cr · 60% of days positive.",
+          "reading": "20-day cumulative: +Rs17,399 Cr · 60% of days positive.",
           "direction": "bullish",
-          "strength": 84,
+          "strength": 85,
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1588,7 +1588,7 @@
           "label": "Foreign flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs28,264 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs30,756 Cr · 70% of days positive.",
           "conclusion": "Foreign flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1600,8 +1600,8 @@
           "id": "flow_dii_net",
           "label": "Domestic flows",
           "direction": "bullish",
-          "strength": 84,
-          "reading": "20-day cumulative: +Rs16,993 Cr · 60% of days positive.",
+          "strength": 85,
+          "reading": "20-day cumulative: +Rs17,399 Cr · 60% of days positive.",
           "conclusion": "Domestic flows: mildly positive on balance",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1614,7 +1614,7 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-20 12:21 IST",
+    "date": "2026-12-21 13:08 IST",
     "usdinr": {
       "last": 92.31,
       "date": "2026-12-18"
@@ -1628,18 +1628,18 @@
       "date": "18-Dec-2026"
     },
     "headlines": [
-      "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
-      "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
-      "Patanjali Foods to revisit ₹965 cr share buyback terms after stock decline",
-      "Foreign investors shift focus to 'new India' in search of growth beyond AI",
-      "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
-      "WazirX Year End Report shows 47% of New Users Traded Again Within 30 Days; Survey of 24000 users reveal trading intent for 2027",
+      "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition",
+      "Gold price weakness may drag financiers' AUM growth by 13-15%: Jefferies",
+      "Azad Engineering up 9% in weak market; Motilal Oswal initiates 'Buy' rating",
+      "Hospital stock Narayana Hrudayalaya plunges 13%; what's behind the fall?",
+      "Retail flow moderation can trigger market volatility: Sandip Bansal",
+      "Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low",
+      "What happened to India's Smart City dreams?",
       "Blood test that can detect 100 cancers, origin of the word 'meme' & more...",
       "The Ixigo-Yatra deal, what happened to the four day work week, & more...",
       "The Ixigo-Yatra Deal Explained",
       "Why are foreign investors coming back to India?",
-      "Can Svatantra Microfin sustain its spectacular growth?",
-      "What happened to the four-day work week?"
+      "Can Svatantra Microfin sustain its spectacular growth?"
     ]
   },
   "changes": {
@@ -1647,7 +1647,7 @@
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "4 new"
+        "detail": "7 new"
       }
     ],
     "all": [
@@ -1669,15 +1669,18 @@
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "4 new"
+        "detail": "7 new"
       }
     ],
-    "since": "2026-12-19 12:13 IST",
+    "since": "2026-12-20 12:21 IST",
     "new_headlines": [
-      "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
-      "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
-      "Patanjali Foods to revisit ₹965 cr share buyback terms after stock decline",
-      "Blood test that can detect 100 cancers, origin of the word 'meme' & more..."
+      "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition",
+      "Gold price weakness may drag financiers' AUM growth by 13-15%: Jefferies",
+      "Azad Engineering up 9% in weak market; Motilal Oswal initiates 'Buy' rating",
+      "Hospital stock Narayana Hrudayalaya plunges 13%; what's behind the fall?",
+      "Retail flow moderation can trigger market volatility: Sandip Bansal",
+      "Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low",
+      "What happened to India's Smart City dreams?"
     ]
   },
   "summary": {
