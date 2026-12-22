@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-21 14:03 IST",
-  "usdinr": {
-   "last": 92.68,
-   "date": "2026-11-20"
-  },
-  "dii_net": {
-   "net": -4859.8,
-   "date": "20-Nov-2026"
-  },
-  "fii_net": {
-   "net": 10308.42,
-   "date": "20-Nov-2026"
-  },
-  "headlines": [
-   "Bitcoin nears USD 60,000: What traders should watch, according to WazirX",
-   "Oil prices set for 3rd straight week of decline on West Asia export flows",
-   "Indian investors show strong appetite for Anthropic's blockbuster IPO",
-   "Anthropic shares tumble after record IPO as AI trade faces reality check",
-   "Sebi plans tighter tenure caps for exchange MDs, public interest directors",
-   "Markets gain 2.6% on FPI inflows, rupee rally and cooling crude oil prices",
-   "Rupee's recovery bonanza, why liquor stocks are falling, and more...",
-   "A bitter aftertaste for liquor companies",
-   "The Mahanadi Coalfields IPO Explained",
-   "What did demonetisation do for India in a decade?",
-   "The 86-year carbon debt in your cooking oil",
-   "Has the RBI really stabilised the rupee?"
-  ]
- },
- {
   "date": "2026-11-22 13:59 IST",
   "usdinr": {
    "last": 92.68,
@@ -867,6 +838,35 @@
    "The Ixigo-Yatra Deal Explained",
    "Why are foreign investors coming back to India?",
    "Can Svatantra Microfin sustain its spectacular growth?"
+  ]
+ },
+ {
+  "date": "2026-12-22 13:16 IST",
+  "usdinr": {
+   "last": 92.38,
+   "date": "2026-12-21"
+  },
+  "dii_net": {
+   "net": 7654.64,
+   "date": "21-Dec-2026"
+  },
+  "fii_net": {
+   "net": -9429.67,
+   "date": "21-Dec-2026"
+  },
+  "headlines": [
+   "SJVN shares jump over 18%; here's what triggered the surge in PSU stock",
+   "Indian equities in a rare sweet spot for 2027: Baroda BNP Paribas MF",
+   "Market crash! Sensex tanks 1125 pts intraday, Nifty below 25,300: 4 factors",
+   "1 share of Bosch to become 20 after split & 3:1 bonus; record date tomorrow",
+   "Tonbo Imaging surges 12%; zooms 176% against issue price in two months",
+   "What does a likely ₹9292-cr tax demand mean for IIFL Finance? MOFSL decodes",
+   "Why is India celebrating a 17% US tariff?",
+   "What happened to India's Smart City dreams?",
+   "Blood test that can detect 100 cancers, origin of the word 'meme' & more...",
+   "The Ixigo-Yatra deal, what happened to the four day work week, & more...",
+   "The Ixigo-Yatra Deal Explained",
+   "Why are foreign investors coming back to India?"
   ]
  }
 ]
