@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-23 14:57 IST",
-  "usdinr": {
-   "last": 92.68,
-   "date": "2026-11-20"
-  },
-  "dii_net": {
-   "net": -4859.8,
-   "date": "20-Nov-2026"
-  },
-  "fii_net": {
-   "net": 10308.42,
-   "date": "20-Nov-2026"
-  },
-  "headlines": [
-   "Stocks at 52-week low: Tata Power, Cochin Shipyard, APL Apollo, Aadhar Hsg",
-   "Dalmia Bharat pares losses to trade flat after ₹700-cr buyback announcement",
-   "PTC Industries rebounds, up 3% from day's low on major defence order win",
-   "Premium demand, solid pipeline to spur residential realty growth: Brokerage",
-   "Sterling and Wilson shares gain 7% on winning orders worth ₹2,050 crore",
-   "Sterlite Tech, HFCL extend fall; slip up to 41% from October highs",
-   "Why did 7-Eleven fail in a country obsessed with convenience?",
-   "Indian open-world games, animals that get the right of way, & more...",
-   "Rupee's recovery bonanza, why liquor stocks are falling, and more...",
-   "A bitter aftertaste for liquor companies",
-   "The Mahanadi Coalfields IPO Explained",
-   "What did demonetisation do for India in a decade?"
-  ]
- },
- {
   "date": "2026-11-24 16:54 IST",
   "usdinr": {
    "last": 92.92,
@@ -867,6 +838,35 @@
    "Blood test that can detect 100 cancers, origin of the word 'meme' & more...",
    "The Ixigo-Yatra deal, what happened to the four day work week, & more...",
    "The Ixigo-Yatra Deal Explained"
+  ]
+ },
+ {
+  "date": "2026-12-24 13:11 IST",
+  "usdinr": {
+   "last": 92.85,
+   "date": "2026-12-23"
+  },
+  "dii_net": {
+   "net": 160.5,
+   "date": "23-Dec-2026"
+  },
+  "fii_net": {
+   "net": 14.33,
+   "date": "23-Dec-2026"
+  },
+  "headlines": [
+   "Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days",
+   "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+   "Asian shares rise on US-China trade truce extension, rally by US stocks",
+   "Nearly 2 in 10 small, midcaps near 52-week lows; largecaps fare better",
+   "MCX Copper outlook: Recovery expected from recent lows, says Anup Sahu",
+   "Symbiotec Pharmalab shares jump 5%, near record high on ₹525-cr block deal",
+   "The curious case of FMCG companies making more but earning less",
+   "Why Kwality Wall's wants to scoop up Go Zero",
+   "Why is India celebrating a 17% US tariff?",
+   "What happened to India's Smart City dreams?",
+   "Blood test that can detect 100 cancers, origin of the word 'meme' & more...",
+   "The Ixigo-Yatra deal, what happened to the four day work week, & more..."
   ]
  }
 ]
