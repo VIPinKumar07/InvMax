@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 13:10 IST",
-  "generated_utc": "2026-12-24T07:40:37+00:00",
+  "generated_at": "2026-12-25 13:23 IST",
+  "generated_utc": "2026-12-25T07:53:13+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,16 +40,16 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-24 13:10 IST",
+      "asof": "2026-12-25 13:23 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
-        "asof": "2026-12-23",
+        "asof": "2026-12-24",
         "rates": {
-          "EUR": 0.9365,
-          "GBP": 0.78357,
-          "INR": 92.85,
-          "JPY": 161.76
+          "EUR": 0.93502,
+          "GBP": 0.78278,
+          "INR": 92.89,
+          "JPY": 161.95
         },
         "usdinr_history": [
           {
@@ -1071,132 +1071,136 @@
           {
             "date": "2026-12-23",
             "v": 92.85
+          },
+          {
+            "date": "2026-12-24",
+            "v": 92.89
           }
         ]
       }
     },
     "funds": {
-      "asof": "2026-12-24 13:10 IST",
+      "asof": "2026-12-25 13:23 IST",
       "status": "ok",
       "data": [
         {
           "code": "119551",
           "label": "Flexicap (sample)",
           "scheme": "Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment",
-          "nav": 107.5449,
-          "date": "23-12-2026",
-          "ret1y_pct": -2.29,
+          "nav": 107.5772,
+          "date": "24-12-2026",
+          "ret1y_pct": -2.26,
           "series": [
-            106.5451,
-            107.7469,
-            107.8552,
-            108.2952,
-            108.0471,
-            109.2045,
-            109.925,
-            110.1852,
-            110.2218,
-            110.4293,
-            110.9287,
-            104.8369,
-            104.3826,
-            105.9219,
-            106.6567,
-            107.1683,
-            107.0952,
-            106.5325,
-            107.4545,
-            107.5449
+            106.5085,
+            107.7812,
+            107.8466,
+            108.4355,
+            108.1379,
+            109.2524,
+            109.961,
+            110.0466,
+            110.2327,
+            110.5056,
+            110.9159,
+            104.847,
+            104.285,
+            105.985,
+            106.6107,
+            106.9996,
+            107.101,
+            106.4956,
+            107.4759,
+            107.5772
           ]
         },
         {
           "code": "120503",
           "label": "Large Cap (sample)",
           "scheme": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
-          "nav": 119.0722,
-          "date": "23-12-2026",
-          "ret1y_pct": 7.48,
+          "nav": 118.0638,
+          "date": "24-12-2026",
+          "ret1y_pct": 6.51,
           "series": [
-            106.6077,
-            107.2775,
-            109.3117,
-            109.045,
-            110.8008,
-            111.7489,
-            112.0795,
-            109.2532,
-            106.5056,
-            110.6303,
-            99.1597,
-            106.8299,
-            104.7708,
-            108.4681,
-            109.2279,
-            112.2447,
-            110.1483,
-            104.4836,
-            116.4062,
-            119.0722
+            106.1852,
+            106.6482,
+            108.78,
+            109.5723,
+            111.2323,
+            111.9025,
+            111.1918,
+            110.1534,
+            106.0731,
+            109.0091,
+            99.6142,
+            106.1301,
+            105.9217,
+            107.5421,
+            108.5863,
+            112.2201,
+            109.9446,
+            103.4993,
+            117.8148,
+            118.0638
           ]
         },
         {
           "code": "118989",
           "label": "Mid Cap (sample)",
           "scheme": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-          "nav": 233.24,
-          "date": "23-12-2026",
-          "ret1y_pct": 5.06,
+          "nav": 230.813,
+          "date": "24-12-2026",
+          "ret1y_pct": 3.91,
           "series": [
-            200.003,
-            212.554,
-            216.612,
-            208.66,
-            215.014,
-            216.977,
-            224.345,
-            223.775,
-            222.23,
-            224.57,
-            209.623,
-            221.424,
-            220.534,
-            227.616,
-            228.607,
-            236.424,
-            230.669,
-            216.493,
-            231.351,
-            233.24
+            202.603,
+            209.783,
+            215.905,
+            209.808,
+            215.465,
+            216.044,
+            226.08,
+            222.449,
+            223.518,
+            226.052,
+            203.612,
+            221.614,
+            220.359,
+            226.634,
+            226.902,
+            236.588,
+            229.926,
+            213.423,
+            232.862,
+            230.813
           ]
         },
         {
           "code": "119063",
           "label": "Debt / Short Duration (sample)",
           "scheme": "HDFC Nifty 50 Index Fund - Direct Plan - Growth Option",
-          "nav": 249.8541,
-          "date": "23-12-2026",
-          "ret1y_pct": -0.41,
+          "nav": 247.448,
+          "date": "24-12-2026",
+          "ret1y_pct": -1.35,
           "series": [
-            236.8437,
-            242.9105,
-            245.4687,
-            236.2524,
-            242.4669,
-            244.8738,
-            251.8208,
-            252.9081,
-            249.3488,
-            249.7141,
-            231.1958,
-            238.8918,
-            230.0892,
-            235.2303,
-            234.468,
-            237.1753,
-            229.1873,
-            222.0603,
-            248.1857,
-            249.8541
+            237.6957,
+            240.471,
+            243.4938,
+            238.3957,
+            242.7794,
+            244.0781,
+            252.8216,
+            251.2821,
+            249.7762,
+            250.1273,
+            223.6532,
+            236.9605,
+            230.8106,
+            232.5809,
+            233.2312,
+            237.3706,
+            228.3504,
+            221.2213,
+            252.7779,
+            247.448
           ]
         }
       ]
@@ -1212,7 +1216,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-24 13:11 IST",
+      "asof": "2026-12-25 13:41 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1225,68 +1229,68 @@
       }
     },
     "flows": {
-      "asof": "2026-12-24 13:11 IST",
+      "asof": "2026-12-25 13:41 IST",
       "status": "ok",
       "data": {
         "dii": {
-          "date": "23-Dec-2026",
-          "buy": 12905.22,
-          "sell": 12744.72,
-          "net": 160.5
+          "date": "24-Dec-2026",
+          "buy": 14492.91,
+          "sell": 12281.71,
+          "net": 2211.2
         },
         "fii": {
-          "date": "23-Dec-2026",
-          "buy": 10367.89,
-          "sell": 10353.56,
-          "net": 14.33
+          "date": "24-Dec-2026",
+          "buy": 7177.25,
+          "sell": 9032.4,
+          "net": -1855.15
         }
       }
     },
     "news": {
-      "asof": "2026-12-24 13:11 IST",
+      "asof": "2026-12-25 13:42 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days",
-          "url": "https://www.business-standard.com/markets/news/shalimar-paints-hubtown-ratnaveer-agi-infra-tank-up-to-42-in-3-days-126122400375_1.html",
-          "published": "Thu, 24 Dec 2026 12:53:30 +0530"
+          "title": "CDSL, NSDL expand consolidated account statements to show bank deposits",
+          "url": "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html",
+          "published": "Fri, 25 Dec 2026 13:06:22 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
-          "url": "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
-          "published": "Thu, 24 Dec 2026 12:43:32 +0530"
+          "title": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+          "url": "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html",
+          "published": "Fri, 25 Dec 2026 07:17:19 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Asian shares rise on US-China trade truce extension, rally by US stocks",
-          "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-us-china-trade-truce-extension-rally-by-us-stocks-126122400314_1.html",
-          "published": "Thu, 24 Dec 2026 12:43:22 +0530"
+          "title": "Bitcoin's slide: Should investors hold, buy more or stay away now?",
+          "url": "https://www.business-standard.com/finance/personal-finance/bitcoin-s-slide-should-investors-hold-buy-more-or-stay-away-now-126122400831_1.html",
+          "published": "Thu, 24 Dec 2026 17:26:51 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Nearly 2 in 10 small, midcaps near 52-week lows; largecaps fare better",
-          "url": "https://www.business-standard.com/markets/news/year-end-2026-nearly-2-in-10-small-midcaps-near-52-week-lows-largecaps-fare-better-126122400395_1.html",
-          "published": "Thu, 24 Dec 2026 12:40:06 +0530"
+          "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
+          "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
+          "published": "Thu, 24 Dec 2026 23:53:13 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "MCX Copper outlook: Recovery expected from recent lows, says Anup Sahu",
-          "url": "https://www.business-standard.com/markets/news/mcx-copper-outlook-limited-downside-recovery-expected-from-recent-lows-126122400370_1.html",
-          "published": "Thu, 24 Dec 2026 12:30:41 +0530"
+          "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
+          "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
+          "published": "Thu, 24 Dec 2026 23:47:38 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Symbiotec Pharmalab shares jump 5%, near record high on ₹525-cr block deal",
-          "url": "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html",
-          "published": "Thu, 24 Dec 2026 12:20:22 +0530"
+          "title": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
+          "url": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html",
+          "published": "Thu, 24 Dec 2026 20:13:45 +0530"
         },
         {
           "source": "Finshots Daily",
@@ -1333,86 +1337,86 @@
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
-          "published": "Thu, 24 Dec 2026 12:34:03 +0530"
+          "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+          "published": "Fri, 25 Dec 2026 11:22:47 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Japan bond yields steady as government plans unchanged debt issuance",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
-          "published": "Thu, 24 Dec 2026 11:07:38 +0530"
+          "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
+          "published": "Fri, 25 Dec 2026 10:00:21 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
-          "published": "Thu, 24 Dec 2026 10:56:30 +0530"
+          "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
+          "published": "Fri, 25 Dec 2026 09:43:29 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "India bonds hemmed in by debt supply, oil-led caution",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
-          "published": "Thu, 24 Dec 2026 10:48:37 +0530"
+          "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
+          "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+          "published": "Fri, 25 Dec 2026 09:41:15 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-is-realloys-stock-surging-china-rare-earth-curbs-trigger-rally/slideshow/137005391.cms",
-          "published": "Thu, 24 Dec 2026 10:42:25 +0530"
+          "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+          "url": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms",
+          "published": "Fri, 25 Dec 2026 09:38:27 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms",
-          "published": "Thu, 24 Dec 2026 10:31:03 +0530"
+          "title": "Big Short’s Michael Burry places a bet on UK housing",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/big-shorts-michael-burry-places-a-bet-on-uk-housing/articleshow/137031581.cms",
+          "published": "Fri, 25 Dec 2026 08:41:31 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Merger News: Infosys subsidiary Optimum Achieve Holdings approves amalgamation of these 3 companies | Details of firms",
-          "url": "https://www.livemint.com/market/stock-market-news/merger-news-infosys-subsidiary-optimum-achieve-holdings-approves-amalgamation-of-these-3-companies-details-of-firms-11798096560212.html",
-          "published": "Thu, 24 Dec 2026 12:59:08 +0530"
+          "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
+          "url": "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html",
+          "published": "Fri, 25 Dec 2026 13:20:18 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Q3 Results Preview: TCS, Infosys, HCLTech, TechM: What does Motilal Oswal expects in Q3 amid rupee appreciation?",
-          "url": "https://www.livemint.com/market/stock-market-news/q3-results-preview-tcs-infosys-hcltech-techm-what-does-motilal-oswal-expects-in-q3-amid-rupee-appreciation-11798096168412.html",
-          "published": "Thu, 24 Dec 2026 12:55:49 +0530"
+          "title": "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets",
+          "url": "https://www.livemint.com/market/stock-market-news/last-dividend-shares-of-2026-rvnl-vs-ircon-which-railway-psu-stock-to-buy-before-record-date-technical-targets-11798184616055.html",
+          "published": "Fri, 25 Dec 2026 13:16:41 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Muthoot FinCorp bond issue: Get fixed return of 9.10% annually, minimum investment ₹1,000; check rating, maturity",
-          "url": "https://www.livemint.com/market/stock-market-news/muthoot-fincorp-bond-issue-get-fixed-return-of-9-10-annually-minimum-investment-rs-1-000-check-rating-maturity-11798095411918.html",
-          "published": "Thu, 24 Dec 2026 12:53:27 +0530"
+          "title": "Weak demand overshadows Ramco Cements’ calibrated expansion plans",
+          "url": "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html",
+          "published": "Fri, 25 Dec 2026 11:45:52 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Can Tata Capital’s diversified book cushion it against headwinds?",
-          "url": "https://www.livemint.com/market/mark-to-market/tata-capital-margin-recovery-profit-growth-outlook-11798091714841.html",
-          "published": "Thu, 24 Dec 2026 12:39:29 +0530"
+          "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+          "url": "https://www.livemint.com/market/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow-11798177918086.html",
+          "published": "Fri, 25 Dec 2026 11:21:57 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Sudarshan Chemical buyback: Board approves ₹210 crore share repurchase; check price, other key details",
-          "url": "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html",
-          "published": "Thu, 24 Dec 2026 12:30:22 +0530"
+          "title": "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
+          "url": "https://www.livemint.com/market/stock-market-news/us-markets-christmas-stock-market-holiday-today-or-not-check-nyse-nasdaq-official-calendar-know-schedule-11798174015724.html",
+          "published": "Fri, 25 Dec 2026 11:20:23 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Why is TVS Supply Chains share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
-          "url": "https://www.livemint.com/market/stock-market-news/why-is-tvs-supply-chains-share-price-falling-today-stock-crashes-6-after-large-trade-expert-decodes-technical-outlook-11798092881787.html",
-          "published": "Thu, 24 Dec 2026 12:19:12 +0530"
+          "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
+          "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
+          "published": "Fri, 25 Dec 2026 11:08:37 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1458,18 +1462,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-24 13:11 IST",
+      "checked_at": "2026-12-25 13:42 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-24 13:11 IST",
+      "generated_at": "2026-12-25 13:42 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Domestic flows",
         "conclusion": "Domestic flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs26,953 Cr · 70% of days positive.",
+        "reading": "20-day cumulative: +Rs26,896 Cr · 70% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1509,7 +1513,7 @@
           "asset": "Domestic flows",
           "label": "Domestic flows",
           "conclusion": "Domestic flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs26,953 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs26,896 Cr · 70% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1523,9 +1527,9 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: mildly positive on balance",
-          "reading": "20-day cumulative: +Rs15,279 Cr · 60% of days positive.",
+          "reading": "20-day cumulative: +Rs12,136 Cr · 55% of days positive.",
           "direction": "bullish",
-          "strength": 81,
+          "strength": 74,
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1538,8 +1542,8 @@
           "id": "rupee",
           "label": "Rupee",
           "direction": "neutral",
-          "strength": 51,
-          "reading": "USD/INR moved -0.1% over the last month (now 92.85).",
+          "strength": 61,
+          "reading": "USD/INR moved +0.7% over the last month (now 92.89).",
           "conclusion": "Rupee broadly stable",
           "rule": "1-month change in USD/INR",
           "source": {
@@ -1564,8 +1568,8 @@
           "id": "flow_fii_net",
           "label": "Foreign flows",
           "direction": "bullish",
-          "strength": 81,
-          "reading": "20-day cumulative: +Rs15,279 Cr · 60% of days positive.",
+          "strength": 74,
+          "reading": "20-day cumulative: +Rs12,136 Cr · 55% of days positive.",
           "conclusion": "Foreign flows: mildly positive on balance",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1578,7 +1582,7 @@
           "label": "Domestic flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs26,953 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs26,896 Cr · 70% of days positive.",
           "conclusion": "Domestic flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1591,26 +1595,26 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-24 13:11 IST",
+    "date": "2026-12-25 13:42 IST",
     "usdinr": {
-      "last": 92.85,
-      "date": "2026-12-23"
+      "last": 92.89,
+      "date": "2026-12-24"
     },
     "dii_net": {
-      "net": 160.5,
-      "date": "23-Dec-2026"
+      "net": 2211.2,
+      "date": "24-Dec-2026"
     },
     "fii_net": {
-      "net": 14.33,
-      "date": "23-Dec-2026"
+      "net": -1855.15,
+      "date": "24-Dec-2026"
     },
     "headlines": [
-      "Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days",
-      "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
-      "Asian shares rise on US-China trade truce extension, rally by US stocks",
-      "Nearly 2 in 10 small, midcaps near 52-week lows; largecaps fare better",
-      "MCX Copper outlook: Recovery expected from recent lows, says Anup Sahu",
-      "Symbiotec Pharmalab shares jump 5%, near record high on ₹525-cr block deal",
+      "CDSL, NSDL expand consolidated account statements to show bank deposits",
+      "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+      "Bitcoin's slide: Should investors hold, buy more or stay away now?",
+      "Stocks get Christmas boost from US-China trade truce, dollar firm",
+      "Markets fall nearly 2% this week as global cues sour investor sentiment",
+      "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
       "The curious case of FMCG companies making more but earning less",
       "Why Kwality Wall's wants to scoop up Go Zero",
       "Why is India celebrating a 17% US tariff?",
@@ -1624,50 +1628,49 @@
       {
         "kind": "flow",
         "label": "DII flows",
-        "detail": "₹160 Cr"
+        "detail": "₹2,211 Cr"
       },
       {
         "kind": "flow",
         "label": "FII flows",
-        "detail": "₹14 Cr — direction flipped"
+        "detail": "₹-1,855 Cr — direction flipped"
       },
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "7 new"
+        "detail": "6 new"
       }
     ],
     "all": [
       {
         "kind": "fx",
         "label": "USD/INR",
-        "detail": "₹92.85 (+0.05%)"
+        "detail": "₹92.89 (+0.04%)"
       },
       {
         "kind": "flow",
         "label": "DII flows",
-        "detail": "₹160 Cr"
+        "detail": "₹2,211 Cr"
       },
       {
         "kind": "flow",
         "label": "FII flows",
-        "detail": "₹14 Cr — direction flipped"
+        "detail": "₹-1,855 Cr — direction flipped"
       },
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "7 new"
+        "detail": "6 new"
       }
     ],
-    "since": "2026-12-23 13:25 IST",
+    "since": "2026-12-24 13:11 IST",
     "new_headlines": [
-      "Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days",
-      "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
-      "Asian shares rise on US-China trade truce extension, rally by US stocks",
-      "Nearly 2 in 10 small, midcaps near 52-week lows; largecaps fare better",
-      "MCX Copper outlook: Recovery expected from recent lows, says Anup Sahu",
-      "Symbiotec Pharmalab shares jump 5%, near record high on ₹525-cr block deal",
-      "The curious case of FMCG companies making more but earning less"
+      "CDSL, NSDL expand consolidated account statements to show bank deposits",
+      "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+      "Bitcoin's slide: Should investors hold, buy more or stay away now?",
+      "Stocks get Christmas boost from US-China trade truce, dollar firm",
+      "Markets fall nearly 2% this week as global cues sour investor sentiment",
+      "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake"
     ]
   },
   "summary": {

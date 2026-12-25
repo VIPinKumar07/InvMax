@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-24 16:54 IST",
-  "usdinr": {
-   "last": 92.92,
-   "date": "2026-11-23"
-  },
-  "dii_net": {
-   "net": -2760.12,
-   "date": "23-Nov-2026"
-  },
-  "fii_net": {
-   "net": 5672.99,
-   "date": "23-Nov-2026"
-  },
-  "headlines": [
-   "Investors become richer by ₹34.61 trillion as Sensex surges in November",
-   "Oil prices extend losses, hover near three-month lows on supply concerns",
-   "TAKE shares rally 24% in three weeks as company returns to profitability",
-   "Nvidia shares soar 31% as Jensen Huang's return sparks Wall Street rally",
-   "Stock market holiday: NSE, BSE shut today for Guru Nanak Jayanti",
-   "Asian shares rally as Huang returns to Nvidia, sparking Wall Street rebound",
-   "Why is the Indian Railways abandoning Tatkal?",
-   "Why did 7-Eleven fail in a country obsessed with convenience?",
-   "Indian open-world games, animals that get the right of way, & more...",
-   "Rupee's recovery bonanza, why liquor stocks are falling, and more...",
-   "A bitter aftertaste for liquor companies",
-   "The Mahanadi Coalfields IPO Explained"
-  ]
- },
- {
   "date": "2026-11-25 15:38 IST",
   "usdinr": {
    "last": 92.92,
@@ -861,6 +832,35 @@
    "Nearly 2 in 10 small, midcaps near 52-week lows; largecaps fare better",
    "MCX Copper outlook: Recovery expected from recent lows, says Anup Sahu",
    "Symbiotec Pharmalab shares jump 5%, near record high on ₹525-cr block deal",
+   "The curious case of FMCG companies making more but earning less",
+   "Why Kwality Wall's wants to scoop up Go Zero",
+   "Why is India celebrating a 17% US tariff?",
+   "What happened to India's Smart City dreams?",
+   "Blood test that can detect 100 cancers, origin of the word 'meme' & more...",
+   "The Ixigo-Yatra deal, what happened to the four day work week, & more..."
+  ]
+ },
+ {
+  "date": "2026-12-25 13:42 IST",
+  "usdinr": {
+   "last": 92.89,
+   "date": "2026-12-24"
+  },
+  "dii_net": {
+   "net": 2211.2,
+   "date": "24-Dec-2026"
+  },
+  "fii_net": {
+   "net": -1855.15,
+   "date": "24-Dec-2026"
+  },
+  "headlines": [
+   "CDSL, NSDL expand consolidated account statements to show bank deposits",
+   "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+   "Bitcoin's slide: Should investors hold, buy more or stay away now?",
+   "Stocks get Christmas boost from US-China trade truce, dollar firm",
+   "Markets fall nearly 2% this week as global cues sour investor sentiment",
+   "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
    "The curious case of FMCG companies making more but earning less",
    "Why Kwality Wall's wants to scoop up Go Zero",
    "Why is India celebrating a 17% US tariff?",
