@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25 13:23 IST",
-  "generated_utc": "2026-12-25T07:53:13+00:00",
+  "generated_at": "2026-12-26 13:05 IST",
+  "generated_utc": "2026-12-26T07:35:43+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,7 +40,7 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-25 13:23 IST",
+      "asof": "2026-12-26 13:05 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
@@ -1080,7 +1080,7 @@
       }
     },
     "funds": {
-      "asof": "2026-12-25 13:23 IST",
+      "asof": "2026-12-26 13:05 IST",
       "status": "ok",
       "data": [
         {
@@ -1216,7 +1216,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-25 13:41 IST",
+      "asof": "2026-12-26 13:06 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1229,7 +1229,7 @@
       }
     },
     "flows": {
-      "asof": "2026-12-25 13:41 IST",
+      "asof": "2026-12-26 13:06 IST",
       "status": "ok",
       "data": {
         "dii": {
@@ -1247,15 +1247,36 @@
       }
     },
     "news": {
-      "asof": "2026-12-25 13:42 IST",
+      "asof": "2026-12-26 13:06 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "CDSL, NSDL expand consolidated account statements to show bank deposits",
+          "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
+          "url": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html",
+          "published": "Fri, 25 Dec 2026 22:23:12 +0530"
+        },
+        {
+          "source": "Business Standard",
+          "weight": "high",
+          "title": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+          "url": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html",
+          "published": "Fri, 25 Dec 2026 22:18:48 +0530"
+        },
+        {
+          "source": "Business Standard",
+          "weight": "high",
+          "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+          "url": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
+          "published": "Fri, 25 Dec 2026 22:12:58 +0530"
+        },
+        {
+          "source": "Business Standard",
+          "weight": "high",
+          "title": "Depositories roll out unified account statement with bank deposits",
           "url": "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html",
-          "published": "Fri, 25 Dec 2026 13:06:22 +0530"
+          "published": "Fri, 25 Dec 2026 13:06:44 +0530"
         },
         {
           "source": "Business Standard",
@@ -1272,25 +1293,11 @@
           "published": "Thu, 24 Dec 2026 17:26:51 +0530"
         },
         {
-          "source": "Business Standard",
+          "source": "Finshots Daily",
           "weight": "high",
-          "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-          "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
-          "published": "Thu, 24 Dec 2026 23:53:13 +0530"
-        },
-        {
-          "source": "Business Standard",
-          "weight": "high",
-          "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
-          "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-          "published": "Thu, 24 Dec 2026 23:47:38 +0530"
-        },
-        {
-          "source": "Business Standard",
-          "weight": "high",
-          "title": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
-          "url": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html",
-          "published": "Thu, 24 Dec 2026 20:13:45 +0530"
+          "title": "The best of Finshots 2026: Economy",
+          "url": "https://finshots.in/archive/the-best-of-finshots-2026-economy/",
+          "published": "Sat, 26 Dec 2026 01:30:45 GMT"
         },
         {
           "source": "Finshots Daily",
@@ -1328,95 +1335,88 @@
           "published": "Sun, 20 Dec 2026 01:30:51 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "The Ixigo-Yatra deal, what happened to the four day work week, & more...",
-          "url": "https://finshots.in/archive/the-ixigo-yatra-deal-what-happened-to-the-four-day-work-week-more/",
-          "published": "Sat, 19 Dec 2026 01:30:49 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+          "published": "Sat, 26 Dec 2026 12:30:41 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
-          "published": "Fri, 25 Dec 2026 11:22:47 +0530"
+          "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+          "published": "Sat, 26 Dec 2026 10:22:06 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
-          "published": "Fri, 25 Dec 2026 10:00:21 +0530"
+          "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+          "published": "Sat, 26 Dec 2026 09:50:11 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
-          "published": "Fri, 25 Dec 2026 09:43:29 +0530"
+          "title": "EM stocks, currencies gain as US-China trade truce extended",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+          "published": "Sat, 26 Dec 2026 08:38:11 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
-          "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
-          "published": "Fri, 25 Dec 2026 09:41:15 +0530"
+          "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+          "url": "Lu Wang",
+          "published": "Sat, 26 Dec 2026 08:29:32 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
-          "url": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms",
-          "published": "Fri, 25 Dec 2026 09:38:27 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "Big Short’s Michael Burry places a bet on UK housing",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/big-shorts-michael-burry-places-a-bet-on-uk-housing/articleshow/137031581.cms",
-          "published": "Fri, 25 Dec 2026 08:41:31 +0530"
+          "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+          "published": "Fri, 25 Dec 2026 14:13:18 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
-          "url": "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html",
-          "published": "Fri, 25 Dec 2026 13:20:18 +0530"
+          "title": "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
+          "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
+          "published": "Sat, 26 Dec 2026 12:27:07 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets",
-          "url": "https://www.livemint.com/market/stock-market-news/last-dividend-shares-of-2026-rvnl-vs-ircon-which-railway-psu-stock-to-buy-before-record-date-technical-targets-11798184616055.html",
-          "published": "Fri, 25 Dec 2026 13:16:41 +0530"
+          "title": "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
+          "url": "https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html",
+          "published": "Sat, 26 Dec 2026 11:35:10 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Weak demand overshadows Ramco Cements’ calibrated expansion plans",
-          "url": "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html",
-          "published": "Fri, 25 Dec 2026 11:45:52 +0530"
+          "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
+          "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
+          "published": "Sat, 26 Dec 2026 11:21:55 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-          "url": "https://www.livemint.com/market/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow-11798177918086.html",
-          "published": "Fri, 25 Dec 2026 11:21:57 +0530"
+          "title": "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
+          "url": "https://www.livemint.com/market/stock-market-news/can-greg-abel-recreate-buffetts-market-bottom-signal-what-berkshires-357-billion-cash-pile-tells-investors-11798258116779.html",
+          "published": "Sat, 26 Dec 2026 10:49:46 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
-          "url": "https://www.livemint.com/market/stock-market-news/us-markets-christmas-stock-market-holiday-today-or-not-check-nyse-nasdaq-official-calendar-know-schedule-11798174015724.html",
-          "published": "Fri, 25 Dec 2026 11:20:23 +0530"
+          "title": "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
+          "url": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html",
+          "published": "Sat, 26 Dec 2026 10:32:58 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
-          "url": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
-          "published": "Fri, 25 Dec 2026 11:08:37 +0530"
+          "title": "Stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends three shares — PNB, Samvardhana Motherson, Sintercom",
+          "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html",
+          "published": "Sat, 26 Dec 2026 09:57:13 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1462,18 +1462,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-25 13:42 IST",
+      "checked_at": "2026-12-26 13:06 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-25 13:42 IST",
+      "generated_at": "2026-12-26 13:06 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Domestic flows",
         "conclusion": "Domestic flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs26,896 Cr · 70% of days positive.",
+        "reading": "20-day cumulative: +Rs28,364 Cr · 70% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1513,7 +1513,7 @@
           "asset": "Domestic flows",
           "label": "Domestic flows",
           "conclusion": "Domestic flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs26,896 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs28,364 Cr · 70% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1527,9 +1527,9 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: mildly positive on balance",
-          "reading": "20-day cumulative: +Rs12,136 Cr · 55% of days positive.",
+          "reading": "20-day cumulative: +Rs10,737 Cr · 55% of days positive.",
           "direction": "bullish",
-          "strength": 74,
+          "strength": 71,
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1568,8 +1568,8 @@
           "id": "flow_fii_net",
           "label": "Foreign flows",
           "direction": "bullish",
-          "strength": 74,
-          "reading": "20-day cumulative: +Rs12,136 Cr · 55% of days positive.",
+          "strength": 71,
+          "reading": "20-day cumulative: +Rs10,737 Cr · 55% of days positive.",
           "conclusion": "Foreign flows: mildly positive on balance",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1582,7 +1582,7 @@
           "label": "Domestic flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs26,896 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs28,364 Cr · 70% of days positive.",
           "conclusion": "Domestic flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1595,7 +1595,7 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-25 13:42 IST",
+    "date": "2026-12-26 13:06 IST",
     "usdinr": {
       "last": 92.89,
       "date": "2026-12-24"
@@ -1609,43 +1609,33 @@
       "date": "24-Dec-2026"
     },
     "headlines": [
-      "CDSL, NSDL expand consolidated account statements to show bank deposits",
+      "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
+      "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+      "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+      "Depositories roll out unified account statement with bank deposits",
       "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
       "Bitcoin's slide: Should investors hold, buy more or stay away now?",
-      "Stocks get Christmas boost from US-China trade truce, dollar firm",
-      "Markets fall nearly 2% this week as global cues sour investor sentiment",
-      "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
+      "The best of Finshots 2026: Economy",
       "The curious case of FMCG companies making more but earning less",
       "Why Kwality Wall's wants to scoop up Go Zero",
       "Why is India celebrating a 17% US tariff?",
       "What happened to India's Smart City dreams?",
-      "Blood test that can detect 100 cancers, origin of the word 'meme' & more...",
-      "The Ixigo-Yatra deal, what happened to the four day work week, & more..."
+      "Blood test that can detect 100 cancers, origin of the word 'meme' & more..."
     ]
   },
   "changes": {
     "material": [
       {
-        "kind": "flow",
-        "label": "DII flows",
-        "detail": "₹2,211 Cr"
-      },
-      {
-        "kind": "flow",
-        "label": "FII flows",
-        "detail": "₹-1,855 Cr — direction flipped"
-      },
-      {
         "kind": "news",
         "label": "New headlines",
-        "detail": "6 new"
+        "detail": "5 new"
       }
     ],
     "all": [
       {
         "kind": "fx",
         "label": "USD/INR",
-        "detail": "₹92.89 (+0.04%)"
+        "detail": "₹92.89 (+0.00%)"
       },
       {
         "kind": "flow",
@@ -1655,22 +1645,21 @@
       {
         "kind": "flow",
         "label": "FII flows",
-        "detail": "₹-1,855 Cr — direction flipped"
+        "detail": "₹-1,855 Cr"
       },
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "6 new"
+        "detail": "5 new"
       }
     ],
-    "since": "2026-12-24 13:11 IST",
+    "since": "2026-12-25 13:42 IST",
     "new_headlines": [
-      "CDSL, NSDL expand consolidated account statements to show bank deposits",
-      "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
-      "Bitcoin's slide: Should investors hold, buy more or stay away now?",
-      "Stocks get Christmas boost from US-China trade truce, dollar firm",
-      "Markets fall nearly 2% this week as global cues sour investor sentiment",
-      "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake"
+      "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
+      "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+      "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+      "Depositories roll out unified account statement with bank deposits",
+      "The best of Finshots 2026: Economy"
     ]
   },
   "summary": {

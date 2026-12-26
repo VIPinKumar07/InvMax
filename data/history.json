@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-25 15:38 IST",
-  "usdinr": {
-   "last": 92.92,
-   "date": "2026-11-24"
-  },
-  "dii_net": {
-   "net": -2760.12,
-   "date": "23-Nov-2026"
-  },
-  "fii_net": {
-   "net": 5672.99,
-   "date": "23-Nov-2026"
-  },
-  "headlines": [
-   "Nifty FMCG index soars 3%; Dabur, Godrej Consumer, HUL rally up to 8%",
-   "NSE jumps 5% to new high on ICICI Sec's 'buy' call; target signals 20% rise",
-   "PL Capital ups Nifty target to 28,561 on earnings growth, valuation comfort",
-   "Haldyn Glass share price zooms 10% on acquiring Heinz Glas's stake in JV",
-   "Gold's retreat deepens as US Fed fears push prices back towards $3,500",
-   "L&T jumps over 2% on ₹2,500 crore battery storage project win in Gujarat",
-   "Why is India distributing free rations if poverty is falling?",
-   "Why is the Indian Railways abandoning Tatkal?",
-   "Why did 7-Eleven fail in a country obsessed with convenience?",
-   "Indian open-world games, animals that get the right of way, & more...",
-   "Rupee's recovery bonanza, why liquor stocks are falling, and more...",
-   "A bitter aftertaste for liquor companies"
-  ]
- },
- {
   "date": "2026-11-26 15:20 IST",
   "usdinr": {
    "last": 92.24,
@@ -867,6 +838,35 @@
    "What happened to India's Smart City dreams?",
    "Blood test that can detect 100 cancers, origin of the word 'meme' & more...",
    "The Ixigo-Yatra deal, what happened to the four day work week, & more..."
+  ]
+ },
+ {
+  "date": "2026-12-26 13:06 IST",
+  "usdinr": {
+   "last": 92.89,
+   "date": "2026-12-24"
+  },
+  "dii_net": {
+   "net": 2211.2,
+   "date": "24-Dec-2026"
+  },
+  "fii_net": {
+   "net": -1855.15,
+   "date": "24-Dec-2026"
+  },
+  "headlines": [
+   "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
+   "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+   "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+   "Depositories roll out unified account statement with bank deposits",
+   "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+   "Bitcoin's slide: Should investors hold, buy more or stay away now?",
+   "The best of Finshots 2026: Economy",
+   "The curious case of FMCG companies making more but earning less",
+   "Why Kwality Wall's wants to scoop up Go Zero",
+   "Why is India celebrating a 17% US tariff?",
+   "What happened to India's Smart City dreams?",
+   "Blood test that can detect 100 cancers, origin of the word 'meme' & more..."
   ]
  }
 ]
