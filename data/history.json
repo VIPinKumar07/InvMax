@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-26 15:20 IST",
-  "usdinr": {
-   "last": 92.24,
-   "date": "2026-11-25"
-  },
-  "dii_net": {
-   "net": 4018.72,
-   "date": "25-Nov-2026"
-  },
-  "fii_net": {
-   "net": 4479.08,
-   "date": "25-Nov-2026"
-  },
-  "headlines": [
-   "Nifty Realty hits 52-wk high, up 3% led by Prestige, Brigade Enterprises",
-   "LCC Projects hits 10% upper band on order win; but 40% below IPO price",
-   "Order win impact: Multibagger stock Welspun Corp rises 5%, up 180% YTD",
-   "Greaves Cotton hits record high on heavy volume; stock up 82% in four weeks",
-   "Gold, silver prices rebound on MCX, Comex on buying at lower levels",
-   "₹1,600-cr sales in B'luru project drive Brigade Enterprises stock 4% higher",
-   "Why would a country ask to stay least developed?",
-   "Why is India distributing free rations if poverty is falling?",
-   "Why is the Indian Railways abandoning Tatkal?",
-   "Why did 7-Eleven fail in a country obsessed with convenience?",
-   "Indian open-world games, animals that get the right of way, & more...",
-   "Rupee's recovery bonanza, why liquor stocks are falling, and more..."
-  ]
- },
- {
   "date": "2026-11-27 15:25 IST",
   "usdinr": {
    "last": 92.45,
@@ -867,6 +838,35 @@
    "Why is India celebrating a 17% US tariff?",
    "What happened to India's Smart City dreams?",
    "Blood test that can detect 100 cancers, origin of the word 'meme' & more..."
+  ]
+ },
+ {
+  "date": "2026-12-27 13:05 IST",
+  "usdinr": {
+   "last": 92.89,
+   "date": "2026-12-24"
+  },
+  "dii_net": {
+   "net": 2211.2,
+   "date": "24-Dec-2026"
+  },
+  "fii_net": {
+   "net": -1855.15,
+   "date": "24-Dec-2026"
+  },
+  "headlines": [
+   "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
+   "Bharat Electronics eyes growth from strong order pipeline, new products",
+   "Oil prices, foreign investors' trading activity may drive markets this week",
+   "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
+   "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+   "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+   "The best of Finshots 2026: Money, Markets, and everything in between",
+   "The best of Finshots 2026: Economy",
+   "The curious case of FMCG companies making more but earning less",
+   "Why Kwality Wall's wants to scoop up Go Zero",
+   "Why is India celebrating a 17% US tariff?",
+   "What happened to India's Smart City dreams?"
   ]
  }
 ]
