@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27 13:04 IST",
-  "generated_utc": "2026-12-27T07:34:08+00:00",
+  "generated_at": "2026-12-28 14:03 IST",
+  "generated_utc": "2026-12-28T08:33:59+00:00",
   "note": "Daily refresh. Free public sources. Delayed EOD data — not real-time.",
   "sources_used": {
     "news": [
@@ -40,7 +40,7 @@
   },
   "blocks": {
     "fx": {
-      "asof": "2026-12-27 13:04 IST",
+      "asof": "2026-12-28 14:03 IST",
       "status": "ok",
       "data": {
         "source": "ECB/Frankfurter",
@@ -1080,7 +1080,7 @@
       }
     },
     "funds": {
-      "asof": "2026-12-27 13:04 IST",
+      "asof": "2026-12-28 14:04 IST",
       "status": "ok",
       "data": [
         {
@@ -1216,7 +1216,7 @@
       "data": null
     },
     "rates": {
-      "asof": "2026-12-27 13:04 IST",
+      "asof": "2026-12-28 14:04 IST",
       "status": "ok",
       "data": {
         "policy_repo": {
@@ -1229,7 +1229,7 @@
       }
     },
     "flows": {
-      "asof": "2026-12-27 13:04 IST",
+      "asof": "2026-12-28 14:04 IST",
       "status": "ok",
       "data": {
         "dii": {
@@ -1247,50 +1247,57 @@
       }
     },
     "news": {
-      "asof": "2026-12-27 13:05 IST",
+      "asof": "2026-12-28 14:04 IST",
       "status": "ok",
       "data": [
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
-          "url": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html",
-          "published": "Sun, 27 Dec 2026 12:07:40 +0530"
+          "title": "Hubtown stock tanks 51% in four days, nears 52-week low; here's why",
+          "url": "https://www.business-standard.com/markets/news/hubtown-stock-tanks-51-in-four-days-nears-52-week-low-here-s-why-126122800369_1.html",
+          "published": "Mon, 28 Dec 2026 12:55:28 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Bharat Electronics eyes growth from strong order pipeline, new products",
-          "url": "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html",
-          "published": "Sun, 27 Dec 2026 11:53:42 +0530"
+          "title": "Human advice will still matter in AI-driven investment world: Jones George",
+          "url": "https://www.business-standard.com/markets/interviews/human-advice-will-still-matter-in-ai-driven-investment-world-jones-george-126122800346_1.html",
+          "published": "Mon, 28 Dec 2026 12:33:35 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Oil prices, foreign investors' trading activity may drive markets this week",
-          "url": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
-          "published": "Sun, 27 Dec 2026 11:09:15 +0530"
+          "title": "Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish",
+          "url": "https://www.business-standard.com/markets/news/dr-reddy-s-shares-rise-nearly-3-despite-ceo-s-exit-nomura-remains-bullish-126122800338_1.html",
+          "published": "Mon, 28 Dec 2026 12:19:23 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
-          "url": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html",
-          "published": "Fri, 25 Dec 2026 22:23:12 +0530"
+          "title": "Zee Entertainment stock down 3%, hits multiyear low on huge volume",
+          "url": "https://www.business-standard.com/markets/news/zee-entertainment-stock-down-3-hits-multiyear-low-on-huge-volume-126122800309_1.html",
+          "published": "Mon, 28 Dec 2026 12:04:46 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
-          "url": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html",
-          "published": "Fri, 25 Dec 2026 22:18:48 +0530"
+          "title": "Bonds, stocks, interest rates, AI trade: Foreign brokerage's 2027 playbook",
+          "url": "https://www.business-standard.com/markets/news/bonds-stocks-interest-rates-ai-trade-foreign-brokerage-s-2027-playbook-126122800280_1.html",
+          "published": "Mon, 28 Dec 2026 11:33:23 +0530"
         },
         {
           "source": "Business Standard",
           "weight": "high",
-          "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
-          "url": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
-          "published": "Fri, 25 Dec 2026 22:12:58 +0530"
+          "title": "Aluminium prices nearing bottom? AB Capital turns bullish on NALCO, VAML",
+          "url": "https://www.business-standard.com/markets/news/aluminium-prices-nearing-bottom-ab-capital-sees-upside-in-nalco-vaml-126122800263_1.html",
+          "published": "Mon, 28 Dec 2026 11:13:02 +0530"
+        },
+        {
+          "source": "Finshots Daily",
+          "weight": "high",
+          "title": "The best of Finshots 2026: AI and technology",
+          "url": "https://finshots.in/archive/the-best-of-finshots-2026-ai-and-technology/",
+          "published": "Mon, 28 Dec 2026 01:30:59 GMT"
         },
         {
           "source": "Finshots Daily",
@@ -1328,95 +1335,88 @@
           "published": "Tue, 22 Dec 2026 01:30:10 GMT"
         },
         {
-          "source": "Finshots Daily",
-          "weight": "high",
-          "title": "What happened to India's Smart City dreams?",
-          "url": "https://finshots.in/archive/what-happened-to-indias-smart-city-dreams/",
-          "published": "Mon, 21 Dec 2026 01:30:08 GMT"
+          "source": "Economic Times",
+          "weight": "medium",
+          "title": "Year-end lull, oil risks curb India bond moves",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
+          "published": "Mon, 28 Dec 2026 11:22:12 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Flat market, wild year: The lesson 2026 offers for 2027",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
-          "published": "Sun, 27 Dec 2026 10:00:00 +0530"
+          "title": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+          "published": "Mon, 28 Dec 2026 11:17:35 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
-          "published": "Sun, 27 Dec 2026 09:50:35 +0530"
+          "title": "South Korea shares slip on chip export curbs",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
+          "published": "Mon, 28 Dec 2026 10:22:44 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
-          "published": "Sun, 27 Dec 2026 09:42:20 +0530"
+          "title": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
+          "published": "Mon, 28 Dec 2026 10:11:45 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Adani Beats Tata & Reliance in 2026: What Went Right?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
-          "published": "Sat, 26 Dec 2026 17:56:00 +0530"
+          "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-9-paise-to-93-10-against-us-dollar-in-early-trade/articleshow/137097127.cms",
+          "published": "Mon, 28 Dec 2026 10:10:26 +0530"
         },
         {
           "source": "Economic Times",
           "weight": "medium",
-          "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
-          "published": "Sat, 26 Dec 2026 15:30:42 +0530"
-        },
-        {
-          "source": "Economic Times",
-          "weight": "medium",
-          "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
-          "published": "Sat, 26 Dec 2026 15:07:44 +0530"
+          "title": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
+          "published": "Mon, 28 Dec 2026 09:49:37 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
-          "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
-          "published": "Sun, 27 Dec 2026 11:31:51 +0530"
+          "title": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
+          "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html",
+          "published": "Mon, 28 Dec 2026 13:56:17 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
-          "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html",
-          "published": "Sun, 27 Dec 2026 10:43:38 +0530"
+          "title": "Why this newly listed stock fell over 6% after hitting 52-week high today amid weak market | Do you own?",
+          "url": "https://www.livemint.com/market/stock-market-news/newly-listed-stock-appl-containers-fell-over-6-after-hitting-52-week-high-today-amid-weak-market-do-you-own-11798441991066.html",
+          "published": "Mon, 28 Dec 2026 13:31:46 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
-          "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html",
-          "published": "Sun, 27 Dec 2026 10:31:47 +0530"
+          "title": "From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?",
+          "url": "https://www.livemint.com/market/stock-market-news/from-eternal-titan-to-sbi-which-nifty-stock-delivered-the-highest-returns-for-indian-stock-market-investors-in-2026-11798442233205.html",
+          "published": "Mon, 28 Dec 2026 13:19:17 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny",
-          "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html",
-          "published": "Sun, 27 Dec 2026 10:17:13 +0530"
+          "title": "Gold price prediction 2027: MCX rate 8% down in 2026! ₹1 lakh or ₹1.50 lakh? Where will it go next year? Explained",
+          "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-mcx-rate-8-down-in-2026-rs-1-lakh-or-rs-1-50-lakh-where-will-it-go-next-year-explained-11798435730941.html",
+          "published": "Mon, 28 Dec 2026 12:55:05 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares | Target, stop-loss",
-          "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html",
-          "published": "Sun, 27 Dec 2026 10:02:58 +0530"
+          "title": "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
+          "url": "https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html",
+          "published": "Mon, 28 Dec 2026 12:40:36 +0530"
         },
         {
           "source": "Mint",
           "weight": "medium",
-          "title": "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
-          "url": "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html",
-          "published": "Sun, 27 Dec 2026 08:36:18 +0530"
+          "title": "Multibagger stock Sterlite Technologies shares jumps 4%, rallies 469% in 2026 —Can the rally continue? What's next?",
+          "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-sterlite-technologies-shares-jumps-4-rallies-469-in-2026-can-the-rally-continue-whats-next-11798438872548.html",
+          "published": "Mon, 28 Dec 2026 12:29:20 +0530"
         },
         {
           "source": "Moneycontrol",
@@ -1462,18 +1462,18 @@
       },
       "research_note": "The reversal in FII flows and decrease in DII flows may indicate a shift in market sentiment. The impact of these developments on the broader market needs to be monitored, especially given the change in foreign investment sentiment. The increase in FII flows could potentially be a positive sign for the market, but the decrease in DII flows warrants caution. The USD/INR rate remaining stable provides a neutral backdrop for these developments.",
       "confidence": "medium",
-      "checked_at": "2026-12-27 13:05 IST",
+      "checked_at": "2026-12-28 14:04 IST",
       "unchanged_since": "2026-08-15 08:02 IST",
       "stale_since": "2026-08-15 08:02 IST"
     },
     "signals": {
       "status": "no_data",
-      "generated_at": "2026-12-27 13:05 IST",
+      "generated_at": "2026-12-28 14:04 IST",
       "method": "Deterministic rules on end-of-day price data. Every signal states its rule; figures trace to the linked source.",
       "headline": {
         "label": "Domestic flows",
         "conclusion": "Domestic flows: sustained buying pressure",
-        "reading": "20-day cumulative: +Rs29,832 Cr · 70% of days positive.",
+        "reading": "20-day cumulative: +Rs31,300 Cr · 70% of days positive.",
         "direction": "bullish",
         "source": {
           "name": "NSE FII/DII (accumulated)",
@@ -1513,7 +1513,7 @@
           "asset": "Domestic flows",
           "label": "Domestic flows",
           "conclusion": "Domestic flows: sustained buying pressure",
-          "reading": "20-day cumulative: +Rs29,832 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs31,300 Cr · 70% of days positive.",
           "direction": "bullish",
           "strength": 92,
           "rule": "20-day cumulative net flow + share of positive days",
@@ -1527,9 +1527,9 @@
           "asset": "Foreign flows",
           "label": "Foreign flows",
           "conclusion": "Foreign flows: mildly positive on balance",
-          "reading": "20-day cumulative: +Rs9,338 Cr · 55% of days positive.",
+          "reading": "20-day cumulative: +Rs7,939 Cr · 55% of days positive.",
           "direction": "bullish",
-          "strength": 69,
+          "strength": 66,
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
             "name": "NSE FII/DII (accumulated)",
@@ -1568,8 +1568,8 @@
           "id": "flow_fii_net",
           "label": "Foreign flows",
           "direction": "bullish",
-          "strength": 69,
-          "reading": "20-day cumulative: +Rs9,338 Cr · 55% of days positive.",
+          "strength": 66,
+          "reading": "20-day cumulative: +Rs7,939 Cr · 55% of days positive.",
           "conclusion": "Foreign flows: mildly positive on balance",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1582,7 +1582,7 @@
           "label": "Domestic flows",
           "direction": "bullish",
           "strength": 92,
-          "reading": "20-day cumulative: +Rs29,832 Cr · 70% of days positive.",
+          "reading": "20-day cumulative: +Rs31,300 Cr · 70% of days positive.",
           "conclusion": "Domestic flows: sustained buying pressure",
           "rule": "20-day cumulative net flow + share of positive days",
           "source": {
@@ -1595,7 +1595,7 @@
     }
   },
   "key_figures": {
-    "date": "2026-12-27 13:05 IST",
+    "date": "2026-12-28 14:04 IST",
     "usdinr": {
       "last": 92.89,
       "date": "2026-12-24"
@@ -1609,18 +1609,18 @@
       "date": "24-Dec-2026"
     },
     "headlines": [
-      "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
-      "Bharat Electronics eyes growth from strong order pipeline, new products",
-      "Oil prices, foreign investors' trading activity may drive markets this week",
-      "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
-      "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
-      "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+      "Hubtown stock tanks 51% in four days, nears 52-week low; here's why",
+      "Human advice will still matter in AI-driven investment world: Jones George",
+      "Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish",
+      "Zee Entertainment stock down 3%, hits multiyear low on huge volume",
+      "Bonds, stocks, interest rates, AI trade: Foreign brokerage's 2027 playbook",
+      "Aluminium prices nearing bottom? AB Capital turns bullish on NALCO, VAML",
+      "The best of Finshots 2026: AI and technology",
       "The best of Finshots 2026: Money, Markets, and everything in between",
       "The best of Finshots 2026: Economy",
       "The curious case of FMCG companies making more but earning less",
       "Why Kwality Wall's wants to scoop up Go Zero",
-      "Why is India celebrating a 17% US tariff?",
-      "What happened to India's Smart City dreams?"
+      "Why is India celebrating a 17% US tariff?"
     ]
   },
   "changes": {
@@ -1628,7 +1628,7 @@
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "4 new"
+        "detail": "7 new"
       }
     ],
     "all": [
@@ -1650,15 +1650,18 @@
       {
         "kind": "news",
         "label": "New headlines",
-        "detail": "4 new"
+        "detail": "7 new"
       }
     ],
-    "since": "2026-12-26 13:06 IST",
+    "since": "2026-12-27 13:05 IST",
     "new_headlines": [
-      "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
-      "Bharat Electronics eyes growth from strong order pipeline, new products",
-      "Oil prices, foreign investors' trading activity may drive markets this week",
-      "The best of Finshots 2026: Money, Markets, and everything in between"
+      "Hubtown stock tanks 51% in four days, nears 52-week low; here's why",
+      "Human advice will still matter in AI-driven investment world: Jones George",
+      "Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish",
+      "Zee Entertainment stock down 3%, hits multiyear low on huge volume",
+      "Bonds, stocks, interest rates, AI trade: Foreign brokerage's 2027 playbook",
+      "Aluminium prices nearing bottom? AB Capital turns bullish on NALCO, VAML",
+      "The best of Finshots 2026: AI and technology"
     ]
   },
   "summary": {

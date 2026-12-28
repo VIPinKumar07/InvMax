@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-27 15:25 IST",
-  "usdinr": {
-   "last": 92.45,
-   "date": "2026-11-26"
-  },
-  "dii_net": {
-   "net": 5630.72,
-   "date": "26-Nov-2026"
-  },
-  "fii_net": {
-   "net": 5843.33,
-   "date": "26-Nov-2026"
-  },
-  "headlines": [
-   "Angel One surges 7% on huge volume; stock nears record high in weak market",
-   "Bosch announces record date for stock split, bonus issue; key details",
-   "IIFCL, UCO Bank eye debut dollar debt before RBI window shuts, say bankers",
-   "Zaggle up 7% from day's low on inking deal with Yokohama, WSFX Global Pay",
-   "3rd earnings upgrade in 2 decades: Jefferies lists stocks to play the trend",
-   "Glenmark Pharma hits new high, up 5th straight day; gains 35% from Oct low",
-   "How is SpiceJet still surviving?",
-   "Why would a country ask to stay least developed?",
-   "Why is India distributing free rations if poverty is falling?",
-   "Why is the Indian Railways abandoning Tatkal?",
-   "Why did 7-Eleven fail in a country obsessed with convenience?",
-   "Indian open-world games, animals that get the right of way, & more..."
-  ]
- },
- {
   "date": "2026-11-28 14:39 IST",
   "usdinr": {
    "last": 93.0,
@@ -867,6 +838,35 @@
    "Why Kwality Wall's wants to scoop up Go Zero",
    "Why is India celebrating a 17% US tariff?",
    "What happened to India's Smart City dreams?"
+  ]
+ },
+ {
+  "date": "2026-12-28 14:04 IST",
+  "usdinr": {
+   "last": 92.89,
+   "date": "2026-12-24"
+  },
+  "dii_net": {
+   "net": 2211.2,
+   "date": "24-Dec-2026"
+  },
+  "fii_net": {
+   "net": -1855.15,
+   "date": "24-Dec-2026"
+  },
+  "headlines": [
+   "Hubtown stock tanks 51% in four days, nears 52-week low; here's why",
+   "Human advice will still matter in AI-driven investment world: Jones George",
+   "Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish",
+   "Zee Entertainment stock down 3%, hits multiyear low on huge volume",
+   "Bonds, stocks, interest rates, AI trade: Foreign brokerage's 2027 playbook",
+   "Aluminium prices nearing bottom? AB Capital turns bullish on NALCO, VAML",
+   "The best of Finshots 2026: AI and technology",
+   "The best of Finshots 2026: Money, Markets, and everything in between",
+   "The best of Finshots 2026: Economy",
+   "The curious case of FMCG companies making more but earning less",
+   "Why Kwality Wall's wants to scoop up Go Zero",
+   "Why is India celebrating a 17% US tariff?"
   ]
  }
 ]
