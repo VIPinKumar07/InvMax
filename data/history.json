@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-29 14:52 IST",
-  "usdinr": {
-   "last": 93.0,
-   "date": "2026-11-27"
-  },
-  "dii_net": {
-   "net": -556.42,
-   "date": "27-Nov-2026"
-  },
-  "fii_net": {
-   "net": 1634.33,
-   "date": "27-Nov-2026"
-  },
-  "headlines": [
-   "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
-   "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
-   "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
-   "Mrugesh Trading shares surge 285% in 6 months, market cap nears ₹9,670 cr",
-   "Options traders turn cautious as Indian stocks lead global gains in Nov",
-   "Trump family-backed World Liberty crypto token plunges 50% overnight",
-   "The Bisleri crackdown, fake hallmarked gold, and more...",
-   "How is SpiceJet surviving, why 7-Eleven failed, and more...",
-   "How is SpiceJet still surviving?",
-   "Why would a country ask to stay least developed?",
-   "Why is India distributing free rations if poverty is falling?",
-   "Why is the Indian Railways abandoning Tatkal?"
-  ]
- },
- {
   "date": "2026-11-30 15:48 IST",
   "usdinr": {
    "last": 93.0,
@@ -867,6 +838,35 @@
    "The best of Finshots 2026: Economy",
    "The curious case of FMCG companies making more but earning less",
    "Why Kwality Wall's wants to scoop up Go Zero"
+  ]
+ },
+ {
+  "date": "2026-12-30 13:46 IST",
+  "usdinr": {
+   "last": 93.58,
+   "date": "2026-12-29"
+  },
+  "dii_net": {
+   "net": -2094.09,
+   "date": "29-Dec-2026"
+  },
+  "fii_net": {
+   "net": 4731.02,
+   "date": "29-Dec-2026"
+  },
+  "headlines": [
+   "The best business stories of 2026",
+   "The best of Finshots 2026: The stories behind what we eat",
+   "The best of Finshots 2026: AI and technology",
+   "The best of Finshots 2026: Money, Markets, and everything in between",
+   "The best of Finshots 2026: Economy",
+   "The curious case of FMCG companies making more but earning less",
+   "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
+   "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus",
+   "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
+   "Investors seek new winners on D-Street as blue-chip bets unravel",
+   "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
+   "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices"
   ]
  }
 ]
