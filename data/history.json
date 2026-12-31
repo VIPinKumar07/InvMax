@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-11-30 15:48 IST",
-  "usdinr": {
-   "last": 93.0,
-   "date": "2026-11-27"
-  },
-  "dii_net": {
-   "net": -556.42,
-   "date": "27-Nov-2026"
-  },
-  "fii_net": {
-   "net": 1634.33,
-   "date": "27-Nov-2026"
-  },
-  "headlines": [
-   "New highs: Cupid, Meesho, Radico, MCX, Angel One among 16 Nifty 500 stocks",
-   "Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff",
-   "Zydus Lifesciences gains 2% on inking deal to acquire Swiss-based Sintetica",
-   "APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal",
-   "Balaji Amines surges 12% after getting licence for pharma-grade products",
-   "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat",
-   "How is Apple winning in a shrinking smartphone market?",
-   "The Bisleri crackdown, fake hallmarked gold, and more...",
-   "How is SpiceJet surviving, why 7-Eleven failed, and more...",
-   "How is SpiceJet still surviving?",
-   "Why would a country ask to stay least developed?",
-   "Why is India distributing free rations if poverty is falling?"
-  ]
- },
- {
   "date": "2026-12-01 23:21 IST",
   "usdinr": {
    "last": 92.5,
@@ -867,6 +838,35 @@
    "Investors seek new winners on D-Street as blue-chip bets unravel",
    "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
    "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices"
+  ]
+ },
+ {
+  "date": "2026-12-31 14:06 IST",
+  "usdinr": {
+   "last": 93.68,
+   "date": "2026-12-30"
+  },
+  "dii_net": {
+   "net": -2094.09,
+   "date": "29-Dec-2026"
+  },
+  "fii_net": {
+   "net": 4731.02,
+   "date": "29-Dec-2026"
+  },
+  "headlines": [
+   "The best of Finshots 2026: Policy and reforms",
+   "The best business stories of 2026",
+   "The best of Finshots 2026: The stories behind what we eat",
+   "The best of Finshots 2026: AI and technology",
+   "The best of Finshots 2026: Money, Markets, and everything in between",
+   "The best of Finshots 2026: Economy",
+   "Meta stock outlook: What should investors watch next?",
+   "India bonds buckle on last day of worst year in four",
+   "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
+   "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
+   "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
+   "Smallcap stocks strike back! 10 multibaggers that gave up to 462% returns in 2026. Do you own any?"
   ]
  }
 ]
