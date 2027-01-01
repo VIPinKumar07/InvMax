@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-12-01 23:21 IST",
-  "usdinr": {
-   "last": 92.5,
-   "date": "2026-12-01"
-  },
-  "dii_net": {
-   "net": -119.36,
-   "date": "01-Dec-2026"
-  },
-  "fii_net": {
-   "net": 604.06,
-   "date": "01-Dec-2026"
-  },
-  "headlines": [
-   "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high",
-   "BlackRock sees India growth easing to 7% in 2027 as policy buffers fade",
-   "FPIs remain net buyers on every trading day in November, invest ₹1.62 trn",
-   "GIFT City retail fund investments, investor base nearly doubled in Q2",
-   "Sebi chief flags risks of financial firms relying on common tech providers",
-   "M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint",
-   "Why did COP31 fail?",
-   "How is Apple winning in a shrinking smartphone market?",
-   "The Bisleri crackdown, fake hallmarked gold, and more...",
-   "How is SpiceJet surviving, why 7-Eleven failed, and more...",
-   "How is SpiceJet still surviving?",
-   "Why would a country ask to stay least developed?"
-  ]
- },
- {
   "date": "2026-12-03 04:32 IST",
   "usdinr": {
    "last": 92.99,
@@ -867,6 +838,35 @@
    "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
    "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
    "Smallcap stocks strike back! 10 multibaggers that gave up to 462% returns in 2026. Do you own any?"
+  ]
+ },
+ {
+  "date": "2027-01-01 14:13 IST",
+  "usdinr": {
+   "last": 93.53,
+   "date": "2026-12-31"
+  },
+  "dii_net": {
+   "net": 1282.5,
+   "date": "31-Dec-2026"
+  },
+  "fii_net": {
+   "net": 1492.62,
+   "date": "31-Dec-2026"
+  },
+  "headlines": [
+   "The best of Finshots 2026: Policy and reforms",
+   "The best business stories of 2026",
+   "The best of Finshots 2026: The stories behind what we eat",
+   "The best of Finshots 2026: AI and technology",
+   "The best of Finshots 2026: Money, Markets, and everything in between",
+   "The best of Finshots 2026: Economy",
+   "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
+   "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+   "Why are Anthropic shares falling? 10 things investors need to know",
+   "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
+   "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
+   "Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027"
   ]
  }
 ]
