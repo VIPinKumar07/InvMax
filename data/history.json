@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-12-03 04:32 IST",
-  "usdinr": {
-   "last": 92.99,
-   "date": "2026-12-02"
-  },
-  "dii_net": {
-   "net": 2268.03,
-   "date": "02-Dec-2026"
-  },
-  "fii_net": {
-   "net": 1288.4,
-   "date": "02-Dec-2026"
-  },
-  "headlines": [
-   "Buffett amassed billions with a simple strategy: Do your homework",
-   "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts",
-   "BSE gets Sebi's approval to launch derivatives on MSCI India index",
-   "Sebi flags risks of unregulated foreign securities after account breaches",
-   "Divi's Labs gains 2%, hits record high; Laurus Labs, Sai Life also shine",
-   "Multibagger stock: Why are Aether Industries shares up 5% in trade?",
-   "As we prepare for 6G, has 5G even paid off?",
-   "Why did COP31 fail?",
-   "How is Apple winning in a shrinking smartphone market?",
-   "The Bisleri crackdown, fake hallmarked gold, and more...",
-   "How is SpiceJet surviving, why 7-Eleven failed, and more...",
-   "How is SpiceJet still surviving?"
-  ]
- },
- {
   "date": "2026-12-04 07:49 IST",
   "usdinr": {
    "last": 92.97,
@@ -867,6 +838,35 @@
    "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
    "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
    "Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027"
+  ]
+ },
+ {
+  "date": "2027-01-02 13:35 IST",
+  "usdinr": {
+   "last": 93.53,
+   "date": "2026-12-31"
+  },
+  "dii_net": {
+   "net": -1215.61,
+   "date": "01-Jan-2027"
+  },
+  "fii_net": {
+   "net": -683.65,
+   "date": "01-Jan-2027"
+  },
+  "headlines": [
+   "Part 1: Things to look forward to in 2027",
+   "The best of Finshots 2026: Policy and reforms",
+   "The best business stories of 2026",
+   "The best of Finshots 2026: The stories behind what we eat",
+   "The best of Finshots 2026: AI and technology",
+   "The best of Finshots 2026: Money, Markets, and everything in between",
+   "Binance Wallet suspends crypto relay services after security incident",
+   "Beyond the Nifty: 10 numbers that tell India's stock market story",
+   "Groww, MCX and Lenskart among 7 midcap stocks to gain over 60% in 2026. Check details",
+   "BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khemka",
+   "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices"
   ]
  }
 ]
